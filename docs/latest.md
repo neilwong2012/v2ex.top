@@ -3,22 +3,22 @@ layout: report-home
 title: "V2EX 每日热点回顾"
 permalink: /latest/
 status: blocked
-target_date: 2026-11-29
-generated_at: "2026-11-30 11:18:01"
+target_date: 2026-11-30
+generated_at: "2026-12-01 18:37:21"
 summary: "API 抓取失败，已发布阻塞诊断。"
 count_all: 0
 count_excluded: 0
 count_included: 0
 count_high_signal: 0
 count_valuable: 0
-report_url: "/2026/11/29/"
-data_url: "/data/2026-11-29.json"
+report_url: "/2026/11/30/"
+data_url: "/data/2026-11-30.json"
 ---
 
-# V2EX 2026-11-29 昨日新帖报告（阻塞）
+# V2EX 2026-11-30 昨日新帖报告（阻塞）
 
-抓取时间：2026-11-30 11:18:01（Asia/Shanghai）  
-时间口径：2026-11-29 00:00:00 到次日 00:00:00（Asia/Shanghai）  
+抓取时间：2026-12-01 18:37:21（Asia/Shanghai）  
+时间口径：2026-11-30 00:00:00 到次日 00:00:00（Asia/Shanghai）  
 状态：数据抓取或 DeepSeek 分析失败，未生成有效分析报告。
 
 ## 阻塞原因
@@ -27,7 +27,7 @@ data_url: "/data/2026-11-29.json"
 - DEEPSEEK_API_KEY：已检测到
 - 代理环境：未检测到
 - 是否已尝试代理：否
-- 具体错误：ApiError: 401 topics/1257846: {"message":"Token expired","success":false} | status=401 | endpoint=topics/1257846
+- 具体错误：ApiError: 401 topics/1258334: {"message":"Token expired","success":false} | status=401 | endpoint=topics/1258334
 
 ## 需要修复
 
@@ -37,5 +37,5 @@ data_url: "/data/2026-11-29.json"
 
 ## 输出文件
 
-- 失败 JSON：[v2ex_2026-11-29_failure.json]({{ site.baseurl }}/data/2026-11-29.json)
-- 阻塞报告：[v2ex_2026-11-29_report_blocked.md]({{ page.url | relative_url }})
+- 失败 JSON：[v2ex_2026-11-30_failure.json]({{ site.baseurl }}/data/2026-11-30.json)
+- 阻塞报告：[v2ex_2026-11-30_report_blocked.md]({{ page.url | relative_url }})
