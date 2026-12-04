@@ -5,7 +5,7 @@ date: 2026-12-03 08:30:00 +0800
 categories: [v2ex, daily-report]
 status: blocked
 target_date: 2026-12-03
-generated_at: "2026-12-04 05:27:40"
+generated_at: "2026-12-04 19:00:05"
 summary: "API 抓取失败，已发布阻塞诊断。"
 count_all: 0
 count_excluded: 0
@@ -16,11 +16,11 @@ report_url: "/2026/12/03/"
 data_url: "/data/2026-12-03.json"
 ---
 
-> 发布状态：阻塞。生成时间：2026-12-04 05:27:40（Asia/Shanghai）。
+> 发布状态：阻塞。生成时间：2026-12-04 19:00:05（Asia/Shanghai）。
 
 # V2EX 2026-12-03 昨日新帖报告（阻塞）
 
-抓取时间：2026-12-04 05:27:40（Asia/Shanghai）  
+抓取时间：2026-12-04 19:00:04（Asia/Shanghai）  
 时间口径：2026-12-03 00:00:00 到次日 00:00:00（Asia/Shanghai）  
 状态：数据抓取或 DeepSeek 分析失败，未生成有效分析报告。
 
@@ -30,7 +30,7 @@ data_url: "/data/2026-12-03.json"
 - DEEPSEEK_API_KEY：已检测到
 - 代理环境：未检测到
 - 是否已尝试代理：否
-- 具体错误：ApiError: 401 topics/1259010: {"message":"Token expired","success":false} | status=401 | endpoint=topics/1259010
+- 具体错误：ApiError: 401 topics/1259246: {"message":"Token expired","success":false} | status=401 | endpoint=topics/1259246
 
 ## 需要修复
 
