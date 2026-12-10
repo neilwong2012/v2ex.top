@@ -1,0 +1,17 @@
+{
+  "target_date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "status": "blocked",
+  "token_present": true,
+  "deepseek_key_present": true,
+  "proxy": null,
+  "proxy_attempted": false,
+  "forced_proxy": false,
+  "fallback_proxy": false,
+  "direct_error_before_proxy": null,
+  "proxy_note": null,
+  "blocker": "ApiError: 401 topics/1260696: {\"message\":\"Token expired\",\"success\":false} | status=401 | endpoint=topics/1260696",
+  "generated_at": "2026-12-10 18:17:40",
+  "failure_file": "/home/runner/work/v2ex.top/v2ex.top/v2ex_2026-12-09_failure.json",
+  "blocked_report_file": "/home/runner/work/v2ex.top/v2ex.top/v2ex_2026-12-09_report_blocked.md"
+}
