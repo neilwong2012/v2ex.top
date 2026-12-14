@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check": "node --check fetch_v2ex_yesterday.mjs && node --check lib/openai-analysis.mjs && node --check lib/report-renderer.mjs && node --check scripts/publish_github_pages.mjs && node --check scripts/rebuild_report_from_raw.mjs && node --check docs/assets/topic-tags.js && node --check scripts/index_archive_tags.mjs && node --test tests/*.test.mjs",
+    "check": "node --check fetch_v2ex_yesterday.mjs && node --check lib/value-score.mjs && node --check lib/openai-analysis.mjs && node --check lib/report-renderer.mjs && node --check scripts/publish_github_pages.mjs && node --check scripts/rebuild_report_from_raw.mjs && node --check docs/assets/topic-tags.js && node --check scripts/index_archive_tags.mjs && node --check scripts/replay_value_score.mjs && node --test tests/*.test.mjs",
     "test": "node --test tests/*.test.mjs",
     "report": "node fetch_v2ex_yesterday.mjs",
     "publish:blog": "node scripts/publish_github_pages.mjs",

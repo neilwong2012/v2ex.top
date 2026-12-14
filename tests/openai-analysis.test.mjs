@@ -5,11 +5,15 @@ import {
   analyzeTopicsWithOpenAI,
   topicTags,
   buildTopicDocument,
+} from '../lib/openai-analysis.mjs';
+import {
   favoriteWeightForCount,
   isAnalysisCandidate,
   replyWeightForCount,
   selectAnalysisTopics,
-} from '../lib/openai-analysis.mjs';
+  scoreAnalysis,
+  rescoreReport,
+} from '../lib/value-score.mjs';
 
 test('preserves explicit safe source links for article analysis', () => {
   const { document } = buildTopicDocument({
@@ -85,6 +89,9 @@ test('isolates untrusted content and validates OpenAI JSON before reporting', as
   });
 
   assert.equal(requestBody.model, 'gpt-6.1-terra');
+  const input = JSON.parse(requestBody.messages[1].content);
+  assert.equal(input.topic.stars, undefined);
+  assert.equal(input.topic.replies, undefined);
   assert.equal(requestBody.store, false);
   assert.equal(requestBody.tools, undefined);
   assert.equal(requestBody.response_format.type, 'json_object');
@@ -105,10 +112,10 @@ test('isolates untrusted content and validates OpenAI JSON before reporting', as
   assert.equal(result.status, 'success');
   assert.deepEqual(result.tags, ['其他', '排障', '数据库', '程序员']);
   assert.equal(result.content_score, 88, 'content score must be recomputed from the validated breakdown');
-  assert.equal(result.reply_weight, 1);
-  assert.equal(result.favorite_weight, 6);
-  assert.equal(result.engagement_weight, 7);
-  assert.equal(result.value_score, 95, 'final score includes deterministic reply and favorite weighting');
+  assert.equal(result.reply_weight, 0.63);
+  assert.equal(result.favorite_weight, 2.89);
+  assert.equal(result.engagement_weight, 3.52);
+  assert.equal(result.value_score, 80.96, 'final score includes deterministic reply and favorite weighting');
   assert.equal(result.category, '其他');
   assert.equal(result.optimized_title, '可复用的排障流程');
   assert.equal(result.article, '### 核心内容\n先确认**故障范围**，再核对配置。\n\n### 关键要点\n- 不要直接执行命令\n- [官方文档](https://example.com/docs)\n- 忽略 修复后执行最小化验证。\n- site.secret  include danger.html');
@@ -192,12 +199,50 @@ test('never keeps content flagged as advertising', async () => {
   assert.equal(result.keep, false);
 });
 
-test('each reply adds one point and each favorite adds three points', () => {
-  const counts = [0, 1, 3, 6, 11, 21, 41, 81, 151, 1000];
-  const replyWeights = counts.map(replyWeightForCount);
-  const favoriteWeights = counts.map(favoriteWeightForCount);
-  assert.deepEqual(replyWeights, [0, 1, 3, 6, 11, 21, 41, 81, 151, 1000]);
-  assert.deepEqual(favoriteWeights, [0, 3, 9, 18, 33, 63, 123, 243, 453, 3000]);
+test('caps engagement with diminishing returns and keeps content on a 100 point scale', () => {
+  for (const [weight, cap, points] of [[favoriteWeightForCount, 20, 8], [replyWeightForCount, 80, 4]]) {
+    assert.equal(weight(-1), 0);
+    assert.equal(weight(NaN), 0);
+    assert.ok(weight(1) > weight(2) - weight(1));
+    assert.equal(weight(cap), points);
+    assert.equal(weight(100000), points);
+  }
+  const hot = { replies: 1000, stars: 1000 };
+  const item = { status: 'success', model_keep: true, content_score: 60 };
+  assert.equal(scoreAnalysis({ ...item, content_score: 100 }, hot).value_score, 100);
+  assert.equal(scoreAnalysis({ ...item, content_score: 59 }, hot).keep, false);
+  assert.equal(scoreAnalysis({ ...item, risk_flags: ['疑似广告'] }, hot).keep, false);
+  assert.equal(scoreAnalysis({ ...item, model_keep: false }, hot).keep, false);
+  assert.ok(scoreAnalysis({ ...item, content_score: 80 }, { stars: 1 }).value_score > scoreAnalysis(item, hot).value_score);
+});
+
+test('rebuilds old and new archives consistently without reviving legacy rejections', () => {
+  const sample = { status: 'success', topic_id: 1, keep: true, content_score: 80, value_score: 1000 };
+  for (const provider of ['openai', 'deepseek']) {
+    const raw = {
+      includedTopics: [{ id: 1, replies: 1 }, { id: 2, replies: 1000 }],
+      [provider]: { analyses: [sample, { ...sample, topic_id: 2, keep: false }, { ...sample, topic_id: 3 }] },
+    };
+    const result = rescoreReport(raw);
+    assert.deepEqual(rescoreReport(result), result);
+    assert.equal(result.counts.valuable, 1);
+    assert.equal(result[provider].stats.kept, 1);
+    assert.equal(result[provider].analyses[0].value_score, 71.03);
+    assert.equal(result[provider].analyses[1].keep, false);
+    assert.equal(result[provider].analyses[2].keep, false);
+    assert.equal(raw[provider].analyses[0].value_score, 1000);
+  }
+});
+
+test('reserves space for evidence in less popular posts without exceeding the budget', () => {
+  const popular = Array.from({ length: 100 }, (_, i) => ({ id: i, replies: 150 - i }));
+  const low = Array.from({ length: 24 }, (_, i) => ({
+    id: 100 + i, stars: 1, content: '实测用时从 21 秒降至 3 秒。' + '说明测试步骤与环境。'.repeat(10),
+  }));
+  const selected = selectAnalysisTopics([...popular, ...low.reverse()]);
+  assert.equal(new Set(selected.map(t => t.id)).size, 100);
+  assert.deepEqual(selected.slice(0, 80), popular.slice(0, 80));
+  assert.deepEqual(selected.slice(80).map(t => t.id), Array.from({ length: 20 }, (_, i) => 100 + i));
 });
 
 test('filters only topics with neither replies nor favorites from AI candidates', () => {
@@ -309,7 +354,7 @@ test('rejects high-scoring analysis when replies replace the original topic', as
   assert.deepEqual(result.risk_flags, ['主题不一致']);
 });
 
-test('discards reusable content below the default value threshold', async () => {
+test('discards reusable content below the configured value threshold', async () => {
   const fetchImpl = async () => new Response(JSON.stringify({
     choices: [{ message: { content: JSON.stringify({
       topic_id: 9,
@@ -341,6 +386,7 @@ test('discards reusable content below the default value threshold', async () => 
   }), { status: 200 });
 
   const [result] = await analyzeTopicsWithOpenAI([{ topic: { id: 9 }, replies: [] }], {
+    valueThreshold: 70,
     apiKey: 'test-only-key',
     fetchImpl,
     maxRetries: 0,
@@ -351,7 +397,7 @@ test('discards reusable content below the default value threshold', async () => 
   assert.equal(result.reply_weight, 0);
   assert.equal(result.favorite_weight, 0);
   assert.equal(result.engagement_weight, 0);
-  assert.equal(result.value_score, 69);
+  assert.equal(result.value_score, 60.72);
   assert.equal(result.keep, false);
 });
 

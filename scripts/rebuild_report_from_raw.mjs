@@ -1,11 +1,6 @@
 import fs from 'node:fs/promises';
 
-import {
-  favoriteWeightForCount,
-  isAnalysisCandidate,
-  MIN_CONTENT_SCORE,
-  replyWeightForCount,
-} from '../lib/openai-analysis.mjs';
+import { isAnalysisCandidate, rescoreReport, valueThreshold } from '../lib/value-score.mjs';
 import { renderValueReport } from '../lib/report-renderer.mjs';
 import { scrubSecrets } from '../lib/secret-redaction.mjs';
 
@@ -15,33 +10,17 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(targetDate || '')) {
   throw new Error('V2EX_DATE must be provided as YYYY-MM-DD');
 }
 
-const threshold = Number(process.env.OPENAI_VALUE_THRESHOLD || 70);
+const threshold = valueThreshold();
 const rawUrl = new URL(`../v2ex_${targetDate}_raw.json`, import.meta.url);
 const reportUrl = new URL(`../v2ex_${targetDate}_report.md`, import.meta.url);
-const raw = scrubSecrets(JSON.parse(await fs.readFile(rawUrl, 'utf8')));
+const raw = rescoreReport(scrubSecrets(JSON.parse(await fs.readFile(rawUrl, 'utf8'))), threshold);
 const topics = Array.isArray(raw.includedTopics) ? raw.includedTopics.filter(isAnalysisCandidate) : [];
 const topicById = new Map(topics.map((topic) => [Number(topic.id), topic]));
 const analysis = raw.openai ?? raw.deepseek;
 const valuableAnalyses = (analysis?.analyses || [])
   .filter((item) => item.status === 'success' && item.keep)
   .filter((item) => topicById.has(Number(item.topic_id)))
-  .map((item) => {
-    const topic = topicById.get(Number(item.topic_id));
-    const contentScore = Number(item.content_score ?? item.value_score ?? 0);
-    const replyWeight = replyWeightForCount(topic.replies || 0);
-    const favoriteWeight = favoriteWeightForCount(topic.stars || 0);
-    const engagementWeight = replyWeight + favoriteWeight;
-    return {
-      ...item,
-      value_score: Math.max(0, contentScore + engagementWeight),
-      content_score: contentScore,
-      reply_weight: replyWeight,
-      favorite_weight: favoriteWeight,
-      engagement_weight: engagementWeight,
-      topic,
-    };
-  })
-  .filter((item) => item.content_score >= MIN_CONTENT_SCORE && item.value_score >= threshold);
+  .map(item => ({ ...item, topic: topicById.get(Number(item.topic_id)) }));
 
 const report = renderValueReport({
   generatedAt: raw.generatedAt,

@@ -2,12 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { scrubSecrets } from '../lib/secret-redaction.mjs';
 
-import {
-  favoriteWeightForCount,
-  isAnalysisCandidate,
-  MIN_CONTENT_SCORE,
-  replyWeightForCount,
-} from '../lib/openai-analysis.mjs';
+import { rescoreReport } from '../lib/value-score.mjs';
 
 const timezone = 'Asia/Shanghai';
 const targetDate = process.env.V2EX_DATE || getShanghaiDateOffset(-1);
@@ -121,51 +116,8 @@ function buildSummary(payload, status) {
   return `昨日主题 ${counts.allCreated ?? 0} 个，过滤 ${counts.excluded ?? 0} 个，${payload?.openai ? 'OpenAI' : 'DeepSeek'} 分析 ${counts.analysisSuccess ?? 0} 个，保留高价值内容 ${countValuable(payload)} 个。`;
 }
 
-function withEngagementWeight(item, topic) {
-  if (item?.status !== 'success') return item;
-  const threshold = Number(process.env.OPENAI_VALUE_THRESHOLD || 70);
-  const contentScore = Number(item.content_score ?? item.value_score ?? 0);
-  const replyWeight = replyWeightForCount(topic?.replies || 0);
-  const favoriteWeight = favoriteWeightForCount(topic?.stars || 0);
-  const engagementWeight = replyWeight + favoriteWeight;
-  const finalScore = Math.max(0, contentScore + engagementWeight);
-  return {
-    ...item,
-    value_score: finalScore,
-    content_score: contentScore,
-    reply_weight: replyWeight,
-    favorite_weight: favoriteWeight,
-    engagement_weight: engagementWeight,
-    keep: Boolean(item.keep) && contentScore >= MIN_CONTENT_SCORE && finalScore >= threshold,
-  };
-}
-
 function countValuable(payload) {
-  const analyses = (payload?.openai ?? payload?.deepseek)?.analyses;
-  if (Array.isArray(analyses)) {
-    const threshold = Number(process.env.OPENAI_VALUE_THRESHOLD || 70);
-    const topicById = new Map((payload.includedTopics || []).map((topic) => [Number(topic.id), topic]));
-    return analyses
-      .map((item) => withEngagementWeight(item, topicById.get(Number(item.topic_id))))
-      .filter((item) => isAnalysisCandidate(topicById.get(Number(item.topic_id))))
-      .filter((item) => item.status === 'success' && item.keep && Number(item.value_score) >= threshold)
-      .length;
-  }
   return Number(payload?.counts?.valuable ?? payload?.counts?.highSignal ?? 0);
-}
-
-function buildPublicPayload(payload) {
-  if (!payload?.counts) return payload;
-  const topicById = new Map((payload.includedTopics || []).map((topic) => [Number(topic.id), topic]));
-  const provider = payload.openai ? 'openai' : 'deepseek';
-  const analyses = Array.isArray(payload[provider]?.analyses)
-    ? payload[provider].analyses.map((item) => withEngagementWeight(item, topicById.get(Number(item.topic_id))))
-    : null;
-  return {
-    ...payload,
-    counts: { ...payload.counts, valuable: countValuable(payload) },
-    ...(analyses ? { [provider]: { ...payload[provider], analyses } } : {}),
-  };
 }
 
 function pageFrontMatter({ layout, title, status, summary, targetDate, payload }) {
@@ -205,8 +157,8 @@ async function main() {
   const status = hasReport ? 'success' : 'blocked';
   const sourceReport = hasReport ? reportPath : blockedReportPath;
   const sourceData = hasReport ? rawPath : failurePath;
-  const payload = scrubSecrets(await readJsonIfPresent(sourceData));
-  const publicPayload = buildPublicPayload(payload);
+  const source = scrubSecrets(await readJsonIfPresent(sourceData));
+  const payload = source && hasReport ? rescoreReport(source) : source;
   const markdown = scrubSecrets(prioritizeReportContent(
     relativizeWorkspaceLinks(await fs.readFile(sourceReport, 'utf8'), targetDate),
   ));
@@ -214,7 +166,7 @@ async function main() {
 
   const hasData = await exists(sourceData);
   if (hasData) {
-    await fs.writeFile(dataPath, JSON.stringify(publicPayload, null, 2));
+    await fs.writeFile(dataPath, JSON.stringify(payload, null, 2));
   }
 
   const postTitle = `V2EX 每日热点回顾 · ${targetDate}${status === 'blocked' ? '（阻塞）' : ''}`;

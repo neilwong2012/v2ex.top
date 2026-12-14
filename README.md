@@ -2,7 +2,7 @@
 
 This repository downloads yesterday's V2EX topics and replies, uses OpenAI GPT-6.1 Terra to select high-value content, and publishes the generated Markdown report to GitHub Pages.
 
-The report uses the Asia/Shanghai date boundary and always excludes `二手交易` and `推广` from analysis and recommendations. Topics with neither replies nor favorites are also excluded. Before fetching replies or calling OpenAI, eligible topics are ranked by `favorites × 3 + replies × 1` in descending order, with lower topic IDs first on ties. Only the top 100 topics are analyzed; when fewer qualify, all qualifying topics are analyzed. Topics beyond the limit are discarded from reply collection, AI analysis, and recommendations, with their count recorded as `counts.excludedByLimit`.
+The report uses the Asia/Shanghai date boundary and always excludes `二手交易` and `推广` from analysis and recommendations. Topics with neither replies nor favorites are also excluded. At most 100 topics enter reply collection and analysis. When more qualify, the first 80 are selected by `3 × favorites + replies` (lower topic ID wins ties). The remaining 20 slots prioritize substantial posts with source links or code, measurements, and explanations of steps or comparisons. The heuristic requires at least 80 characters after removing links and markup. It caps the length bonus at 600 characters and breaks ties by the original popularity order. If there are no evidence signals, the most popular remaining topics fill the slots. Candidate priority never adds points to the final score. `counts.excludedByLimit` records the omitted count.
 
 Each selected topic is analyzed using its title, body, and replies, then filtered and ranked by value score without duplicated keyword-based sections. Topic data from the initial scan remains available for auditing; reply archives contain only the selected topics.
 
@@ -34,7 +34,7 @@ Optional variables:
 - `OPENAI_MODEL=gpt-6.1-terra`: model used for per-topic analysis. In Actions, set the optional repository variable `OPENAI_MODEL` to override it.
 - `OPENAI_REASONING_EFFORT=low` sets reasoning for each topic. The same optional Actions variable overrides this default.
 - `OPENAI_CONCURRENCY=4`: number of concurrent topic analyses.
-- `OPENAI_VALUE_THRESHOLD=70`: minimum validated score required to keep a topic.
+- `OPENAI_VALUE_THRESHOLD=60`: minimum validated score required to keep a topic.
 - `OPENAI_MIN_SUCCESS_RATIO=0.8`: block publication when too many analyses fail.
 - `OPENAI_MAX_INPUT_CHARS=200000`: per-topic input limit; all fetched replies for the selected topics are still archived locally.
 
@@ -44,7 +44,21 @@ All topic and reply text is treated as untrusted data. OpenAI receives one topic
 
 Collection, analysis, report rebuilding and Pages publication share `lib/secret-redaction.mjs`. Recognizable credential strings (including VolcEngine access key IDs) and explicit credential assignments are replaced with `[REDACTED_SECRET]` before analysis or persistence, including reply archives and failure diagnostics. Other content, counts and links are retained. This filtering complements GitHub push protection; it does not disable it or guarantee detection of every possible credential format.
 
-The content score is recomputed locally from six bounded components: information density (25), actionability (25), evidence quality (20), novelty (15), topic consistency (10), and credibility (5). The final ranking uses an uncapped composite score: content score plus one point per reply and three points per favorite. A minimum content score of 60 prevents low-information but popular discussions from passing on activity alone. Advertising, insufficient information, title/content mismatch, or the absence of reusable information is a hard rejection regardless of the model's requested keep flag.
+## Ranking and evaluation
+
+The model receives the text and available replies without engagement counters. The local scorer recomputes a content score out of 100 from information density (25), actionability (25), evidence quality (20), novelty (15), topic consistency (10), and credibility (5). The prompt asks the model to distinguish reproducible evidence from claims and to consider different types of practical value for tutorials, tools and experience reports.
+
+The `value-v2` formula in `lib/value-score.mjs` applies the same rules during collection, rebuilding and publication. Scores and bonuses are rounded to two decimals.
+
+```text
+favorite bonus = 8 × ln(1 + min(favorites, 20)) / ln(21)
+reply bonus    = 4 × ln(1 + min(replies, 80)) / ln(81)
+value score    = 0.88 × content score + favorite bonus + reply bonus
+```
+
+Publication requires model approval, at least 60 raw content points and a value score at or above the configured threshold (default 60 on the new scale). Advertising, insufficient information, title/content mismatch and lack of reusable information remain hard exclusions. New records preserve the original model decision in `model_keep`. Rebuilding older reports conservatively treats previously rejected topics as rejected.
+
+Run `node scripts/replay_value_score.mjs 2026-11-12` to compare the last 30 archived reports ending on that date. It compares up to five matched ranking positions per day, uses stored content judgments, and counts newly eligible candidates separately. It makes no network requests and cannot estimate the quality of previously unscored posts.
 
 To rebuild a report from an existing raw analysis without calling OpenAI again (both current `openai` and legacy `deepseek` archives are supported):
 

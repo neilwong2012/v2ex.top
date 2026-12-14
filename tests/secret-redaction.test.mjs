@@ -145,6 +145,10 @@ test('collection, model output, rebuild and Pages preserve the report without cr
   assert.match(latest, /OpenAI 分析 1 个/);
   const data = JSON.parse(await fs.readFile(path.join(dir, 'docs/data/2026-09-30.json'), 'utf8'));
   assert.equal(data.openai.stats.success, 1);
+  const raw = JSON.parse(await fs.readFile(path.join(dir, 'v2ex_2026-09-30_raw.json'), 'utf8'));
+  assert.deepEqual(data.openai.analyses, raw.openai.analyses);
+  assert.equal(data.openai.stats.kept, data.counts.valuable);
+  assert.equal(data.openai.scoring_version, 'value-v2');
   assert.equal(data.deepseek, undefined);
   assert.match(latest, /target_date: 2026-09-30/);
   assert.match(latest, /class="topic-card"/);

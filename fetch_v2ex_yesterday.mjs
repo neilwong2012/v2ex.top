@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import { spawnSync } from 'node:child_process';
-import { DEFAULT_EFFORT, DEFAULT_MODEL, analyzeTopicsWithOpenAI, isAnalysisCandidate, MAX_ANALYSIS_TOPICS, selectAnalysisTopics } from './lib/openai-analysis.mjs';
+import { DEFAULT_EFFORT, DEFAULT_MODEL, analyzeTopicsWithOpenAI } from './lib/openai-analysis.mjs';
+import { DISCOVERY_SLOTS, isAnalysisCandidate, MAX_ANALYSIS_TOPICS, SCORING_VERSION, selectAnalysisTopics, valueThreshold } from './lib/value-score.mjs';
 import { renderValueReport } from './lib/report-renderer.mjs';
 import { scrubSecrets } from './lib/secret-redaction.mjs';
 
@@ -682,9 +683,13 @@ async function main() {
         enabled: analysisEnabled,
         model,
         reasoning_effort: effort,
+        scoring_version: SCORING_VERSION,
+        value_threshold: valueThreshold(),
         selection: {
           limit: MAX_ANALYSIS_TOPICS,
           score: 'stars * 3 + replies',
+          discovery_slots: DISCOVERY_SLOTS,
+          discovery_method: 'body_evidence',
           tieBreak: 'topic_id_ascending',
         },
         stats: analysisStats,

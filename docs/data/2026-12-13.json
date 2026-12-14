@@ -22,7 +22,7 @@
     "replies": 798,
     "analysisSuccess": 100,
     "analysisFailed": 0,
-    "valuable": 22
+    "valuable": 21
   },
   "recentCandidates": [],
   "idScanCandidates": [
@@ -19835,18 +19835,18 @@
       "requested": 100,
       "success": 100,
       "failed": 0,
-      "kept": 22
+      "kept": 21
     },
     "analyses": [
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264361,
-        "value_score": 336,
+        "value_score": 65.63,
         "content_score": 62,
-        "reply_weight": 28,
-        "favorite_weight": 246,
-        "engagement_weight": 274,
+        "reply_weight": 3.07,
+        "favorite_weight": 8,
+        "engagement_weight": 11.07,
         "score_breakdown": {
           "information_density": 19,
           "actionability": 15,
@@ -19879,17 +19879,18 @@
         ],
         "analyzed_reply_count": 20,
         "total_reply_count": 20,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264289,
-        "value_score": 262,
+        "value_score": 60.34,
         "content_score": 55,
-        "reply_weight": 75,
-        "favorite_weight": 132,
-        "engagement_weight": 207,
+        "reply_weight": 3.94,
+        "favorite_weight": 8,
+        "engagement_weight": 11.94,
         "score_breakdown": {
           "information_density": 15,
           "actionability": 14,
@@ -19924,17 +19925,18 @@
         ],
         "analyzed_reply_count": 20,
         "total_reply_count": 20,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264348,
-        "value_score": 174,
+        "value_score": 59.33,
         "content_score": 55,
-        "reply_weight": 80,
-        "favorite_weight": 39,
-        "engagement_weight": 119,
+        "reply_weight": 4,
+        "favorite_weight": 6.93,
+        "engagement_weight": 10.93,
         "score_breakdown": {
           "information_density": 14,
           "actionability": 15,
@@ -19970,17 +19972,18 @@
         ],
         "analyzed_reply_count": 20,
         "total_reply_count": 20,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264305,
-        "value_score": 186,
+        "value_score": 78.28,
         "content_score": 76,
-        "reply_weight": 41,
-        "favorite_weight": 69,
-        "engagement_weight": 110,
+        "reply_weight": 3.4,
+        "favorite_weight": 8,
+        "engagement_weight": 11.4,
         "score_breakdown": {
           "information_density": 21,
           "actionability": 20,
@@ -20015,17 +20018,18 @@
         ],
         "analyzed_reply_count": 20,
         "total_reply_count": 20,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264317,
-        "value_score": 128,
+        "value_score": 40.37,
         "content_score": 34,
-        "reply_weight": 58,
-        "favorite_weight": 36,
-        "engagement_weight": 94,
+        "reply_weight": 3.71,
+        "favorite_weight": 6.74,
+        "engagement_weight": 10.45,
         "score_breakdown": {
           "information_density": 8,
           "actionability": 5,
@@ -20060,17 +20064,18 @@
         ],
         "analyzed_reply_count": 20,
         "total_reply_count": 20,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264242,
-        "value_score": 132,
+        "value_score": 68.45,
         "content_score": 68,
-        "reply_weight": 46,
-        "favorite_weight": 18,
-        "engagement_weight": 64,
+        "reply_weight": 3.5,
+        "favorite_weight": 5.11,
+        "engagement_weight": 8.61,
         "score_breakdown": {
           "information_density": 20,
           "actionability": 18,
@@ -20101,17 +20106,18 @@
         ],
         "analyzed_reply_count": 20,
         "total_reply_count": 20,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264236,
-        "value_score": 110,
+        "value_score": 52.83,
         "content_score": 49,
-        "reply_weight": 25,
-        "favorite_weight": 36,
-        "engagement_weight": 61,
+        "reply_weight": 2.97,
+        "favorite_weight": 6.74,
+        "engagement_weight": 9.71,
         "score_breakdown": {
           "information_density": 13,
           "actionability": 9,
@@ -20146,17 +20152,18 @@
         ],
         "analyzed_reply_count": 20,
         "total_reply_count": 20,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264249,
-        "value_score": 124,
+        "value_score": 72.51,
         "content_score": 72,
-        "reply_weight": 22,
-        "favorite_weight": 30,
-        "engagement_weight": 52,
+        "reply_weight": 2.85,
+        "favorite_weight": 6.3,
+        "engagement_weight": 9.15,
         "score_breakdown": {
           "information_density": 19,
           "actionability": 20,
@@ -20188,17 +20195,18 @@
         ],
         "analyzed_reply_count": 20,
         "total_reply_count": 20,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264237,
-        "value_score": 89,
+        "value_score": 43.93,
         "content_score": 42,
-        "reply_weight": 38,
-        "favorite_weight": 9,
-        "engagement_weight": 47,
+        "reply_weight": 3.33,
+        "favorite_weight": 3.64,
+        "engagement_weight": 6.97,
         "score_breakdown": {
           "information_density": 13,
           "actionability": 9,
@@ -20233,17 +20241,18 @@
         ],
         "analyzed_reply_count": 20,
         "total_reply_count": 20,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264356,
-        "value_score": 125,
+        "value_score": 78.4,
         "content_score": 79,
-        "reply_weight": 16,
-        "favorite_weight": 30,
-        "engagement_weight": 46,
+        "reply_weight": 2.58,
+        "favorite_weight": 6.3,
+        "engagement_weight": 8.88,
         "score_breakdown": {
           "information_density": 21,
           "actionability": 20,
@@ -20277,17 +20286,18 @@
         ],
         "analyzed_reply_count": 16,
         "total_reply_count": 16,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264259,
-        "value_score": 86,
+        "value_score": 44.47,
         "content_score": 41,
-        "reply_weight": 24,
-        "favorite_weight": 21,
-        "engagement_weight": 45,
+        "reply_weight": 2.93,
+        "favorite_weight": 5.46,
+        "engagement_weight": 8.39,
         "score_breakdown": {
           "information_density": 12,
           "actionability": 6,
@@ -20321,17 +20331,18 @@
         ],
         "analyzed_reply_count": 20,
         "total_reply_count": 20,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264219,
-        "value_score": 105,
+        "value_score": 67.68,
         "content_score": 68,
-        "reply_weight": 19,
-        "favorite_weight": 18,
-        "engagement_weight": 37,
+        "reply_weight": 2.73,
+        "favorite_weight": 5.11,
+        "engagement_weight": 7.84,
         "score_breakdown": {
           "information_density": 18,
           "actionability": 17,
@@ -20364,17 +20375,18 @@
         ],
         "analyzed_reply_count": 19,
         "total_reply_count": 19,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264283,
-        "value_score": 69,
+        "value_score": 34.92,
         "content_score": 34,
-        "reply_weight": 32,
-        "favorite_weight": 3,
-        "engagement_weight": 35,
+        "reply_weight": 3.18,
+        "favorite_weight": 1.82,
+        "engagement_weight": 5,
         "score_breakdown": {
           "information_density": 12,
           "actionability": 3,
@@ -20409,17 +20421,18 @@
         ],
         "analyzed_reply_count": 20,
         "total_reply_count": 20,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264338,
-        "value_score": 94,
+        "value_score": 58.63,
         "content_score": 61,
-        "reply_weight": 30,
-        "favorite_weight": 3,
-        "engagement_weight": 33,
+        "reply_weight": 3.13,
+        "favorite_weight": 1.82,
+        "engagement_weight": 4.95,
         "score_breakdown": {
           "information_density": 17,
           "actionability": 16,
@@ -20450,17 +20463,18 @@
         ],
         "analyzed_reply_count": 20,
         "total_reply_count": 20,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264294,
-        "value_score": 99,
+        "value_score": 66.53,
         "content_score": 67,
-        "reply_weight": 14,
-        "favorite_weight": 18,
-        "engagement_weight": 32,
+        "reply_weight": 2.46,
+        "favorite_weight": 5.11,
+        "engagement_weight": 7.57,
         "score_breakdown": {
           "information_density": 17,
           "actionability": 16,
@@ -20493,17 +20507,18 @@
         ],
         "analyzed_reply_count": 14,
         "total_reply_count": 14,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264278,
-        "value_score": 84,
+        "value_score": 53.6,
         "content_score": 53,
-        "reply_weight": 19,
-        "favorite_weight": 12,
-        "engagement_weight": 31,
+        "reply_weight": 2.73,
+        "favorite_weight": 4.23,
+        "engagement_weight": 6.96,
         "score_breakdown": {
           "information_density": 15,
           "actionability": 13,
@@ -20539,17 +20554,18 @@
         ],
         "analyzed_reply_count": 19,
         "total_reply_count": 19,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264367,
-        "value_score": 117,
+        "value_score": 84,
         "content_score": 87,
-        "reply_weight": 12,
-        "favorite_weight": 18,
-        "engagement_weight": 30,
+        "reply_weight": 2.33,
+        "favorite_weight": 5.11,
+        "engagement_weight": 7.44,
         "score_breakdown": {
           "information_density": 23,
           "actionability": 23,
@@ -20580,17 +20596,18 @@
         ],
         "analyzed_reply_count": 12,
         "total_reply_count": 12,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264274,
-        "value_score": 85,
+        "value_score": 55.06,
         "content_score": 56,
-        "reply_weight": 23,
-        "favorite_weight": 6,
-        "engagement_weight": 29,
+        "reply_weight": 2.89,
+        "favorite_weight": 2.89,
+        "engagement_weight": 5.78,
         "score_breakdown": {
           "information_density": 14,
           "actionability": 13,
@@ -20625,17 +20642,18 @@
         ],
         "analyzed_reply_count": 20,
         "total_reply_count": 20,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264310,
-        "value_score": 70,
+        "value_score": 42.49,
         "content_score": 41,
-        "reply_weight": 20,
-        "favorite_weight": 9,
-        "engagement_weight": 29,
+        "reply_weight": 2.77,
+        "favorite_weight": 3.64,
+        "engagement_weight": 6.41,
         "score_breakdown": {
           "information_density": 12,
           "actionability": 9,
@@ -20665,17 +20683,18 @@
         ],
         "analyzed_reply_count": 20,
         "total_reply_count": 20,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264224,
-        "value_score": 70,
+        "value_score": 43.33,
         "content_score": 42,
-        "reply_weight": 19,
-        "favorite_weight": 9,
-        "engagement_weight": 28,
+        "reply_weight": 2.73,
+        "favorite_weight": 3.64,
+        "engagement_weight": 6.37,
         "score_breakdown": {
           "information_density": 11,
           "actionability": 9,
@@ -20711,17 +20730,18 @@
         ],
         "analyzed_reply_count": 19,
         "total_reply_count": 19,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264258,
-        "value_score": 79,
+        "value_score": 52.17,
         "content_score": 51,
-        "reply_weight": 10,
-        "favorite_weight": 18,
-        "engagement_weight": 28,
+        "reply_weight": 2.18,
+        "favorite_weight": 5.11,
+        "engagement_weight": 7.29,
         "score_breakdown": {
           "information_density": 14,
           "actionability": 12,
@@ -20757,17 +20777,18 @@
         ],
         "analyzed_reply_count": 10,
         "total_reply_count": 10,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264312,
-        "value_score": 55,
+        "value_score": 30.87,
         "content_score": 27,
-        "reply_weight": 13,
-        "favorite_weight": 15,
-        "engagement_weight": 28,
+        "reply_weight": 2.4,
+        "favorite_weight": 4.71,
+        "engagement_weight": 7.11,
         "score_breakdown": {
           "information_density": 6,
           "actionability": 4,
@@ -20800,17 +20821,18 @@
         ],
         "analyzed_reply_count": 13,
         "total_reply_count": 13,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264276,
-        "value_score": 89,
+        "value_score": 61.59,
         "content_score": 62,
-        "reply_weight": 3,
-        "favorite_weight": 24,
-        "engagement_weight": 27,
+        "reply_weight": 1.26,
+        "favorite_weight": 5.77,
+        "engagement_weight": 7.03,
         "score_breakdown": {
           "information_density": 19,
           "actionability": 18,
@@ -20840,17 +20862,18 @@
         ],
         "analyzed_reply_count": 3,
         "total_reply_count": 3,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264265,
-        "value_score": 64,
+        "value_score": 39.94,
         "content_score": 39,
-        "reply_weight": 19,
-        "favorite_weight": 6,
-        "engagement_weight": 25,
+        "reply_weight": 2.73,
+        "favorite_weight": 2.89,
+        "engagement_weight": 5.62,
         "score_breakdown": {
           "information_density": 9,
           "actionability": 7,
@@ -20885,17 +20908,18 @@
         ],
         "analyzed_reply_count": 19,
         "total_reply_count": 19,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264307,
-        "value_score": 59,
+        "value_score": 36.37,
         "content_score": 35,
-        "reply_weight": 18,
-        "favorite_weight": 6,
-        "engagement_weight": 24,
+        "reply_weight": 2.68,
+        "favorite_weight": 2.89,
+        "engagement_weight": 5.57,
         "score_breakdown": {
           "information_density": 10,
           "actionability": 4,
@@ -20930,17 +20954,18 @@
         ],
         "analyzed_reply_count": 18,
         "total_reply_count": 18,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264279,
-        "value_score": 92,
+        "value_score": 67.07,
         "content_score": 70,
-        "reply_weight": 16,
-        "favorite_weight": 6,
-        "engagement_weight": 22,
+        "reply_weight": 2.58,
+        "favorite_weight": 2.89,
+        "engagement_weight": 5.47,
         "score_breakdown": {
           "information_density": 18,
           "actionability": 19,
@@ -20975,17 +21000,18 @@
         ],
         "analyzed_reply_count": 16,
         "total_reply_count": 16,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264266,
-        "value_score": 61,
+        "value_score": 38.01,
         "content_score": 40,
-        "reply_weight": 21,
+        "reply_weight": 2.81,
         "favorite_weight": 0,
-        "engagement_weight": 21,
+        "engagement_weight": 2.81,
         "score_breakdown": {
           "information_density": 12,
           "actionability": 10,
@@ -21022,17 +21048,18 @@
         ],
         "analyzed_reply_count": 20,
         "total_reply_count": 20,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264218,
-        "value_score": 74,
+        "value_score": 53.69,
         "content_score": 55,
-        "reply_weight": 13,
-        "favorite_weight": 6,
-        "engagement_weight": 19,
+        "reply_weight": 2.4,
+        "favorite_weight": 2.89,
+        "engagement_weight": 5.29,
         "score_breakdown": {
           "information_density": 13,
           "actionability": 15,
@@ -21068,17 +21095,18 @@
         ],
         "analyzed_reply_count": 13,
         "total_reply_count": 13,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264244,
-        "value_score": 59,
+        "value_score": 37.93,
         "content_score": 40,
-        "reply_weight": 19,
+        "reply_weight": 2.73,
         "favorite_weight": 0,
-        "engagement_weight": 19,
+        "engagement_weight": 2.73,
         "score_breakdown": {
           "information_density": 10,
           "actionability": 3,
@@ -21112,17 +21140,18 @@
         ],
         "analyzed_reply_count": 19,
         "total_reply_count": 19,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264318,
-        "value_score": 60,
+        "value_score": 42.93,
         "content_score": 42,
-        "reply_weight": 3,
-        "favorite_weight": 15,
-        "engagement_weight": 18,
+        "reply_weight": 1.26,
+        "favorite_weight": 4.71,
+        "engagement_weight": 5.97,
         "score_breakdown": {
           "information_density": 12,
           "actionability": 8,
@@ -21153,17 +21182,18 @@
         ],
         "analyzed_reply_count": 3,
         "total_reply_count": 3,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264209,
-        "value_score": 68,
+        "value_score": 47.51,
         "content_score": 51,
-        "reply_weight": 17,
+        "reply_weight": 2.63,
         "favorite_weight": 0,
-        "engagement_weight": 17,
+        "engagement_weight": 2.63,
         "score_breakdown": {
           "information_density": 12,
           "actionability": 16,
@@ -21200,17 +21230,18 @@
         ],
         "analyzed_reply_count": 17,
         "total_reply_count": 17,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264214,
-        "value_score": 85,
+        "value_score": 66.25,
         "content_score": 69,
-        "reply_weight": 7,
-        "favorite_weight": 9,
-        "engagement_weight": 16,
+        "reply_weight": 1.89,
+        "favorite_weight": 3.64,
+        "engagement_weight": 5.53,
         "score_breakdown": {
           "information_density": 18,
           "actionability": 16,
@@ -21241,17 +21272,18 @@
         ],
         "analyzed_reply_count": 7,
         "total_reply_count": 7,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264309,
-        "value_score": 77,
+        "value_score": 56.26,
         "content_score": 61,
-        "reply_weight": 16,
+        "reply_weight": 2.58,
         "favorite_weight": 0,
-        "engagement_weight": 16,
+        "engagement_weight": 2.58,
         "score_breakdown": {
           "information_density": 15,
           "actionability": 16,
@@ -21288,17 +21320,18 @@
         ],
         "analyzed_reply_count": 16,
         "total_reply_count": 16,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264329,
-        "value_score": 82,
+        "value_score": 63.15,
         "content_score": 66,
-        "reply_weight": 10,
-        "favorite_weight": 6,
-        "engagement_weight": 16,
+        "reply_weight": 2.18,
+        "favorite_weight": 2.89,
+        "engagement_weight": 5.07,
         "score_breakdown": {
           "information_density": 17,
           "actionability": 15,
@@ -21331,17 +21364,18 @@
         ],
         "analyzed_reply_count": 10,
         "total_reply_count": 10,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264341,
-        "value_score": 65,
+        "value_score": 45.7,
         "content_score": 49,
-        "reply_weight": 16,
+        "reply_weight": 2.58,
         "favorite_weight": 0,
-        "engagement_weight": 16,
+        "engagement_weight": 2.58,
         "score_breakdown": {
           "information_density": 11,
           "actionability": 9,
@@ -21374,17 +21408,18 @@
         ],
         "analyzed_reply_count": 16,
         "total_reply_count": 16,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264353,
-        "value_score": 51,
+        "value_score": 33.38,
         "content_score": 35,
-        "reply_weight": 16,
+        "reply_weight": 2.58,
         "favorite_weight": 0,
-        "engagement_weight": 16,
+        "engagement_weight": 2.58,
         "score_breakdown": {
           "information_density": 8,
           "actionability": 7,
@@ -21421,17 +21456,18 @@
         ],
         "analyzed_reply_count": 16,
         "total_reply_count": 16,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264331,
-        "value_score": 88,
+        "value_score": 70.35,
         "content_score": 74,
-        "reply_weight": 2,
-        "favorite_weight": 12,
-        "engagement_weight": 14,
+        "reply_weight": 1,
+        "favorite_weight": 4.23,
+        "engagement_weight": 5.23,
         "score_breakdown": {
           "information_density": 19,
           "actionability": 19,
@@ -21461,17 +21497,18 @@
         ],
         "analyzed_reply_count": 2,
         "total_reply_count": 2,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264284,
-        "value_score": 62,
+        "value_score": 45.52,
         "content_score": 49,
-        "reply_weight": 13,
+        "reply_weight": 2.4,
         "favorite_weight": 0,
-        "engagement_weight": 13,
+        "engagement_weight": 2.4,
         "score_breakdown": {
           "information_density": 15,
           "actionability": 12,
@@ -21499,17 +21536,18 @@
         ],
         "analyzed_reply_count": 13,
         "total_reply_count": 13,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264335,
-        "value_score": 76,
+        "value_score": 60.54,
         "content_score": 63,
-        "reply_weight": 4,
-        "favorite_weight": 9,
-        "engagement_weight": 13,
+        "reply_weight": 1.46,
+        "favorite_weight": 3.64,
+        "engagement_weight": 5.1,
         "score_breakdown": {
           "information_density": 17,
           "actionability": 17,
@@ -21538,17 +21576,18 @@
         ],
         "analyzed_reply_count": 4,
         "total_reply_count": 4,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264210,
-        "value_score": 63,
+        "value_score": 47.21,
         "content_score": 51,
-        "reply_weight": 12,
+        "reply_weight": 2.33,
         "favorite_weight": 0,
-        "engagement_weight": 12,
+        "engagement_weight": 2.33,
         "score_breakdown": {
           "information_density": 13,
           "actionability": 10,
@@ -21579,17 +21618,18 @@
         ],
         "analyzed_reply_count": 12,
         "total_reply_count": 12,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264212,
-        "value_score": 76,
+        "value_score": 60.55,
         "content_score": 64,
         "reply_weight": 0,
-        "favorite_weight": 12,
-        "engagement_weight": 12,
+        "favorite_weight": 4.23,
+        "engagement_weight": 4.23,
         "score_breakdown": {
           "information_density": 17,
           "actionability": 18,
@@ -21616,17 +21656,18 @@
         ],
         "analyzed_reply_count": 0,
         "total_reply_count": 0,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264286,
-        "value_score": 101,
+        "value_score": 82.55,
         "content_score": 89,
         "reply_weight": 0,
-        "favorite_weight": 12,
-        "engagement_weight": 12,
+        "favorite_weight": 4.23,
+        "engagement_weight": 4.23,
         "score_breakdown": {
           "information_density": 23,
           "actionability": 23,
@@ -21653,17 +21694,18 @@
         ],
         "analyzed_reply_count": 0,
         "total_reply_count": 0,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264291,
-        "value_score": 30,
+        "value_score": 19.76,
         "content_score": 18,
-        "reply_weight": 9,
-        "favorite_weight": 3,
-        "engagement_weight": 12,
+        "reply_weight": 2.1,
+        "favorite_weight": 1.82,
+        "engagement_weight": 3.92,
         "score_breakdown": {
           "information_density": 4,
           "actionability": 3,
@@ -21694,17 +21736,18 @@
         ],
         "analyzed_reply_count": 9,
         "total_reply_count": 9,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264223,
-        "value_score": 63,
+        "value_score": 49.58,
         "content_score": 52,
-        "reply_weight": 8,
-        "favorite_weight": 3,
-        "engagement_weight": 11,
+        "reply_weight": 2,
+        "favorite_weight": 1.82,
+        "engagement_weight": 3.82,
         "score_breakdown": {
           "information_density": 14,
           "actionability": 10,
@@ -21736,17 +21779,18 @@
         ],
         "analyzed_reply_count": 8,
         "total_reply_count": 8,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264296,
-        "value_score": 43,
+        "value_score": 32.68,
         "content_score": 32,
-        "reply_weight": 5,
-        "favorite_weight": 6,
-        "engagement_weight": 11,
+        "reply_weight": 1.63,
+        "favorite_weight": 2.89,
+        "engagement_weight": 4.52,
         "score_breakdown": {
           "information_density": 7,
           "actionability": 5,
@@ -21778,17 +21822,18 @@
         ],
         "analyzed_reply_count": 5,
         "total_reply_count": 5,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264306,
-        "value_score": 69,
+        "value_score": 55.68,
         "content_score": 58,
-        "reply_weight": 2,
-        "favorite_weight": 9,
-        "engagement_weight": 11,
+        "reply_weight": 1,
+        "favorite_weight": 3.64,
+        "engagement_weight": 4.64,
         "score_breakdown": {
           "information_density": 17,
           "actionability": 12,
@@ -21815,17 +21860,18 @@
         ],
         "analyzed_reply_count": 2,
         "total_reply_count": 2,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264217,
-        "value_score": 78,
+        "value_score": 64.19,
         "content_score": 68,
-        "reply_weight": 4,
-        "favorite_weight": 6,
-        "engagement_weight": 10,
+        "reply_weight": 1.46,
+        "favorite_weight": 2.89,
+        "engagement_weight": 4.35,
         "score_breakdown": {
           "information_density": 18,
           "actionability": 17,
@@ -21855,17 +21901,18 @@
         ],
         "analyzed_reply_count": 4,
         "total_reply_count": 4,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264227,
-        "value_score": 77,
+        "value_score": 63.23,
         "content_score": 67,
-        "reply_weight": 1,
-        "favorite_weight": 9,
-        "engagement_weight": 10,
+        "reply_weight": 0.63,
+        "favorite_weight": 3.64,
+        "engagement_weight": 4.27,
         "score_breakdown": {
           "information_density": 17,
           "actionability": 17,
@@ -21894,17 +21941,18 @@
         ],
         "analyzed_reply_count": 1,
         "total_reply_count": 1,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264245,
-        "value_score": 64,
+        "value_score": 50.5,
         "content_score": 55,
-        "reply_weight": 9,
+        "reply_weight": 2.1,
         "favorite_weight": 0,
-        "engagement_weight": 9,
+        "engagement_weight": 2.1,
         "score_breakdown": {
           "information_density": 15,
           "actionability": 16,
@@ -21936,17 +21984,18 @@
         ],
         "analyzed_reply_count": 9,
         "total_reply_count": 9,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264255,
-        "value_score": 54,
+        "value_score": 43.19,
         "content_score": 45,
-        "reply_weight": 6,
-        "favorite_weight": 3,
-        "engagement_weight": 9,
+        "reply_weight": 1.77,
+        "favorite_weight": 1.82,
+        "engagement_weight": 3.59,
         "score_breakdown": {
           "information_density": 11,
           "actionability": 9,
@@ -21980,17 +22029,18 @@
         ],
         "analyzed_reply_count": 6,
         "total_reply_count": 6,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264319,
-        "value_score": 44,
+        "value_score": 34.39,
         "content_score": 35,
-        "reply_weight": 6,
-        "favorite_weight": 3,
-        "engagement_weight": 9,
+        "reply_weight": 1.77,
+        "favorite_weight": 1.82,
+        "engagement_weight": 3.59,
         "score_breakdown": {
           "information_density": 9,
           "actionability": 10,
@@ -22024,17 +22074,18 @@
         ],
         "analyzed_reply_count": 6,
         "total_reply_count": 6,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264350,
-        "value_score": 71,
+        "value_score": 58.71,
         "content_score": 62,
-        "reply_weight": 3,
-        "favorite_weight": 6,
-        "engagement_weight": 9,
+        "reply_weight": 1.26,
+        "favorite_weight": 2.89,
+        "engagement_weight": 4.15,
         "score_breakdown": {
           "information_density": 17,
           "actionability": 16,
@@ -22062,17 +22113,18 @@
         ],
         "analyzed_reply_count": 3,
         "total_reply_count": 3,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264234,
-        "value_score": 63,
+        "value_score": 52.29,
         "content_score": 55,
-        "reply_weight": 2,
-        "favorite_weight": 6,
-        "engagement_weight": 8,
+        "reply_weight": 1,
+        "favorite_weight": 2.89,
+        "engagement_weight": 3.89,
         "score_breakdown": {
           "information_density": 14,
           "actionability": 16,
@@ -22101,17 +22153,18 @@
         ],
         "analyzed_reply_count": 2,
         "total_reply_count": 2,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264352,
-        "value_score": 65,
+        "value_score": 52.16,
         "content_score": 57,
-        "reply_weight": 8,
+        "reply_weight": 2,
         "favorite_weight": 0,
-        "engagement_weight": 8,
+        "engagement_weight": 2,
         "score_breakdown": {
           "information_density": 17,
           "actionability": 16,
@@ -22146,17 +22199,18 @@
         ],
         "analyzed_reply_count": 8,
         "total_reply_count": 8,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264240,
-        "value_score": 64,
+        "value_score": 52.05,
         "content_score": 57,
-        "reply_weight": 7,
+        "reply_weight": 1.89,
         "favorite_weight": 0,
-        "engagement_weight": 7,
+        "engagement_weight": 1.89,
         "score_breakdown": {
           "information_density": 12,
           "actionability": 16,
@@ -22189,17 +22243,18 @@
         ],
         "analyzed_reply_count": 7,
         "total_reply_count": 7,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264256,
-        "value_score": 93,
+        "value_score": 79.2,
         "content_score": 86,
-        "reply_weight": 1,
-        "favorite_weight": 6,
-        "engagement_weight": 7,
+        "reply_weight": 0.63,
+        "favorite_weight": 2.89,
+        "engagement_weight": 3.52,
         "score_breakdown": {
           "information_density": 23,
           "actionability": 23,
@@ -22228,17 +22283,18 @@
         ],
         "analyzed_reply_count": 1,
         "total_reply_count": 1,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264216,
-        "value_score": 68,
+        "value_score": 57.64,
         "content_score": 62,
-        "reply_weight": 3,
-        "favorite_weight": 3,
-        "engagement_weight": 6,
+        "reply_weight": 1.26,
+        "favorite_weight": 1.82,
+        "engagement_weight": 3.08,
         "score_breakdown": {
           "information_density": 13,
           "actionability": 17,
@@ -22269,17 +22325,18 @@
         ],
         "analyzed_reply_count": 3,
         "total_reply_count": 3,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264232,
-        "value_score": 52,
+        "value_score": 43.37,
         "content_score": 46,
         "reply_weight": 0,
-        "favorite_weight": 6,
-        "engagement_weight": 6,
+        "favorite_weight": 2.89,
+        "engagement_weight": 2.89,
         "score_breakdown": {
           "information_density": 13,
           "actionability": 14,
@@ -22306,17 +22363,18 @@
         ],
         "analyzed_reply_count": 0,
         "total_reply_count": 0,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264260,
-        "value_score": 82,
+        "value_score": 69.77,
         "content_score": 76,
         "reply_weight": 0,
-        "favorite_weight": 6,
-        "engagement_weight": 6,
+        "favorite_weight": 2.89,
+        "engagement_weight": 2.89,
         "score_breakdown": {
           "information_density": 21,
           "actionability": 20,
@@ -22343,17 +22401,18 @@
         ],
         "analyzed_reply_count": 0,
         "total_reply_count": 0,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264288,
-        "value_score": 57,
+        "value_score": 46.65,
         "content_score": 51,
-        "reply_weight": 6,
+        "reply_weight": 1.77,
         "favorite_weight": 0,
-        "engagement_weight": 6,
+        "engagement_weight": 1.77,
         "score_breakdown": {
           "information_density": 14,
           "actionability": 13,
@@ -22386,17 +22445,18 @@
         ],
         "analyzed_reply_count": 6,
         "total_reply_count": 6,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264302,
-        "value_score": 64,
+        "value_score": 54.12,
         "content_score": 58,
-        "reply_weight": 3,
-        "favorite_weight": 3,
-        "engagement_weight": 6,
+        "reply_weight": 1.26,
+        "favorite_weight": 1.82,
+        "engagement_weight": 3.08,
         "score_breakdown": {
           "information_density": 17,
           "actionability": 16,
@@ -22424,17 +22484,18 @@
         ],
         "analyzed_reply_count": 3,
         "total_reply_count": 3,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264325,
-        "value_score": 36,
+        "value_score": 28.17,
         "content_score": 30,
-        "reply_weight": 6,
+        "reply_weight": 1.77,
         "favorite_weight": 0,
-        "engagement_weight": 6,
+        "engagement_weight": 1.77,
         "score_breakdown": {
           "information_density": 8,
           "actionability": 2,
@@ -22464,17 +22525,18 @@
         ],
         "analyzed_reply_count": 6,
         "total_reply_count": 6,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264355,
-        "value_score": 55,
+        "value_score": 46.2,
         "content_score": 49,
-        "reply_weight": 3,
-        "favorite_weight": 3,
-        "engagement_weight": 6,
+        "reply_weight": 1.26,
+        "favorite_weight": 1.82,
+        "engagement_weight": 3.08,
         "score_breakdown": {
           "information_density": 14,
           "actionability": 12,
@@ -22505,17 +22567,18 @@
         ],
         "analyzed_reply_count": 3,
         "total_reply_count": 3,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264358,
-        "value_score": 42,
+        "value_score": 33.45,
         "content_score": 36,
-        "reply_weight": 6,
+        "reply_weight": 1.77,
         "favorite_weight": 0,
-        "engagement_weight": 6,
+        "engagement_weight": 1.77,
         "score_breakdown": {
           "information_density": 10,
           "actionability": 5,
@@ -22546,17 +22609,18 @@
         ],
         "analyzed_reply_count": 6,
         "total_reply_count": 6,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264207,
-        "value_score": 53,
+        "value_score": 45.06,
         "content_score": 48,
-        "reply_weight": 2,
-        "favorite_weight": 3,
-        "engagement_weight": 5,
+        "reply_weight": 1,
+        "favorite_weight": 1.82,
+        "engagement_weight": 2.82,
         "score_breakdown": {
           "information_density": 12,
           "actionability": 13,
@@ -22587,17 +22651,18 @@
         ],
         "analyzed_reply_count": 2,
         "total_reply_count": 2,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264225,
-        "value_score": 48,
+        "value_score": 39.47,
         "content_score": 43,
-        "reply_weight": 5,
+        "reply_weight": 1.63,
         "favorite_weight": 0,
-        "engagement_weight": 5,
+        "engagement_weight": 1.63,
         "score_breakdown": {
           "information_density": 11,
           "actionability": 8,
@@ -22627,17 +22692,18 @@
         ],
         "analyzed_reply_count": 5,
         "total_reply_count": 5,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264247,
-        "value_score": 67,
+        "value_score": 57.38,
         "content_score": 62,
-        "reply_weight": 2,
-        "favorite_weight": 3,
-        "engagement_weight": 5,
+        "reply_weight": 1,
+        "favorite_weight": 1.82,
+        "engagement_weight": 2.82,
         "score_breakdown": {
           "information_density": 17,
           "actionability": 16,
@@ -22664,17 +22730,18 @@
         ],
         "analyzed_reply_count": 2,
         "total_reply_count": 2,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264267,
-        "value_score": 75,
+        "value_score": 64.42,
         "content_score": 70,
-        "reply_weight": 2,
-        "favorite_weight": 3,
-        "engagement_weight": 5,
+        "reply_weight": 1,
+        "favorite_weight": 1.82,
+        "engagement_weight": 2.82,
         "score_breakdown": {
           "information_density": 19,
           "actionability": 18,
@@ -22704,17 +22771,18 @@
         ],
         "analyzed_reply_count": 2,
         "total_reply_count": 2,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264268,
-        "value_score": 71,
+        "value_score": 59.71,
         "content_score": 66,
-        "reply_weight": 5,
+        "reply_weight": 1.63,
         "favorite_weight": 0,
-        "engagement_weight": 5,
+        "engagement_weight": 1.63,
         "score_breakdown": {
           "information_density": 16,
           "actionability": 18,
@@ -22723,7 +22791,7 @@
           "topic_consistency": 6,
           "credibility": 3
         },
-        "keep": true,
+        "keep": false,
         "title_content_consistent": true,
         "has_reusable_information": true,
         "category": "经验与教程",
@@ -22744,17 +22812,18 @@
         ],
         "analyzed_reply_count": 5,
         "total_reply_count": 5,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264347,
-        "value_score": 53,
+        "value_score": 45.06,
         "content_score": 48,
-        "reply_weight": 2,
-        "favorite_weight": 3,
-        "engagement_weight": 5,
+        "reply_weight": 1,
+        "favorite_weight": 1.82,
+        "engagement_weight": 2.82,
         "score_breakdown": {
           "information_density": 11,
           "actionability": 13,
@@ -22785,17 +22854,18 @@
         ],
         "analyzed_reply_count": 2,
         "total_reply_count": 2,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264213,
-        "value_score": 52,
+        "value_score": 44.69,
         "content_score": 48,
-        "reply_weight": 1,
-        "favorite_weight": 3,
-        "engagement_weight": 4,
+        "reply_weight": 0.63,
+        "favorite_weight": 1.82,
+        "engagement_weight": 2.45,
         "score_breakdown": {
           "information_density": 13,
           "actionability": 8,
@@ -22825,17 +22895,18 @@
         ],
         "analyzed_reply_count": 1,
         "total_reply_count": 1,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264231,
-        "value_score": 52,
+        "value_score": 43.7,
         "content_score": 48,
-        "reply_weight": 4,
+        "reply_weight": 1.46,
         "favorite_weight": 0,
-        "engagement_weight": 4,
+        "engagement_weight": 1.46,
         "score_breakdown": {
           "information_density": 10,
           "actionability": 13,
@@ -22868,17 +22939,18 @@
         ],
         "analyzed_reply_count": 4,
         "total_reply_count": 4,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264287,
-        "value_score": 76,
+        "value_score": 64.82,
         "content_score": 72,
-        "reply_weight": 4,
+        "reply_weight": 1.46,
         "favorite_weight": 0,
-        "engagement_weight": 4,
+        "engagement_weight": 1.46,
         "score_breakdown": {
           "information_density": 19,
           "actionability": 18,
@@ -22910,17 +22982,18 @@
         ],
         "analyzed_reply_count": 4,
         "total_reply_count": 4,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264300,
-        "value_score": 66,
+        "value_score": 57.01,
         "content_score": 62,
-        "reply_weight": 1,
-        "favorite_weight": 3,
-        "engagement_weight": 4,
+        "reply_weight": 0.63,
+        "favorite_weight": 1.82,
+        "engagement_weight": 2.45,
         "score_breakdown": {
           "information_density": 19,
           "actionability": 18,
@@ -22947,17 +23020,18 @@
         ],
         "analyzed_reply_count": 1,
         "total_reply_count": 1,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264314,
-        "value_score": 64,
+        "value_score": 54.26,
         "content_score": 60,
-        "reply_weight": 4,
+        "reply_weight": 1.46,
         "favorite_weight": 0,
-        "engagement_weight": 4,
+        "engagement_weight": 1.46,
         "score_breakdown": {
           "information_density": 14,
           "actionability": 14,
@@ -22986,17 +23060,18 @@
         ],
         "analyzed_reply_count": 4,
         "total_reply_count": 4,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264323,
-        "value_score": 31,
+        "value_score": 25.22,
         "content_score": 27,
-        "reply_weight": 4,
+        "reply_weight": 1.46,
         "favorite_weight": 0,
-        "engagement_weight": 4,
+        "engagement_weight": 1.46,
         "score_breakdown": {
           "information_density": 5,
           "actionability": 8,
@@ -23023,17 +23098,18 @@
         ],
         "analyzed_reply_count": 4,
         "total_reply_count": 4,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264246,
-        "value_score": 65,
+        "value_score": 55.82,
         "content_score": 62,
-        "reply_weight": 3,
+        "reply_weight": 1.26,
         "favorite_weight": 0,
-        "engagement_weight": 3,
+        "engagement_weight": 1.26,
         "score_breakdown": {
           "information_density": 16,
           "actionability": 20,
@@ -23064,17 +23140,18 @@
         ],
         "analyzed_reply_count": 3,
         "total_reply_count": 3,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264248,
-        "value_score": 53,
+        "value_score": 45.82,
         "content_score": 50,
         "reply_weight": 0,
-        "favorite_weight": 3,
-        "engagement_weight": 3,
+        "favorite_weight": 1.82,
+        "engagement_weight": 1.82,
         "score_breakdown": {
           "information_density": 12,
           "actionability": 16,
@@ -23102,17 +23179,18 @@
         ],
         "analyzed_reply_count": 0,
         "total_reply_count": 0,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264263,
-        "value_score": 64,
+        "value_score": 55.5,
         "content_score": 61,
         "reply_weight": 0,
-        "favorite_weight": 3,
-        "engagement_weight": 3,
+        "favorite_weight": 1.82,
+        "engagement_weight": 1.82,
         "score_breakdown": {
           "information_density": 17,
           "actionability": 16,
@@ -23139,17 +23217,18 @@
         ],
         "analyzed_reply_count": 0,
         "total_reply_count": 0,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264275,
-        "value_score": 38,
+        "value_score": 32.06,
         "content_score": 35,
-        "reply_weight": 3,
+        "reply_weight": 1.26,
         "favorite_weight": 0,
-        "engagement_weight": 3,
+        "engagement_weight": 1.26,
         "score_breakdown": {
           "information_density": 8,
           "actionability": 8,
@@ -23181,17 +23260,18 @@
         ],
         "analyzed_reply_count": 3,
         "total_reply_count": 3,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264295,
-        "value_score": 25,
+        "value_score": 21.18,
         "content_score": 22,
         "reply_weight": 0,
-        "favorite_weight": 3,
-        "engagement_weight": 3,
+        "favorite_weight": 1.82,
+        "engagement_weight": 1.82,
         "score_breakdown": {
           "information_density": 4,
           "actionability": 3,
@@ -23219,17 +23299,18 @@
         ],
         "analyzed_reply_count": 0,
         "total_reply_count": 0,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264297,
-        "value_score": 79,
+        "value_score": 68.14,
         "content_score": 76,
-        "reply_weight": 3,
+        "reply_weight": 1.26,
         "favorite_weight": 0,
-        "engagement_weight": 3,
+        "engagement_weight": 1.26,
         "score_breakdown": {
           "information_density": 21,
           "actionability": 19,
@@ -23259,17 +23340,18 @@
         ],
         "analyzed_reply_count": 3,
         "total_reply_count": 3,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264321,
-        "value_score": 27,
+        "value_score": 22.38,
         "content_score": 24,
-        "reply_weight": 3,
+        "reply_weight": 1.26,
         "favorite_weight": 0,
-        "engagement_weight": 3,
+        "engagement_weight": 1.26,
         "score_breakdown": {
           "information_density": 5,
           "actionability": 3,
@@ -23299,17 +23381,18 @@
         ],
         "analyzed_reply_count": 3,
         "total_reply_count": 3,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264333,
-        "value_score": 85,
+        "value_score": 73.98,
         "content_score": 82,
         "reply_weight": 0,
-        "favorite_weight": 3,
-        "engagement_weight": 3,
+        "favorite_weight": 1.82,
+        "engagement_weight": 1.82,
         "score_breakdown": {
           "information_density": 21,
           "actionability": 21,
@@ -23336,17 +23419,18 @@
         ],
         "analyzed_reply_count": 0,
         "total_reply_count": 0,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264351,
-        "value_score": 27,
+        "value_score": 22.38,
         "content_score": 24,
-        "reply_weight": 3,
+        "reply_weight": 1.26,
         "favorite_weight": 0,
-        "engagement_weight": 3,
+        "engagement_weight": 1.26,
         "score_breakdown": {
           "information_density": 7,
           "actionability": 3,
@@ -23377,17 +23461,18 @@
         ],
         "analyzed_reply_count": 3,
         "total_reply_count": 3,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264354,
-        "value_score": 67,
+        "value_score": 57.58,
         "content_score": 64,
-        "reply_weight": 3,
+        "reply_weight": 1.26,
         "favorite_weight": 0,
-        "engagement_weight": 3,
+        "engagement_weight": 1.26,
         "score_breakdown": {
           "information_density": 16,
           "actionability": 19,
@@ -23417,17 +23502,18 @@
         ],
         "analyzed_reply_count": 3,
         "total_reply_count": 3,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264357,
-        "value_score": 35,
+        "value_score": 29.42,
         "content_score": 32,
-        "reply_weight": 3,
+        "reply_weight": 1.26,
         "favorite_weight": 0,
-        "engagement_weight": 3,
+        "engagement_weight": 1.26,
         "score_breakdown": {
           "information_density": 8,
           "actionability": 5,
@@ -23459,17 +23545,18 @@
         ],
         "analyzed_reply_count": 3,
         "total_reply_count": 3,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264292,
-        "value_score": 16,
+        "value_score": 13.32,
         "content_score": 14,
-        "reply_weight": 2,
+        "reply_weight": 1,
         "favorite_weight": 0,
-        "engagement_weight": 2,
+        "engagement_weight": 1,
         "score_breakdown": {
           "information_density": 4,
           "actionability": 0,
@@ -23500,17 +23587,18 @@
         ],
         "analyzed_reply_count": 2,
         "total_reply_count": 2,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264308,
-        "value_score": 17,
+        "value_score": 14.2,
         "content_score": 15,
-        "reply_weight": 2,
+        "reply_weight": 1,
         "favorite_weight": 0,
-        "engagement_weight": 2,
+        "engagement_weight": 1,
         "score_breakdown": {
           "information_density": 3,
           "actionability": 1,
@@ -23539,17 +23627,18 @@
         ],
         "analyzed_reply_count": 2,
         "total_reply_count": 2,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264337,
-        "value_score": 26,
+        "value_score": 22.12,
         "content_score": 24,
-        "reply_weight": 2,
+        "reply_weight": 1,
         "favorite_weight": 0,
-        "engagement_weight": 2,
+        "engagement_weight": 1,
         "score_breakdown": {
           "information_density": 5,
           "actionability": 3,
@@ -23579,17 +23668,18 @@
         ],
         "analyzed_reply_count": 2,
         "total_reply_count": 2,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264345,
-        "value_score": 42,
+        "value_score": 36.2,
         "content_score": 40,
-        "reply_weight": 2,
+        "reply_weight": 1,
         "favorite_weight": 0,
-        "engagement_weight": 2,
+        "engagement_weight": 1,
         "score_breakdown": {
           "information_density": 10,
           "actionability": 7,
@@ -23619,17 +23709,18 @@
         ],
         "analyzed_reply_count": 2,
         "total_reply_count": 2,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264228,
-        "value_score": 35,
+        "value_score": 30.55,
         "content_score": 34,
-        "reply_weight": 1,
+        "reply_weight": 0.63,
         "favorite_weight": 0,
-        "engagement_weight": 1,
+        "engagement_weight": 0.63,
         "score_breakdown": {
           "information_density": 10,
           "actionability": 4,
@@ -23658,17 +23749,18 @@
         ],
         "analyzed_reply_count": 1,
         "total_reply_count": 1,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264252,
-        "value_score": 26,
+        "value_score": 22.63,
         "content_score": 25,
-        "reply_weight": 1,
+        "reply_weight": 0.63,
         "favorite_weight": 0,
-        "engagement_weight": 1,
+        "engagement_weight": 0.63,
         "score_breakdown": {
           "information_density": 7,
           "actionability": 2,
@@ -23698,17 +23790,18 @@
         ],
         "analyzed_reply_count": 1,
         "total_reply_count": 1,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264264,
-        "value_score": 77,
+        "value_score": 67.51,
         "content_score": 76,
-        "reply_weight": 1,
+        "reply_weight": 0.63,
         "favorite_weight": 0,
-        "engagement_weight": 1,
+        "engagement_weight": 0.63,
         "score_breakdown": {
           "information_density": 21,
           "actionability": 20,
@@ -23735,17 +23828,18 @@
         ],
         "analyzed_reply_count": 1,
         "total_reply_count": 1,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264269,
-        "value_score": 13,
+        "value_score": 11.19,
         "content_score": 12,
-        "reply_weight": 1,
+        "reply_weight": 0.63,
         "favorite_weight": 0,
-        "engagement_weight": 1,
+        "engagement_weight": 0.63,
         "score_breakdown": {
           "information_density": 3,
           "actionability": 1,
@@ -23773,17 +23867,18 @@
         ],
         "analyzed_reply_count": 1,
         "total_reply_count": 1,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264301,
-        "value_score": 9,
+        "value_score": 7.67,
         "content_score": 8,
-        "reply_weight": 1,
+        "reply_weight": 0.63,
         "favorite_weight": 0,
-        "engagement_weight": 1,
+        "engagement_weight": 0.63,
         "score_breakdown": {
           "information_density": 2,
           "actionability": 0,
@@ -23813,17 +23908,18 @@
         ],
         "analyzed_reply_count": 1,
         "total_reply_count": 1,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264304,
-        "value_score": 50,
+        "value_score": 43.75,
         "content_score": 49,
-        "reply_weight": 1,
+        "reply_weight": 0.63,
         "favorite_weight": 0,
-        "engagement_weight": 1,
+        "engagement_weight": 0.63,
         "score_breakdown": {
           "information_density": 15,
           "actionability": 12,
@@ -23851,17 +23947,18 @@
         ],
         "analyzed_reply_count": 1,
         "total_reply_count": 1,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264315,
-        "value_score": 13,
+        "value_score": 11.19,
         "content_score": 12,
-        "reply_weight": 1,
+        "reply_weight": 0.63,
         "favorite_weight": 0,
-        "engagement_weight": 1,
+        "engagement_weight": 0.63,
         "score_breakdown": {
           "information_density": 4,
           "actionability": 3,
@@ -23889,17 +23986,18 @@
         ],
         "analyzed_reply_count": 1,
         "total_reply_count": 1,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264332,
-        "value_score": 4,
+        "value_score": 3.27,
         "content_score": 3,
-        "reply_weight": 1,
+        "reply_weight": 0.63,
         "favorite_weight": 0,
-        "engagement_weight": 1,
+        "engagement_weight": 0.63,
         "score_breakdown": {
           "information_density": 1,
           "actionability": 0,
@@ -23924,17 +24022,18 @@
         ],
         "analyzed_reply_count": 1,
         "total_reply_count": 1,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       },
       {
         "status": "success",
         "model": "gpt-6.1-terra",
         "topic_id": 1264339,
-        "value_score": 26,
+        "value_score": 22.63,
         "content_score": 25,
-        "reply_weight": 1,
+        "reply_weight": 0.63,
         "favorite_weight": 0,
-        "engagement_weight": 1,
+        "engagement_weight": 0.63,
         "score_breakdown": {
           "information_density": 6,
           "actionability": 3,
@@ -23963,9 +24062,12 @@
         ],
         "analyzed_reply_count": 1,
         "total_reply_count": 1,
-        "input_truncated": false
+        "input_truncated": false,
+        "scoring_version": "value-v2"
       }
-    ]
+    ],
+    "scoring_version": "value-v2",
+    "value_threshold": 60
   },
   "nodeSummary": [
     {

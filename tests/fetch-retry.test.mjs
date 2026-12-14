@@ -26,6 +26,7 @@ async function copyRuntime(tempDir) {
   await fs.mkdir(path.join(tempDir, 'lib'), { recursive: true });
   await Promise.all([
     fs.copyFile(new URL('../fetch_v2ex_yesterday.mjs', import.meta.url), path.join(tempDir, 'fetch_v2ex_yesterday.mjs')),
+    fs.copyFile(new URL('../lib/value-score.mjs', import.meta.url), path.join(tempDir, 'lib/value-score.mjs')),
     fs.copyFile(new URL('../lib/openai-analysis.mjs', import.meta.url), path.join(tempDir, 'lib/openai-analysis.mjs')),
     fs.copyFile(new URL('../lib/report-renderer.mjs', import.meta.url), path.join(tempDir, 'lib/report-renderer.mjs')),
     fs.copyFile(new URL('../lib/secret-redaction.mjs', import.meta.url), path.join(tempDir, 'lib/secret-redaction.mjs')),
@@ -158,7 +159,7 @@ test('retries a 522 response, records it, and continues the topic scan', async (
   assert.equal(replyArchive.topics.length, 1);
 });
 
-test('downloads replies and calls OpenAI only for the top 100 eligible topics', async (t) => {
+test('downloads replies and calls OpenAI for 100 candidates including evidence-based picks', async (t) => {
   const replyRequests = [];
   const analysisRequests = [];
   const server = http.createServer(async (req, res) => {
@@ -200,7 +201,7 @@ test('downloads replies and calls OpenAI only for the top 100 eligible topics', 
     res.end(JSON.stringify({ success: true, result: {
       id,
       title: `测试主题 ${id}`,
-      content: '可复用的测试方法',
+      content: id === 2 ? '实测用时从 30 秒降至 5 秒。' + '说明复现步骤和测试方法。'.repeat(10) : '可复用的测试方法',
       url: `https://www.v2ex.com/t/${id}`,
       created: shanghaiEpoch('2026-08-03'),
       replies: id === 1 || id === 108 ? 0 : id >= 106 ? 10000 : id,
@@ -233,7 +234,8 @@ test('downloads replies and calls OpenAI only for the top 100 eligible topics', 
     stdio: ['ignore', 'pipe', 'pipe'],
   });
   assert.equal(result.code, 0, result.stderr);
-  const expectedIds = [1, ...Array.from({ length: 99 }, (_, index) => 105 - index)];
+  const expectedIds = [1, ...Array.from({ length: 79 }, (_, index) => 105 - index), 2,
+    ...Array.from({ length: 19 }, (_, index) => 26 - index)];
   assert.deepEqual(replyRequests, expectedIds);
   assert.deepEqual(analysisRequests, expectedIds);
   const raw = JSON.parse(await fs.readFile(path.join(tempDir, 'v2ex_2026-08-03_raw.json'), 'utf8'));
@@ -245,12 +247,16 @@ test('downloads replies and calls OpenAI only for the top 100 eligible topics', 
   assert.equal(raw.counts.included, 100);
   assert.equal(raw.counts.analysisSuccess, 100);
   assert.equal(raw.openai.stats.requested, 100);
+  assert.equal(raw.openai.selection.discovery_slots, 20);
+  assert.equal(raw.openai.scoring_version, 'value-v2');
+  assert.ok(raw.openai.analyses.every(a => a.value_score <= 100 && a.engagement_weight <= 12));
   assert.deepEqual(raw.includedTopics.map((topic) => topic.id), expectedIds);
   const archive = JSON.parse(await fs.readFile(path.join(tempDir, 'v2ex_yesterday_data/replies_2026-08-03.json'), 'utf8'));
   assert.deepEqual(archive.topics.map((item) => item.topic.id), expectedIds);
   const report = await fs.readFile(path.join(tempDir, 'v2ex_2026-08-03_report.md'), 'utf8');
   assert.equal((report.match(/class="topic-card"/g) || []).length, 100);
-  assert.doesNotMatch(report, /data-topic-id="(?:2|3|4|5|6|106|107|108)"/);
+  assert.match(report, /data-topic-id="2"/);
+  assert.doesNotMatch(report, /data-topic-id="(?:3|4|5|6|7|106|107|108)"/);
 });
 
 for (const gapStatus of [404, 522]) {
