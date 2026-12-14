@@ -23,7 +23,7 @@ test('report home keeps the page content-first', async () => {
 
   assert.match(layout, /<article class="report">\s*\{\{ content \}\}/);
   assert.match(layout, /<span>V2EX 每日热点回顾<\/span>/);
-  assert.match(layout, /<h1 class="kicker"><time datetime="\{\{ page\.target_date \}\}">\{\{ page\.target_date \| date: "%Y年%m月%d日" \}\}<\/time>热点内容<\/h1>/);
+  assert.match(layout, /<h1 class="kicker"><time datetime="\{\{ issue_date \}\}">\{\{ issue\.target_date \| date: "%Y年%m月%d日" \}\}<\/time>热点内容<\/h1>/);
   assert.match(layout, /\.kicker\s*\{[^}]*color: var\(--ink\)[^}]*font-size: 46px[^}]*font-weight: 450/s);
   assert.doesNotMatch(layout, /kicker-date|kicker-label/);
   assert.match(layout, /\.topic-card > summary/);
@@ -142,4 +142,13 @@ test('site header aligns the unofficial mark with the sidebar and keeps the foot
   assert.match(layout, /href="https:\/\/github\.com\/neilwong2012\/v2ex\.top"/);
   assert.match(layout, />GitHub · v2ex\.top<\/a>/);
   assert.doesNotMatch(layout, /热点回顾仅供参考/);
+});
+
+test('shows dated fallback content only on a blocked landing page and uses that issue’s tags', async () => {
+  const layout = await fs.readFile(new URL('../docs/_layouts/report-home.html', import.meta.url), 'utf8');
+  assert.ok(layout.includes("page.status == 'blocked' and page.layout == 'report-home'"));
+  assert.ok(layout.includes('assign content = issue.content'));
+  assert.ok(layout.includes('page.report_url | relative_url'));
+  assert.ok(layout.includes('site.data.archive_tags[issue_date] | jsonify | escape'));
+  assert.ok(layout.includes('id="tag-filter"'));
 });

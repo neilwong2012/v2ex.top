@@ -16,6 +16,7 @@ on:
         type: string
 
 permissions:
+  actions: read
   contents: write
   pages: write
   id-token: write
@@ -39,18 +40,20 @@ jobs:
           node-version: "24"
       - name: Verify OpenAI analysis
         env:
+          OPENAI_REASONING_EFFORT: ${{ vars.OPENAI_REASONING_EFFORT }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: |
           node --input-type=module <<'JS'
-          import { analyzeTopicsWithOpenAI } from './lib/openai-analysis.mjs';
+          import { DEFAULT_EFFORT, analyzeTopicsWithOpenAI } from './lib/openai-analysis.mjs';
           const topic = {
             id: 1, title: '如何验证备份可以恢复',
             content: '每周把数据库备份恢复到隔离环境，对照表和视图清单、行数，抽查关键记录，并记录恢复耗时。',
           };
           const [result] = await analyzeTopicsWithOpenAI([{ topic, replies: [] }], { maxRetries: 0 });
           if (result.status !== 'success') throw new Error(result.error);
-          console.log('Validated one topic with', result.model);
+          if (result.tags.length < 2) throw new Error('No topic-specific tags');
+          console.log('Validated one topic with', result.model, process.env.OPENAI_REASONING_EFFORT || DEFAULT_EFFORT, result.tags);
           JS
 
   report:
@@ -74,6 +77,7 @@ jobs:
         id: run_report
         env:
           V2EX_TOKEN: ${{ secrets.V2EX_TOKEN }}
+          OPENAI_REASONING_EFFORT: ${{ vars.OPENAI_REASONING_EFFORT }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           V2EX_DATE: ${{ inputs.target_date }}
@@ -117,11 +121,26 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: _site
+
+      - name: Wait for the uploaded Pages artifact to be listed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for delay in 1 2 4 8 16; do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages-$GITHUB_RUN_ATTEMPT" --jq '.total_count' | grep -qx 1; then
+              exit 0
+            fi
+            sleep "$delay"
+          done
+          exit 1
 
       - name: Deploy Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
 
       - name: Fail if report was blocked
         if: steps.run_report.outputs.report_status == 'blocked'

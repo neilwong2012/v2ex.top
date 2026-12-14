@@ -3,8 +3,17 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ site.title }}{% if page.target_date %} · {{ page.target_date }}{% endif %}</title>
-    <meta name="description" content="{{ page.summary | default: site.description | strip_html | escape }}">
+    {% assign issue = page %}
+    {% if page.status == 'blocked' and page.layout == 'report-home' %}
+      {% assign last_success = site.posts | where: "status", "success" | first %}
+      {% if last_success %}
+        {% assign issue = last_success %}
+        {% assign content = issue.content %}
+      {% endif %}
+    {% endif %}
+    {% assign issue_date = issue.target_date | date: "%Y-%m-%d" %}
+    <title>{{ site.title }}{% if page.target_date %} · {{ issue_date }}{% endif %}</title>
+    <meta name="description" content="{{ issue.summary | default: site.description | strip_html | escape }}">
     <meta name="theme-color" content="#e53935">
     <link rel="canonical" href="{{ page.url | absolute_url }}">
     <link rel="icon" type="image/svg+xml" href="{{ '/assets/v2ex-hot-icon.svg' | relative_url }}">
@@ -144,6 +153,34 @@
         color: var(--danger);
         font-size: 14px;
       }
+      .blocked-note { grid-column: 1 / -1; }
+      .blocked-note a { text-decoration: underline; }
+      #tag-filter {
+        border-bottom: 1px solid var(--line);
+        padding: 0 0 16px;
+        margin-bottom: 12px;
+        scroll-margin-top: 76px;
+      }
+      .tag-summary, .tag-options, .topic-tags { display: flex; flex-wrap: wrap; align-items: center; }
+      .tag-summary { justify-content: space-between; margin-bottom: 10px; font-size: 13px; }
+      .tag-summary [role=status] { color: var(--muted); }
+      .tag-options { gap: 7px; }
+      .tag-option, .tag-more, .topic-tag {
+        cursor: pointer;
+        color: var(--text-2);
+        font: 500 13px/1.5 var(--font-sans);
+        background: none;
+        padding: 0;
+        border: 0;
+      }
+      .tag-option { padding: 6px 11px; border-radius: 16px; background: var(--soft); }
+      .tag-option:hover, .tag-more:hover, .topic-tag:hover, .topic-tag[aria-pressed=true] { color: var(--accent-strong); }
+      .tag-option[aria-pressed=true] { background: var(--accent-strong); color: white; }
+      .tag-more { padding: 6px 0; color: var(--accent-strong); }
+      .topic-label { min-width: 0; flex: 1; overflow-wrap: anywhere; }
+      .topic-tags { gap: 0 12px; margin-top: 4px; }
+      .topic-tag { font-size: 12px; color: var(--muted); min-height: 25px; overflow-wrap: anywhere; }
+      .topic-tag:hover, .topic-tag[aria-pressed=true] { text-decoration: underline; }
       .report { min-width: 0; }
       .report > h1:first-of-type { display: none; }
       .status-success .report > blockquote:first-child { display: none; }
@@ -544,7 +581,7 @@
       }
     </style>
   </head>
-  <body class="status-{{ page.status | default: 'success' }}">
+  <body class="status-{{ issue.status | default: 'success' }}">
     <header class="site-header">
       <div class="site-header-inner">
         <a class="brand" href="{{ '/' | relative_url }}">
@@ -558,20 +595,26 @@
     <main class="page-shell">
       <div class="content-column">
         <header class="report-header">
-          <h1 class="kicker"><time datetime="{{ page.target_date }}">{{ page.target_date | date: "%Y年%m月%d日" }}</time>热点内容</h1>
+          <h1 class="kicker"><time datetime="{{ issue_date }}">{{ issue.target_date | date: "%Y年%m月%d日" }}</time>热点内容</h1>
           <div class="mobile-date-jump">
             <label for="report-date-select">切换日期</label>
             <select id="report-date-select" aria-label="选择日期">
               {% for post in site.posts %}
-                <option value="{{ post.url | relative_url }}"{% if post.target_date == page.target_date %} selected{% endif %}>{{ post.target_date | default: post.date | date: "%Y-%m-%d" }}</option>
+                <option value="{{ post.url | relative_url }}"{% if post.target_date == issue.target_date %} selected{% endif %}>{{ post.target_date | default: post.date | date: "%Y-%m-%d" }}</option>
               {% endfor %}
             </select>
           </div>
-          {% if page.status == 'blocked' %}
+          {% if page.status == 'blocked' and issue.status == 'success' %}
+            <p class="blocked-note">{{ page.target_date }} 日报生成受阻，当前展示最近一期成功生成的日报。<a href="{{ page.report_url | relative_url }}">查看诊断</a></p>
+          {% elsif page.status == 'blocked' %}
             <p class="blocked-note">本期报告生成受阻，正文保留诊断信息供排查。</p>
           {% endif %}
         </header>
 
+        <section id="tag-filter" aria-label="按标签筛选" hidden data-archive="{{ site.data.archive_tags[issue_date] | jsonify | escape }}">
+          <div class="tag-summary"><strong>按标签筛选</strong><span role="status"></span></div>
+          <div class="tag-options"><button type="button" class="tag-more" hidden>更多标签</button></div>
+        </section>
         <article class="report">
           {{ content }}
         </article>
@@ -581,7 +624,7 @@
         <h2>往期热点</h2>
         <nav class="date-list" aria-label="日期列表">
         {% for post in site.posts %}
-          <a class="date-link{% if post.target_date == page.target_date %} is-current{% endif %}" href="{{ post.url | relative_url }}"{% if post.target_date == page.target_date %} aria-current="page"{% endif %}>{{ post.target_date | default: post.date | date: "%Y-%m-%d" }}</a>
+          <a class="date-link{% if post.target_date == issue.target_date %} is-current{% endif %}" href="{{ post.url | relative_url }}"{% if post.target_date == issue.target_date %} aria-current="page"{% endif %}>{{ post.target_date | default: post.date | date: "%Y-%m-%d" }}</a>
         {% endfor %}
         </nav>
       </aside>
@@ -593,6 +636,7 @@
       </div>
     </footer>
 
+    <script src="{{ '/assets/topic-tags.js' | relative_url }}" defer></script>
     <script>
       (() => {
         const select = document.getElementById('report-date-select');

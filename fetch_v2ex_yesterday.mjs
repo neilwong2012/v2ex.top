@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import { spawnSync } from 'node:child_process';
-import { DEFAULT_MODEL, analyzeTopicsWithOpenAI, isAnalysisCandidate, MAX_ANALYSIS_TOPICS, selectAnalysisTopics } from './lib/openai-analysis.mjs';
+import { DEFAULT_EFFORT, DEFAULT_MODEL, analyzeTopicsWithOpenAI, isAnalysisCandidate, MAX_ANALYSIS_TOPICS, selectAnalysisTopics } from './lib/openai-analysis.mjs';
 import { renderValueReport } from './lib/report-renderer.mjs';
 import { scrubSecrets } from './lib/secret-redaction.mjs';
 
@@ -605,9 +605,11 @@ async function main() {
     }), null, 2));
     const analysisEnabled = process.env.V2EX_SKIP_AI !== '1';
     const model = process.env.OPENAI_MODEL || DEFAULT_MODEL;
+    const effort = process.env.OPENAI_REASONING_EFFORT || DEFAULT_EFFORT;
     const analysisResults = analysisEnabled
       ? await analyzeTopicsWithOpenAI(analysisReplyBag, {
           model,
+          effort,
           onProgress: ({ completed, total, succeeded, failed }) => {
             if (completed % 10 === 0 || completed === total) {
               console.error(`OpenAI analysis ${completed}/${total}: success=${succeeded}, failed=${failed}`);
@@ -679,6 +681,7 @@ async function main() {
       openai: {
         enabled: analysisEnabled,
         model,
+        reasoning_effort: effort,
         selection: {
           limit: MAX_ANALYSIS_TOPICS,
           score: 'stars * 3 + replies',

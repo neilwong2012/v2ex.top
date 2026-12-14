@@ -1,6 +1,6 @@
 # Daily V2EX Yesterday Report
 
-This repository downloads yesterday's V2EX topics and replies, uses OpenAI GPT-5.4 mini to select high-value content, and publishes the generated Markdown report to GitHub Pages.
+This repository downloads yesterday's V2EX topics and replies, uses OpenAI GPT-6.1 Terra to select high-value content, and publishes the generated Markdown report to GitHub Pages.
 
 The report uses the Asia/Shanghai date boundary and always excludes `二手交易` and `推广` from analysis and recommendations. Topics with neither replies nor favorites are also excluded. Before fetching replies or calling OpenAI, eligible topics are ranked by `favorites × 3 + replies × 1` in descending order, with lower topic IDs first on ties. Only the top 100 topics are analyzed; when fewer qualify, all qualifying topics are analyzed. Topics beyond the limit are discarded from reply collection, AI analysis, and recommendations, with their count recorded as `counts.excludedByLimit`.
 
@@ -31,7 +31,8 @@ Optional variables:
 - `V2EX_API_MAX_RETRIES=3`: retries for network errors and transient HTTP responses (408, 425, 429, and 5xx).
 - `V2EX_API_RETRY_BASE_MS=500`: initial retry delay; subsequent retries use exponential backoff.
 - `V2EX_API_RETRY_MAX_MS=5000`: maximum delay between retries.
-- `OPENAI_MODEL=gpt-5.4-mini`: model used for per-topic analysis. In Actions, set the optional repository variable `OPENAI_MODEL` to override it.
+- `OPENAI_MODEL=gpt-6.1-terra`: model used for per-topic analysis. In Actions, set the optional repository variable `OPENAI_MODEL` to override it.
+- `OPENAI_REASONING_EFFORT=low` sets reasoning for each topic. The same optional Actions variable overrides this default.
 - `OPENAI_CONCURRENCY=4`: number of concurrent topic analyses.
 - `OPENAI_VALUE_THRESHOLD=70`: minimum validated score required to keep a topic.
 - `OPENAI_MIN_SUCCESS_RATIO=0.8`: block publication when too many analyses fail.
@@ -68,3 +69,9 @@ If the API is blocked, the report script writes:
 - `v2ex_YYYY-MM-DD_report_blocked.md`
 
 The publishing script can also publish the blocked report so the Pages site reflects the failed run.
+
+## Topic filters
+
+Each new report stores the category and up to three short topic tags in the analysis. The V2EX node fills a spare slot. Select a tag on a card or in the filter bar to narrow the current date's list. The URL parameter `tag` preserves the selection for sharing and browser history. “全部” clears it.
+
+For older cards without inline tags, `node scripts/index_archive_tags.mjs` builds `docs/_data/archive_tags.json` from published categories and node names without making API requests. Each page embeds only its own date's entries. If the latest collection is blocked, the homepage shows the most recent successful issue with its original date and a link to the failed run's report. Dated reports keep their original status.
