@@ -7,7 +7,7 @@ import {
   isAnalysisCandidate,
   MIN_CONTENT_SCORE,
   replyWeightForCount,
-} from '../lib/deepseek-analysis.mjs';
+} from '../lib/openai-analysis.mjs';
 
 const timezone = 'Asia/Shanghai';
 const targetDate = process.env.V2EX_DATE || getShanghaiDateOffset(-1);
@@ -118,12 +118,12 @@ function buildSummary(payload, status) {
     return `API 抓取失败，已发布阻塞诊断。`;
   }
   const counts = payload?.counts || {};
-  return `昨日主题 ${counts.allCreated ?? 0} 个，过滤 ${counts.excluded ?? 0} 个，DeepSeek 分析 ${counts.analysisSuccess ?? 0} 个，保留高价值内容 ${countValuable(payload)} 个。`;
+  return `昨日主题 ${counts.allCreated ?? 0} 个，过滤 ${counts.excluded ?? 0} 个，${payload?.openai ? 'OpenAI' : 'DeepSeek'} 分析 ${counts.analysisSuccess ?? 0} 个，保留高价值内容 ${countValuable(payload)} 个。`;
 }
 
 function withEngagementWeight(item, topic) {
   if (item?.status !== 'success') return item;
-  const threshold = Number(process.env.DEEPSEEK_VALUE_THRESHOLD || 70);
+  const threshold = Number(process.env.OPENAI_VALUE_THRESHOLD || 70);
   const contentScore = Number(item.content_score ?? item.value_score ?? 0);
   const replyWeight = replyWeightForCount(topic?.replies || 0);
   const favoriteWeight = favoriteWeightForCount(topic?.stars || 0);
@@ -141,9 +141,9 @@ function withEngagementWeight(item, topic) {
 }
 
 function countValuable(payload) {
-  const analyses = payload?.deepseek?.analyses;
+  const analyses = (payload?.openai ?? payload?.deepseek)?.analyses;
   if (Array.isArray(analyses)) {
-    const threshold = Number(process.env.DEEPSEEK_VALUE_THRESHOLD || 70);
+    const threshold = Number(process.env.OPENAI_VALUE_THRESHOLD || 70);
     const topicById = new Map((payload.includedTopics || []).map((topic) => [Number(topic.id), topic]));
     return analyses
       .map((item) => withEngagementWeight(item, topicById.get(Number(item.topic_id))))
@@ -157,13 +157,14 @@ function countValuable(payload) {
 function buildPublicPayload(payload) {
   if (!payload?.counts) return payload;
   const topicById = new Map((payload.includedTopics || []).map((topic) => [Number(topic.id), topic]));
-  const analyses = Array.isArray(payload.deepseek?.analyses)
-    ? payload.deepseek.analyses.map((item) => withEngagementWeight(item, topicById.get(Number(item.topic_id))))
+  const provider = payload.openai ? 'openai' : 'deepseek';
+  const analyses = Array.isArray(payload[provider]?.analyses)
+    ? payload[provider].analyses.map((item) => withEngagementWeight(item, topicById.get(Number(item.topic_id))))
     : null;
   return {
     ...payload,
     counts: { ...payload.counts, valuable: countValuable(payload) },
-    ...(analyses ? { deepseek: { ...payload.deepseek, analyses } } : {}),
+    ...(analyses ? { [provider]: { ...payload[provider], analyses } } : {}),
   };
 }
 

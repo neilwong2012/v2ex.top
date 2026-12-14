@@ -5,7 +5,7 @@ import {
   isAnalysisCandidate,
   MIN_CONTENT_SCORE,
   replyWeightForCount,
-} from '../lib/deepseek-analysis.mjs';
+} from '../lib/openai-analysis.mjs';
 import { renderValueReport } from '../lib/report-renderer.mjs';
 import { scrubSecrets } from '../lib/secret-redaction.mjs';
 
@@ -15,13 +15,14 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(targetDate || '')) {
   throw new Error('V2EX_DATE must be provided as YYYY-MM-DD');
 }
 
-const threshold = Number(process.env.DEEPSEEK_VALUE_THRESHOLD || 70);
+const threshold = Number(process.env.OPENAI_VALUE_THRESHOLD || 70);
 const rawUrl = new URL(`../v2ex_${targetDate}_raw.json`, import.meta.url);
 const reportUrl = new URL(`../v2ex_${targetDate}_report.md`, import.meta.url);
 const raw = scrubSecrets(JSON.parse(await fs.readFile(rawUrl, 'utf8')));
 const topics = Array.isArray(raw.includedTopics) ? raw.includedTopics.filter(isAnalysisCandidate) : [];
 const topicById = new Map(topics.map((topic) => [Number(topic.id), topic]));
-const valuableAnalyses = (raw.deepseek?.analyses || [])
+const analysis = raw.openai ?? raw.deepseek;
+const valuableAnalyses = (analysis?.analyses || [])
   .filter((item) => item.status === 'success' && item.keep)
   .filter((item) => topicById.has(Number(item.topic_id)))
   .map((item) => {
@@ -53,8 +54,7 @@ const report = renderValueReport({
   excludedTopics: raw.excludedTopics,
   includedTopics: topics,
   valuableAnalyses,
-  analysisStats: raw.deepseek?.stats,
-  deepseekModel: raw.deepseek?.model || 'deepseek-v4-flash',
+  analysisStats: analysis?.stats,
   downloadedReplyCount: raw.counts?.replies || 0,
   replyFetchErrors: Number(raw.replyFetchErrors ?? raw.replyBag?.filter((item) => item.error).length ?? 0),
   timezone,

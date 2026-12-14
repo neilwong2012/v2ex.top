@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import { spawnSync } from 'node:child_process';
-import { analyzeTopicsWithDeepSeek, isAnalysisCandidate, MAX_ANALYSIS_TOPICS, selectAnalysisTopics } from './lib/deepseek-analysis.mjs';
+import { DEFAULT_MODEL, analyzeTopicsWithOpenAI, isAnalysisCandidate, MAX_ANALYSIS_TOPICS, selectAnalysisTopics } from './lib/openai-analysis.mjs';
 import { renderValueReport } from './lib/report-renderer.mjs';
 import { scrubSecrets } from './lib/secret-redaction.mjs';
 
@@ -531,7 +531,7 @@ async function writeFailure(error) {
     timezone,
     status: 'blocked',
     token_present: Boolean(token),
-    deepseek_key_present: Boolean(process.env.DEEPSEEK_API_KEY),
+    openai_key_present: Boolean(process.env.OPENAI_API_KEY),
     proxy,
     proxy_attempted: process.env.NODE_USE_ENV_PROXY === '1',
     forced_proxy: process.env.V2EX_PROXY_FORCED === '1',
@@ -551,12 +551,12 @@ async function writeFailure(error) {
     '',
     `抓取时间：${payload.generated_at}（${timezone}）  `,
     `时间口径：${targetDate} 00:00:00 到次日 00:00:00（${timezone}）  `,
-    '状态：数据抓取或 DeepSeek 分析失败，未生成有效分析报告。',
+    '状态：数据抓取或 OpenAI 分析失败，未生成有效分析报告。',
     '',
     '## 阻塞原因',
     '',
     `- V2EX_TOKEN：${payload.token_present ? '已检测到' : '未检测到'}`,
-    `- DEEPSEEK_API_KEY：${payload.deepseek_key_present ? '已检测到' : '未检测到'}`,
+    `- OPENAI_API_KEY：${payload.openai_key_present ? '已检测到' : '未检测到'}`,
     `- 代理环境：${proxy || '未检测到'}`,
     `- 是否已尝试代理：${payload.proxy_attempted ? '是' : '否'}`,
     ...(payload.direct_error_before_proxy ? [`- 直连失败：${payload.direct_error_before_proxy}`] : []),
@@ -603,28 +603,28 @@ async function main() {
       generatedAt: formatShanghaiDateTime(),
       topics: analysisReplyBag,
     }), null, 2));
-    const deepseekEnabled = process.env.V2EX_SKIP_AI !== '1';
-    const deepseekModel = process.env.DEEPSEEK_MODEL || 'deepseek-v4-flash';
-    const analysisResults = deepseekEnabled
-      ? await analyzeTopicsWithDeepSeek(analysisReplyBag, {
-          model: deepseekModel,
+    const analysisEnabled = process.env.V2EX_SKIP_AI !== '1';
+    const model = process.env.OPENAI_MODEL || DEFAULT_MODEL;
+    const analysisResults = analysisEnabled
+      ? await analyzeTopicsWithOpenAI(analysisReplyBag, {
+          model,
           onProgress: ({ completed, total, succeeded, failed }) => {
             if (completed % 10 === 0 || completed === total) {
-              console.error(`DeepSeek analysis ${completed}/${total}: success=${succeeded}, failed=${failed}`);
+              console.error(`OpenAI analysis ${completed}/${total}: success=${succeeded}, failed=${failed}`);
             }
           },
         })
       : [];
     const successfulAnalyses = analysisResults.filter((item) => item.status === 'success');
     const failedAnalyses = analysisResults.filter((item) => item.status === 'failed');
-    const minimumSuccessRatio = Number(process.env.DEEPSEEK_MIN_SUCCESS_RATIO || 0.8);
+    const minimumSuccessRatio = Number(process.env.OPENAI_MIN_SUCCESS_RATIO || 0.8);
     if (
-      deepseekEnabled
+      analysisEnabled
       && analysisReplyBag.length > 0
       && successfulAnalyses.length / analysisReplyBag.length < minimumSuccessRatio
     ) {
-      console.error('DeepSeek failure samples:', JSON.stringify(failedAnalyses.slice(0, 5), null, 2));
-      throw new Error(`DeepSeek analysis success ratio ${successfulAnalyses.length}/${analysisReplyBag.length} is below ${minimumSuccessRatio}`);
+      console.error('OpenAI failure samples:', JSON.stringify(failedAnalyses.slice(0, 5), null, 2));
+      throw new Error(`OpenAI analysis success ratio ${successfulAnalyses.length}/${analysisReplyBag.length} is below ${minimumSuccessRatio}`);
     }
     const topicById = new Map(includedTopics.map((topic) => [topic.id, topic]));
     const valuableAnalyses = successfulAnalyses
@@ -676,9 +676,9 @@ async function main() {
       includedTopics,
       replyFetchErrors,
       replyArchiveFile: `v2ex_yesterday_data/replies_${targetDate}.json`,
-      deepseek: {
-        enabled: deepseekEnabled,
-        model: deepseekModel,
+      openai: {
+        enabled: analysisEnabled,
+        model,
         selection: {
           limit: MAX_ANALYSIS_TOPICS,
           score: 'stars * 3 + replies',
@@ -702,7 +702,6 @@ async function main() {
       includedTopics,
       valuableAnalyses,
       analysisStats,
-      deepseekModel,
       downloadedReplyCount,
       replyFetchErrors,
     });

@@ -6,7 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import { scrubSecrets } from '../lib/secret-redaction.mjs';
-import { buildTopicDocument } from '../lib/deepseek-analysis.mjs';
+import { buildTopicDocument } from '../lib/openai-analysis.mjs';
 
 // Construct unmistakably synthetic samples at runtime; never commit full tokens.
 const accessId = ['AK', 'LT', 'x'.repeat(40)].join('');
@@ -126,7 +126,7 @@ test('collection, model output, rebuild and Pages preserve the report without cr
   const env = {
     V2EX_TOKEN: 'test-token', V2EX_DATE: '2026-09-30', V2EX_SCAN_START: '1', V2EX_SCAN_END: '1',
     V2EX_API_BASE_URL: `${base}/api/v2`, V2EX_API_MAX_RETRIES: '0', V2EX_SKIP_AI: '0',
-    DEEPSEEK_API_KEY: 'test-only-key', DEEPSEEK_BASE_URL: base, DEEPSEEK_MAX_RETRIES: '0',
+    OPENAI_API_KEY: 'test-only-key', OPENAI_BASE_URL: base, OPENAI_MAX_RETRIES: '0',
   };
   for (const script of ['fetch_v2ex_yesterday.mjs', 'scripts/rebuild_report_from_raw.mjs', 'scripts/publish_github_pages.mjs']) {
     const result = await run(dir, script, env);
@@ -142,6 +142,10 @@ test('collection, model output, rebuild and Pages preserve the report without cr
   ]);
   const latest = await fs.readFile(path.join(dir, 'docs/latest.md'), 'utf8');
   assert.match(latest, /status: success/);
+  assert.match(latest, /OpenAI 分析 1 个/);
+  const data = JSON.parse(await fs.readFile(path.join(dir, 'docs/data/2026-09-30.json'), 'utf8'));
+  assert.equal(data.openai.stats.success, 1);
+  assert.equal(data.deepseek, undefined);
   assert.match(latest, /target_date: 2026-09-30/);
   assert.match(latest, /class="topic-card"/);
   assert.match(latest, /https:\/\/www.v2ex.com\/t\/1/);

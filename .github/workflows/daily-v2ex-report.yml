@@ -6,6 +6,10 @@ on:
     - cron: "0 22 * * *"
   workflow_dispatch:
     inputs:
+      check_openai_only:
+        description: "Check OpenAI with one synthetic topic, without collecting or publishing a report"
+        type: boolean
+        default: false
       target_date:
         description: "Target date in Asia/Shanghai, formatted as YYYY-MM-DD. Leave empty for yesterday."
         required: false
@@ -21,7 +25,36 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check-openai:
+    if: inputs.check_openai_only
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Verify OpenAI analysis
+        env:
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          node --input-type=module <<'JS'
+          import { analyzeTopicsWithOpenAI } from './lib/openai-analysis.mjs';
+          const topic = {
+            id: 1, title: '如何验证备份可以恢复',
+            content: '每周把数据库备份恢复到隔离环境，对照表和视图清单、行数，抽查关键记录，并记录恢复耗时。',
+          };
+          const [result] = await analyzeTopicsWithOpenAI([{ topic, replies: [] }], { maxRetries: 0 });
+          if (result.status !== 'success') throw new Error(result.error);
+          console.log('Validated one topic with', result.model);
+          JS
+
   report:
+    if: ${{ !inputs.check_openai_only }}
     runs-on: ubuntu-latest
     outputs:
       report_status: ${{ steps.run_report.outputs.report_status }}
@@ -41,7 +74,8 @@ jobs:
         id: run_report
         env:
           V2EX_TOKEN: ${{ secrets.V2EX_TOKEN }}
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           V2EX_DATE: ${{ inputs.target_date }}
         run: |
           set +e

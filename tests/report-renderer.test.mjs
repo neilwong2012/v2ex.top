@@ -16,7 +16,7 @@ function payloadWith(items) {
     includedTopics: items.map((item) => item.topic),
     valuableAnalyses: items,
     analysisStats: { success: items.length, failed: 0 },
-    deepseekModel: 'deepseek-v4-flash',
+    openaiModel: 'gpt-5.4-mini',
     downloadedReplyCount: 12,
     replyFetchErrors: 0,
   };

@@ -26,7 +26,7 @@ async function copyRuntime(tempDir) {
   await fs.mkdir(path.join(tempDir, 'lib'), { recursive: true });
   await Promise.all([
     fs.copyFile(new URL('../fetch_v2ex_yesterday.mjs', import.meta.url), path.join(tempDir, 'fetch_v2ex_yesterday.mjs')),
-    fs.copyFile(new URL('../lib/deepseek-analysis.mjs', import.meta.url), path.join(tempDir, 'lib/deepseek-analysis.mjs')),
+    fs.copyFile(new URL('../lib/openai-analysis.mjs', import.meta.url), path.join(tempDir, 'lib/openai-analysis.mjs')),
     fs.copyFile(new URL('../lib/report-renderer.mjs', import.meta.url), path.join(tempDir, 'lib/report-renderer.mjs')),
     fs.copyFile(new URL('../lib/secret-redaction.mjs', import.meta.url), path.join(tempDir, 'lib/secret-redaction.mjs')),
   ]);
@@ -125,10 +125,10 @@ test('retries a 522 response, records it, and continues the topic scan', async (
       V2EX_API_MAX_RETRIES: '2',
       V2EX_API_RETRY_BASE_MS: '1',
       V2EX_API_RETRY_MAX_MS: '2',
-      DEEPSEEK_API_KEY: 'test-only-key',
-      DEEPSEEK_BASE_URL: `http://127.0.0.1:${port}`,
-      DEEPSEEK_CONCURRENCY: '1',
-      DEEPSEEK_MAX_RETRIES: '0',
+      OPENAI_API_KEY: 'test-only-key',
+      OPENAI_BASE_URL: `http://127.0.0.1:${port}`,
+      OPENAI_CONCURRENCY: '1',
+      OPENAI_MAX_RETRIES: '0',
     },
     stdio: ['ignore', 'pipe', 'pipe'],
   });
@@ -158,7 +158,7 @@ test('retries a 522 response, records it, and continues the topic scan', async (
   assert.equal(replyArchive.topics.length, 1);
 });
 
-test('downloads replies and calls DeepSeek only for the top 100 eligible topics', async (t) => {
+test('downloads replies and calls OpenAI only for the top 100 eligible topics', async (t) => {
   const replyRequests = [];
   const analysisRequests = [];
   const server = http.createServer(async (req, res) => {
@@ -225,10 +225,10 @@ test('downloads replies and calls DeepSeek only for the top 100 eligible topics'
       V2EX_API_BASE_URL: `http://127.0.0.1:${port}/api/v2`,
       V2EX_API_MAX_RETRIES: '0',
       V2EX_SKIP_AI: '0',
-      DEEPSEEK_API_KEY: 'test-only-key',
-      DEEPSEEK_BASE_URL: `http://127.0.0.1:${port}`,
-      DEEPSEEK_CONCURRENCY: '1',
-      DEEPSEEK_MAX_RETRIES: '0',
+      OPENAI_API_KEY: 'test-only-key',
+      OPENAI_BASE_URL: `http://127.0.0.1:${port}`,
+      OPENAI_CONCURRENCY: '1',
+      OPENAI_MAX_RETRIES: '0',
     },
     stdio: ['ignore', 'pipe', 'pipe'],
   });
@@ -244,7 +244,7 @@ test('downloads replies and calls DeepSeek only for the top 100 eligible topics'
   assert.equal(raw.counts.excluded, 8);
   assert.equal(raw.counts.included, 100);
   assert.equal(raw.counts.analysisSuccess, 100);
-  assert.equal(raw.deepseek.stats.requested, 100);
+  assert.equal(raw.openai.stats.requested, 100);
   assert.deepEqual(raw.includedTopics.map((topic) => topic.id), expectedIds);
   const archive = JSON.parse(await fs.readFile(path.join(tempDir, 'v2ex_yesterday_data/replies_2026-08-03.json'), 'utf8'));
   assert.deepEqual(archive.topics.map((item) => item.topic.id), expectedIds);
