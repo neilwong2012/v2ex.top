@@ -3,24 +3,24 @@ layout: report-home
 title: "V2EX 每日热点回顾"
 permalink: /latest/
 status: success
-target_date: 2026-12-16
-generated_at: "2026-12-17 10:17:38"
-summary: "昨日主题 298 个，过滤 198 个，OpenAI 分析 100 个，保留高价值内容 22 个。"
-count_all: 298
-count_excluded: 198
+target_date: 2026-12-17
+generated_at: "2026-12-18 09:28:35"
+summary: "昨日主题 251 个，过滤 151 个，OpenAI 分析 100 个，保留高价值内容 18 个。"
+count_all: 251
+count_excluded: 151
 count_included: 100
 count_high_signal: 0
-count_valuable: 22
-report_url: "/2026/12/16/"
-data_url: "/data/2026-12-16.json"
+count_valuable: 18
+report_url: "/2026/12/17/"
+data_url: "/data/2026-12-17.json"
 ---
 
-# V2EX 2026-12-16 昨日新帖报告
+# V2EX 2026-12-17 昨日新帖报告
 
-<details class="topic-card" data-topic-id="1265266" data-tags="经验与教程|SwiftUI|iOS|键盘焦点" markdown="1">
+<details class="topic-card" data-topic-id="1265412" data-tags="工具与项目|模拟器|开源|ARM" markdown="1">
 <summary>
 <span class="topic-rank">1</span>
-<span class="topic-title">SwiftUI 输入框首次点击不弹键盘的排查与桥接修复</span>
+<span class="topic-title">开源 x86 模拟器 r86：支持 Apple Watch 运行 Windows 98</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -28,29 +28,32 @@ data_url: "/data/2026-12-16.json"
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-作者在 iPhone Duo 竖屏模拟器中遇到 SwiftUI `TextField` 首次点击不弹出小数键盘的问题。改用 `UIViewRepresentable` 封装 `UITextField` 后，坐标触摸首次点击即显示键盘，输入 `123` 也能更新金额和汇率结果。系统内部根因尚未确认。
+
+[r86](https://github.com/tcchen2026/r86) 是一个 Rust 开源 x86 模拟器。作者称其采用直接指令翻译，并在 Apple Watch S9 上通过解释器运行 Windows 98；目前仅支持 **32 位 x86**，不支持 x64。
 
 ### 关键要点
-- **验证真实触摸**：无障碍元素激活成功并不等于首次屏幕触摸成功；作者改用 RocketSim 坐标触摸逐次观察键盘状态。
-- **排除干扰但不推断根因**：移除全局收键盘手势，并调整焦点、点击区域和滚动行为后，问题仍未稳定解决。
-- **桥接状态**：用 `editingChanged` 将文本写回 `@Binding`，用 `UITextFieldDelegate` 同步编辑焦点；在 `updateUIView` 中根据焦点状态控制第一响应者。
-- **统一收键盘入口**：小数键盘没有默认返回键；作者改用 SwiftUI“完成”按钮清除焦点，并在当前模拟器中验证了收起及再次点击弹出。
-- **避免键盘影响布局判断**：键盘缩小 `GeometryReader` 可用高度后，页面曾将三列误判为两列；改由父页面传入基于屏幕尺寸判断的形态后，键盘显示前后均保持三列。
 
-作者还通过记录输入框坐标，在输入框外发生短距离触摸时清除焦点，避免恢复无差别的页面级收焦点手势。以上结果仅针对所述页面和模拟器场景。
+- 项目为 ARM64、ARM32、RISC-V、Thumb-2 等目标提供直接翻译后端；冷代码先解释执行，达到热度阈值后再翻译。
+- 作者报告，在 RPi5 上启动 ReactOS LiveCD，r86 用时 22 秒，QEMU 用时 78 秒；另称 ARM64 JIT 性能最高提升约 2.5 倍，但未给出完整测试条件。
+- 作者称 M5 Air 可在约 10 秒内进入 Windows 7，实测支持 Windows 3.1、98、2000、XP 和 7；Windows 10 尚未支持。
+- 项目提供 macOS 和 Windows on ARM 预构建版本，watchOS、iOS 等版本需自行编译。
+
+### 评论补充
+
+作者表示设备模型参考了 v86 和 tiny386，尤其是旧版 Windows 兼容部分。一位读者称已在麒麟 9000C 的统信 Linux 上运行，并用约 10 分钟安装克隆 ISO；这属于单次使用反馈，不能代表其他设备的性能。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265266" target="_blank" rel="noopener noreferrer">修复 SwiftUI 输入框需要点击两次才能弹出键盘：排查误判与 UIViewRepresentable 桥接记录</a></span><span class="topic-stats">回复 2 · 收藏 1</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265412" target="_blank" rel="noopener noreferrer">超高性能的开源 x86 模拟器，可在 Apple Watch 上运行 Windows 98</a></span><span class="topic-stats">回复 23 · 收藏 32</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1265085" data-tags="经验与教程|软件测试|自动化测试|AI 编程" markdown="1">
+<details class="topic-card" data-topic-id="1265340" data-tags="生活与消费|Apple礼品卡|跨境支付|程序员" markdown="1">
 <summary>
 <span class="topic-rank">2</span>
-<span class="topic-title">复杂业务测试瓶颈：用例管理与分层自动化</span>
+<span class="topic-title">Apple 礼品卡缺货后的官方购买渠道与支付经验</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -58,31 +61,28 @@ data_url: "/data/2026-12-16.json"
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-
-AI 提升开发速度后，复杂业务的测试可能成为瓶颈。楼主的业务存在数百至上千种分支组合，界面复杂，用例分散在 XMind 和 Excel 中，已有主流程接口自动化但缺乏维护；核心业务也不敢完全依赖自测。
+支付宝小程序及 Pockyt Shop 的礼品卡被指全部缺货，发帖者询问其他正规购买渠道；缺货是否由 Apple 风控导致，现有文本没有独立证据。评论者主要推荐从 Apple 官网购买，也有人提到美国亚马逊。
 
 ### 关键要点
-
-- **压缩组合**：列出状态、角色、开关和边界值等条件，考虑用成对组合生成用例，再单独补充历史故障、资金及核心流程等高风险组合。成对覆盖不能替代所有高阶交互测试。
-- **统一用例**：评论建议将用例整理为结构化表格或 YAML，记录前置条件、输入、预期结果并关联需求，方便人和 AI 共同维护。
-- **分层执行**：先修复主流程接口自动化并接入提交后的检查；需要验证界面的部分再使用 Agent，保留截图、接口返回或日志，供人工复核失败项和高风险项。
+- [Apple 礼品卡官网](https://www.apple.com/shop/gift-cards)可作为购买入口。评论者分别自述使用招行银联信用卡和招行万事达卡付款成功；也有人建议使用 Visa 卡。
+- 一位评论者介绍：国区 Apple Pay 绑定 Visa，在 Apple Store 切换至美国区域购买，再用兑换码到美区 App Store 兑换；该流程未见其他回复验证。
+- 购买体验存在差异：有人称不登录即可购买，另一人不登录时遇到页面无法找到、登录时则一直转圈。
 
 ### 评论补充
-
-一位实践者称曾让模型生成测试方案，再用较便宜的模型调用浏览器工具自测简单模块；另一位使用 Codex 测试框架进行 UI 自动化，但遇到不稳定和测试效果难验证的问题。个人业务实践者还报告，AI UI 测试消耗的 token 可能很高，截图仍需人工查看。这些均为个案或建议，尚无复杂业务落地效果的独立验证。
+金额可能影响交易结果：一位用户称购买 10 或 20 美元可成功、200 美元总被风控；另一位称近期两次购买 100 美元均成功。这些都是个人经历，不能保证其他卡片或账户适用。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265085" target="_blank" rel="noopener noreferrer">有个非常困惑的问题，现在 AI 提效后，测试瓶颈比较明显，大家都是如何解决的。</a></span><span class="topic-stats">回复 52 · 收藏 59</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265340" target="_blank" rel="noopener noreferrer">支付宝小程序礼品卡和 Pockyt Shop 全部缺货了，原因是 Apple 风控，现在还有什么正规渠道可以购买吗</a></span><span class="topic-stats">回复 34 · 收藏 20</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1265101" data-tags="工具与项目|微信小程序|视频下载|云函数" markdown="1">
+<details class="topic-card" data-topic-id="1265331" data-tags="经验与教程|Cloudflare|无服务器|AI视频" markdown="1">
 <summary>
 <span class="topic-rank">3</span>
-<span class="topic-title">微信小程序提取原图视频及云函数分片下载方案</span>
+<span class="topic-title">Cloudflare 无服务器 AI 视频项目的任务与积分设计</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -91,30 +91,30 @@ AI 提升开发速度后，复杂业务的测试可能成为瓶颈。楼主的�
 
 ### 核心内容
 
-作者开发了一款微信小程序，称可从小红书、B 站和抖音分享链接提取图片、视频及文案，无广告、无需登录。主帖给出的搜索名为「轻取原图」，作者在回复中又称「轻量原图」，名称存在出入；目前不支持视频号。
+作者分享了一个 AI 视频生成副业项目，整站使用 TanStack Start、Cloudflare Workers、D1 和 R2，无自有服务器。重点是处理耗时生成任务、并发积分扣减和视频存储；这些方案来自作者自述，未提供代码或独立验证。
 
 ### 关键要点
 
-- 后端使用 CloudBase 的 Node.js 云函数。作者称通过 `mediaProxy` 以 700KB HTTP Range 分片、8 路并发下载，并按序写入本地文件，避开 `callFunction` 的 1MB 返回体限制。
-- 解析记录据称仅存本地，24 小时后清理；图片工具使用本地 Canvas，另有视频取封面、压缩等功能。
-- 作者称提审时为图片和文本场景接入了 `img_sec_check` 和 `msg_sec_check`。
+- **长任务收尾**：将任务存为状态机，由供应商回调、页面轮询和每分钟执行的 cron 三路推进；用短锁避免同时处理，回调丢失时也可收尾。
+- **积分并发**：预先计算扣减明细后用 `db.batch` 一次提交，通过 `CHECK (remaining ＞= 0)` 约束余额；并发冲突时回滚重试。流水表以 `UNIQUE(type, ref_key)` 防止同一任务重复扣款或退款。
+- **视频存储**：作者称 R2 不收出口流量费；上传使用预签名地址直传 R2，不经过 Worker，视频需支持 Range 才能在 Safari 中拖动进度条。
 
 ### 评论补充
 
-作者介绍，服务端先从分享文案提取短链并跟随 302 重定向，再使用模拟浏览器请求头和平台 Cookie 获取页面数据或接口结果：小红书解析页面初始状态，B 站调用作品及播放接口，抖音解析分享页数据并替换播放地址。上述兼容性、速度及零额外成本主要来自作者自述，尚缺独立测试和具体成本边界。
+有读者质疑定价偏高。作者表示未来计划聚合多个厂商的模型，并称 Stripe 可由个人申请，提到了护照和香港结算账户；其当前项目使用公司账户，也申请了个人账户。评论未说明完整申请条件或结果。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265101" target="_blank" rel="noopener noreferrer">平时刷小红书、B 站、抖音看到想存的原图或高清视频，要么得开电脑敲 yt-dlp，要么去用各种小程序——结果点进去不是满屏弹窗就是强迫看 30 秒激励广告，还限制每天次数。</a></span><span class="topic-stats">回复 23 · 收藏 13</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265331" target="_blank" rel="noopener noreferrer">怕被 AI 取代，搞了个副业：用 Cloudflare 全家桶做了个 AI 项目</a></span><span class="topic-stats">回复 30 · 收藏 10</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1265236" data-tags="经验与教程|Gemini|网络排障|Google Gemini" markdown="1">
+<details class="topic-card" data-topic-id="1265458" data-tags="工具与项目|B站|开源|Rust" markdown="1">
 <summary>
 <span class="topic-rank">4</span>
-<span class="topic-title">Gemini 提示地区不支持：节点与网络排查</span>
+<span class="topic-title">GiliGili：基于 Rust 和 GPUI 的开源 B 站桌面客户端</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -122,31 +122,28 @@ AI 提升开发速度后，复杂业务的测试可能成为瓶颈。楼主的�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-
-作者使用 Gemini 时突然遇到“目前不支持你所在的地区”，更换节点后恢复。多名评论者报告了类似现象，但具体原因尚未确认；Google 搜索显示的地区正常，也不代表 Gemini 一定能正常访问。
+GiliGili 是作者开发的第三方 B 站桌面客户端，基于 Rust 和 GPUI，采用 MIT 协议开源，支持 macOS、Windows 和 Linux，并提供预编译安装包。[项目地址](https://github.com/mengdehong/GiliGili)
 
 ### 关键要点
-
-- **更换节点排查**：作者和多名评论者换节点后恢复，可先对比不同出口的表现。
-- **检查代理模式**：一名评论者未换节点，将规则模式改为全局模式后恢复，并称可以稳定复现。
-- **检查 IPv4 与 IPv6**：一名评论者怀疑与 IPv6 有关，称 VPS 强制使用 IPv4 后，Gemini 和反重力恢复；这只是单个案例。
+- 支持视频、番剧、直播、弹幕、字幕和画中画；可分别指定推荐、搜索和观看记录使用的账号。
+- 提供推荐过滤、关键词屏蔽、无痕播放，以及主题、字体和布局自定义。
+- 作者公布的基准测试中，GiliGili 0.1.18 在 1080p 播放时占用 CPU 8.52%、内存 215.16 MB，低于所列官方客户端、PiliPlus 和 Chrome 网页端数据；但帖中未说明测试环境及方法，结果仍需独立验证。
 
 ### 评论补充
-
-有人使用固定 IP 时遇到问题，Google 地区仍显示美国，换用其他出口后恢复；作者也称自己的节点是自建的。这些案例说明不能仅凭搜索地区或节点类型判断原因。另有评论建议检查账号归属地，但未验证它与本次故障的关系。
+一位用户反馈弹幕屏蔽词似乎未同步，作者表示计划修复，实际修复情况未见验证。作者称 GPUI 暂不支持安卓，项目目前也没有 TV 版，短期内无开发计划。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265236" target="_blank" rel="noopener noreferrer">突然提示：Gemini 目前不支持你所在的地区</a></span><span class="topic-stats">回复 19 · 收藏 1</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265458" target="_blank" rel="noopener noreferrer">用 Rust、GPUI 写了一个 B 站桌面客户端</a></span><span class="topic-stats">回复 58 · 收藏 27</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1265068" data-tags="工具与项目|输入法|AI工具|分享创造" markdown="1">
+<details class="topic-card" data-topic-id="1265343" data-tags="经验与教程|软件开发|调试|AI编程" markdown="1">
 <summary>
 <span class="topic-rank">5</span>
-<span class="topic-title">UnimeType：通过 AI 转换拼音的免切换输入法</span>
+<span class="topic-title">没有 AI 辅助时，程序员如何写代码和解决问题</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -154,28 +151,32 @@ AI 提升开发速度后，复杂业务的测试可能成为瓶颈。楼主的�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-UnimeType 尝试解决跨应用时中英文输入法切换的问题：始终使用英文模式，输入中文时先键入拼音，再发送给 AI 转换。作者称已用于 VS Code、终端、微信等场景；首次转换接受率超过 90%，延迟约 500 毫秒，但这些数据尚无独立验证。
+
+对于习惯 AI 写代码的开发者，评论提供了一套不依赖 AI 的工作思路：先理解需求并自行设计逻辑，遇到障碍时查文档、搜索类似方案，再通过编译、测试和调试验证。评论者认为，通用方案可以借助资料，但业务相关的取舍仍需自己判断。
 
 ### 关键要点
-- 产品支持自带 API Key（BYOK）免费使用；实际模型调用成本未说明。
-- 作者称支持小鹤双拼和自然码，大写字母通过 `Shift + 字母`输入。
-- 输入单个汉字时，可输入拼音后长按 convert 或双击 Caps Lock，打开转换子菜单选字。
+
+- **设计与协作**：与同事在白板上梳理逻辑、流程图和数据表字段；也可以结对检查问题。
+- **查找方案**：查询 API 和官方文档，在 Google、Stack Overflow、GitHub 等处寻找示例，按需求修改；必要时查看底层代码或使用外部依赖。
+- **验证与调试**：一位评论者分享的流程是编写逻辑和单元测试、编译并排错、运行测试，用 GDB 或 LLDB 调试，再做端到端验证并提交 PR 等待评审。
+- **积累知识**：先学习到入门程度，遇到问题查资料，将有用的方法记住或记录下来，供下次查阅。
 
 ### 评论补充
-有用户在 Mac 引导过程中找不到输入法。作者建议在设置的搜索框搜索 UnimeType，或到「英文 / English」分类查找，因为它本质上是英文输入法。另有试用者反馈单字或低频词输入不便，作者给出了上述选字方法，但回复中尚无后续验证。
+
+有评论者称，过去一个包含 20～30 个页面的大模块，从调研到验证可能需要一两个月。这只是个人工作经历，不能直接代表所有团队的开发节奏；评论中的方法也未附完整复现案例。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265068" target="_blank" rel="noopener noreferrer">UnimeType: AI 免切换输入法， 彻底解决中英切换问题</a></span><span class="topic-stats">回复 53 · 收藏 6</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265343" target="_blank" rel="noopener noreferrer">想知道以前古法编程大家在公司是怎么写代码的？</a></span><span class="topic-stats">回复 141 · 收藏 27</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1265054" data-tags="工具与项目|VPS|云计算" markdown="1">
+<details class="topic-card" data-topic-id="1265430" data-tags="工具与项目|容器|NAS|开源" markdown="1">
 <summary>
 <span class="topic-rank">6</span>
-<span class="topic-title">TierHive 按小时计费的 NAT VPS：价格与限制</span>
+<span class="topic-title">飞牛 OS 容器化项目：无需虚拟机运行 NAS 应用</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -184,31 +185,31 @@ UnimeType 尝试解决跨应用时中英文输入法切换的问题：始终使�
 
 ### 核心内容
 
-作者推荐 NAT VPS 平台 TierHive，称实例按小时计费，删除后停止计费；最低配置月费约 0.1 美元，适合测试网站、监控和尝试操作系统。其“全网唯一”和最低价说法均无独立验证。
+[fnOS-Container-Edition](https://github.com/100pangci/fnOS-Container-Edition) 是一个技术预览项目，尝试在其他 Linux 发行版的容器中运行飞牛 OS 用户空间和应用生态。作者称，通过用户态兼容层将部分私有文件系统及权限语义转换为标准 Linux 操作，无需 QEMU、KVM 或飞牛私有内核模块。
 
 ### 关键要点
 
-- 最低配置为 128 MiB 内存、1 GB SSD，CPU、IO 和网络均为最低优先级；最低充值 3 美元。
-- 每实例提供 20 个共享 IPv4 端口映射，可通过 HAProxy 反向代理使用 80/443；部分地区支持 IPv6。
-- 内存和资源优先级可调整，硬盘只能升级，降级需新建实例；备份另收费。作者建议安装时提高配置和优先级，完成后再调低。
-- 共享 IP 可能被墙，部分地区 IO 受限，不宜对中国大陆网络加速效果抱有过高预期。
+- 测试环境为 Fedora 45、Rootless Podman 6.2.1、SELinux Enforcing、fnOS 1.2.1202 和 XFS。
+- 作者称已实机验证 Web 桌面、应用中心、音乐播放、相册索引、影视原画播放、SMB 和 WebDAV 读写，以及重启后的数据持久化。
+- 项目采用 MPL-2.0 协议，不分发飞牛专有二进制文件或镜像；使用者需自行获取官方 ISO 并构建 OCI 镜像。
+- 硬件转码、NFS、局域网共享及部分应用安装场景尚未完成验证，作者暂不建议用于存放重要数据。
 
 ### 评论补充
 
-一位用户称 2 GB 内存、25 GB SSD 配置按全天运行计算约 1.7 美元／月，但指出 CPU 和带宽仅以优先级描述，具体资源不够明确；另一位用户称可用支付宝充值。有用户表示在中国无法注册，也有评论对服务条款提出疑虑；作者对此有不同解释，实际注册资格和条款需自行核实。
+有人询问能否在群晖上使用；作者认为可能可行，但尚未测试，需要自行构建镜像并传入。现有回复没有提供独立复现结果。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265054" target="_blank" rel="noopener noreferrer">推荐一个全网唯一按小时计费的 NAT VPS</a></span><span class="topic-stats">回复 8 · 收藏 14</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265430" target="_blank" rel="noopener noreferrer">[开源] 我把飞牛 OS 塞进了容器，不需要虚拟机原生运行，影视、相册、音乐已跑通</a></span><span class="topic-stats">回复 7 · 收藏 5</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1265102" data-tags="工具与项目|AI Agent|安卓|远程桌面" markdown="1">
+<details class="topic-card" data-topic-id="1265569" data-tags="工具与项目|Obsidian|Markdown|图片导出" markdown="1">
 <summary>
 <span class="topic-rank">7</span>
-<span class="topic-title">开源安卓 Agent 傻妞：虚拟屏幕与单 VPN 双代理</span>
+<span class="topic-title">Obsidian 插件 Xiaozhitiao：选区与笔记导出图片</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -217,31 +218,30 @@ UnimeType 尝试解决跨应用时中英文输入法切换的问题：始终使�
 
 ### 核心内容
 
-「傻妞」（Silly Girl）是基于 opencyvis-phone 开发的开源安卓 AI Agent，面向备用机远程控制和自动化场景。作者称项目免费且不收集隐私；这一声明及各项能力尚缺少独立验证。
+作者开发了 Obsidian 桌面插件 [Xiaozhitiao](https://github.com/yuanfoudev/obsidian-xiaozhitiao)，可将选中的笔记内容重新排版为图片并粘贴分享，也支持整篇导出为长图或分页图片。文字测量、断行、分页和绘制使用共享代码，另有[手机端与 CLI 项目](https://github.com/yuanfoudev/xiaozhitiao)。
 
 ### 关键要点
 
-- **单 VPN 双代理**：作者称通过一个系统 VPN 同时承接 mihomo 代理分流与 OpenVPN、Tailscale 等异地组网，可兼顾远程消息控制和内网桌面直连。
-- **虚拟屏幕与远程桌面**：Agent 可在后台虚拟屏幕工作；用户可通过异地组网或 frp 接管虚拟桌面。
-- 支持短信和通知转发，并宣称可通过 ACP 调用云端 Claude、AGY、Codex 协作；还列有定时任务、MCP、浏览器和 Alpine Linux 等能力。
-- [GitHub 项目地址](https://github.com/Aprilming/opencyvis-silly-girl)；帖内未提供完整部署步骤、成本或权限边界。
+- 标题、列表、引用和普通 Markdown 表格可按图卡重新排版，笔记在本地处理。
+- 0.5.5 已上架 Obsidian 社区插件市场；据作者更新，该版支持导出笔记库中的 PNG、JPEG 和静态 WebP，分页时图片等比缩放且整张放在同一页。
+- 网络图片仍以占位符显示，不请求外部地址；复杂公式和 HTML 不能保证还原。
 
 ### 评论补充
 
-作者表示仅支持安卓，无需 root，但需要 ADB 调试，并称已在类原生系统上实装；双 VPN 功能的开发者称澎湃 OS 可用，并认为组网后的远程桌面可作为手机控制工具的替代方案。相关体验来自作者及参与开发者，不代表独立测评。
+作者在 Mac 上测试了跨段多选：编辑模式下先选一段，再按住 Option 拖选其他段落；选错时按住 Option 单击该段高亮可取消，同时保留其他选区。最后右键选择「导出选中内容为图片」，插件会按原文顺序拼接选区。该操作及效果来自作者自述，未见独立验证。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265102" target="_blank" rel="noopener noreferrer">怕被 skydive 卷死赶紧来骗星星：开源手机端 AI Agent ——「傻妞」（虚拟屏幕远程桌面 + 单 VPN 双代理）</a></span><span class="topic-stats">回复 5 · 收藏 9</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265569" target="_blank" rel="noopener noreferrer">[分享创造] 两年前提的 Obsidian 需求，后来我把自己的便签排版也做成了插件</a></span><span class="topic-stats">回复 1 · 收藏 0</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1265164" data-tags="生活与消费|ChatGPT|跨境支付|订阅" markdown="1">
+<details class="topic-card" data-topic-id="1265494" data-tags="AI与开发|AI字幕|日语|语音识别" markdown="1">
 <summary>
 <span class="topic-rank">8</span>
-<span class="topic-title">ChatGPT 首月免费活动与付费订阅的支付方式</span>
+<span class="topic-title">Gemini 生成日语双语字幕的效果与时间轴限制</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -249,32 +249,28 @@ UnimeType 尝试解决跨应用时中英文输入法切换的问题：始终使�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-
-ChatGPT 官网首月免费活动与直接付费订阅，可能面临不同的支付限制。发帖者称，招商银行万事达卡和公司运通商务卡均被拒，尝试线上支付及绑定美区 Apple Store、Google Pay 也未成功。评论提供了若干替代渠道，但适用性仍需自行核实。
+作者使用 Gemini 4 Neon 提取本地视频音轨并生成日中双语字幕，同时允许模型参考画面、联网查询和已有日语字幕文本，但不参考其时间轴。测试显示，配音清晰的动漫效果较好；多人对话和背景噪声仍容易导致遗漏或时间轴偏移。
 
 ### 关键要点
-
-- 有评论称，放弃免费试用后，可尝试通过 App Store 或 Google Play 内购订阅。
-- 两位评论者分别表示，日本区 Google Pay 绑定农行 Visa、Google Play 绑定招行万事达成功；这些是个人经验，不代表所有卡或账户均可使用。
-- iOS 美区礼品卡充值余额是另一种评论提及的方式，但有读者反馈当时支付宝渠道礼品卡缺货。
-- 一位评论者称使用 Wise 成功领取免费月并用于后续扣款；其可用性及开户条件未获进一步验证。
+- 日剧测试使用 Medium：10 集、每集约 45 分钟，耗时 30 多分钟；作者对照日语字幕估计准确率约 96%，复杂场景的时间轴偏移难以通过 Agent 二次修复。
+- 动漫测试使用 High：12 集、每集约 23 分钟，耗时 40 分钟；有日语参考文本、无参考时间轴，作者称准确率为 99.73%，时间轴体感准确。
+- 两次测试各消耗 Gemini Ultra 20X 套餐约 13% 的 5 小时额度。准确率均为作者自述，未说明具体统计方法；提供参考文本也限制了结果向无参考字幕场景推广。
 
 ### 评论补充
-
-部分评论认为官网试用活动对银行卡审核更严格，且大陆发行卡可能不受支持，但未提供官方规则；不能据此断定拒付原因。上述渠道能否享受首月免费活动也不明确。
+一位字幕工具开发者建议拆分流程：本地使用 Whisper 听写和打轴，再用云端专门翻译模型翻译，以降低长视频成本，但认为语境细节可能不如 Gemini。作者则表示，日语在没有参考文本或时间轴时，本地模型效果仍不太好。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265164" target="_blank" rel="noopener noreferrer">国内想付费 ChatGPT 怎么如此困难</a></span><span class="topic-stats">回复 55 · 收藏 8</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265494" target="_blank" rel="noopener noreferrer">AI 日语字幕的质量感觉快到可用的阶段</a></span><span class="topic-stats">回复 3 · 收藏 3</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1265055" data-tags="生活与消费|健身|运动习惯|生活" markdown="1">
+<details class="topic-card" data-topic-id="1265549" data-tags="工具与项目|AI 编程|浏览器扩展|用户脚本" markdown="1">
 <summary>
 <span class="topic-rank">9</span>
-<span class="topic-title">如何坚持健身：低成本试练与习惯养成</span>
+<span class="topic-title">Mearl 推出 agent-monkey：用 Agent 编写和调试油猴脚本</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -282,32 +278,29 @@ ChatGPT 官网首月免费活动与直接付费订阅，可能面临不同的支
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-
-多次办健身卡却坚持不到一个月的读者，可以先降低投入和目标，用短期试练判断自己是否适应，再决定是否长期投入。评论中的方法主要是个人建议和经验，效果因人而异。
+Mearl 作者开源了 agent-monkey Skill，试图让 Agent 结合真实网页 DOM 编写、试跑和修复兼容 Tampermonkey 的用户脚本。作者称，工具可复用浏览器登录态，并通过 `chrome.userScripts` 支持 `document-start` 和 MAIN world。
 
 ### 关键要点
+- 支持常见 `.user.js` 元数据、部分 GM API、依赖缓存与 SRI 校验，以及 Tampermonkey 备份导入导出。
+- 提供脚本校验、创建、更新、试跑、日志和存储等命令；写入使用 revision 乐观锁，删除进入回收站。
+- 作者称，MAIN world、跨域请求等高危能力须在扩展工具箱中由用户手动批准。
+- 需要 Chrome 135+，并在扩展详情页开启“允许用户脚本”。安装 Mearl 后可执行 `npx @mearl/setup plugin install mearlhq/mearl --skill agent-monkey --yes`。
+- 作者自述曾用该工具修复知乎布局脚本，并通过提前隐藏左栏缓解首屏闪烁；兼容性和效果尚无评论或独立验证。
 
-- **先试再买**：可选择计次或月卡健身房，每周练 1～2 次，观察身体适应情况及心理上的抗拒程度。作者附近的月卡健身房首月价格为 99 元。
-- **固定出门时间**：一位评论者自述，下班吃饭后规定 7 点半前去健身房，每周至少去 3 次，至今坚持近一年；他认为最难的是出门。
-- **换一种运动**：如果不喜欢健身房，可以尝试跑步、骑车、划船或打球，寻找更感兴趣的形式。
-- **按需寻求外部约束**：有人建议试用私教，借助动作指导和约课促进训练；也有人选择在家用二手哑铃锻炼。
-
-### 评论补充
-
-对健身搭子存在分歧：作者觉得一个人健身无聊，有人认为搭子有帮助；另有人觉得协调时间和聊天反而影响效率。私教与搭子都只是可选方案，不能保证长期坚持。
+项目及安装说明见 [GitHub 仓库](https://github.com/mearlhq/mearl)。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265055" target="_blank" rel="noopener noreferrer">健身计划，中年老登势在必行</a></span><span class="topic-stats">回复 108 · 收藏 11</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265549" target="_blank" rel="noopener noreferrer">给 Mearl 做了个「AI 油猴」Skill：让 Agent 看完网页 DOM 直接帮你写、试跑和修 Tampermonkey 脚本</a></span><span class="topic-stats">回复 0 · 收藏 3</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1265150" data-tags="工具与项目|DNS|开源|域名分流" markdown="1">
+<details class="topic-card" data-topic-id="1265396" data-tags="工具与项目|macOS|开源|系统清理" markdown="1">
 <summary>
 <span class="topic-rank">10</span>
-<span class="topic-title">SmartDNS Pro Max：Geosite 订阅与规则诊断</span>
+<span class="topic-title">Sweep：开源 macOS 清理工具与安全清理流程</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -316,31 +309,31 @@ ChatGPT 官网首月免费活动与直接付费订阅，可能面临不同的支
 
 ### 核心内容
 
-SmartDNS Pro Max 是基于 SmartDNS 的开源增强分支，面向需要维护 Geosite 分流规则的用户，将订阅更新、规则诊断和配置管理集中到 DNS 服务中。作者称，不需要这些功能的用户使用上游版本即可。
+Sweep 是作者开发的 MIT 开源 macOS 清理工具，目前为 v0.5.0，支持 Apple 芯片和 Intel。作者称发布包经过 Developer ID 签名和 Apple 公证；工具没有遥测，也不进行后台自动扫描。
 
 ### 关键要点
 
-- 支持从本地文件或远程 URL 引入 Geosite 数据，为每个数据源设置更新频率；内容变化后热重载，无须重启服务。
-- 可通过命令行 `--check-domain-rule` 或 WebUI 检查规则命中、缓存状态、服务器组及查询结果。
-- 提供 amd64、arm64 Docker 镜像和配置卷；WebUI 默认账号密码为 `admin / password`，作者建议登录后修改密码。
-- 作者称修复了多处崩溃和竞态并经过 ASan 验证；性能及稳定性描述尚无帖内独立验证。
+- 扫描只读取文件，结果默认不勾选，并标明各项来源和清理理由。
+- 移入废纸篓前检查路径、符号链接、文件身份、大小和修改时间；有变化或无法确认的项目会跳过，已移入的文件可在 Finder 中恢复。
+- 支持浏览器、应用及 Xcode 缓存清理，也将 AI 开发工具的会话、模型和项目产物分开列出；另有空间分析、重复文件、应用卸载和保护清单等功能。
+- 不提供恶意软件检测或浏览器历史清理。[GitHub 项目地址](https://github.com/amlun/sweep)。上述功能和安全机制主要来自作者自述。
 
 ### 评论补充
 
-针对与 mihomo 自带 DNS 的区别，作者认为 SmartDNS 更适合需要解析结果优选、按客户端配置策略、本地域名记录或独立 DNS 服务的场景；这是作者的功能比较，并非独立对测。
+有用户希望增加卸载软件后的配置残留清理；作者表示计划逐个软件人工核实并增加规则，尚未说明完成时间。另有用户建议增加默认打开方式管理和应用标签。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265150" target="_blank" rel="noopener noreferrer">[开源] SmartDNS Pro Max 解决 geosite 生态订阅的小烦恼</a></span><span class="topic-stats">回复 3 · 收藏 2</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265396" target="_blank" rel="noopener noreferrer">Sweep：开源的 macOS 清理工具，扫描只读，确认后才移入废纸篓</a></span><span class="topic-stats">回复 5 · 收藏 3</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1265152" data-tags="生活与消费|Google|账号安全|订阅管理" markdown="1">
+<details class="topic-card" data-topic-id="1265468" data-tags="工具与项目|网站部署|云服务器|Cloudflare" markdown="1">
 <summary>
 <span class="topic-rank">11</span>
-<span class="topic-title">Google AI Ultra 买号失联：退款与续费处理</span>
+<span class="topic-title">免备案网站部署：海外服务器与 Cloudflare 方案比较</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -348,28 +341,31 @@ SmartDNS Pro Max 是基于 SmartDNS 的开源增强分支，面向需要维护 G
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-作者购买美区 Google 账号使用 Antigravity，12 月 9 日升级至 199.99 美元的 Google AI Ultra，五天后账号被踢下线。密码和二次验证通过后，系统仍要求向陌生手机号发送验证码，选择其他方式则出现会话过期循环。
+
+作者计划部署面向其他用户的网站，需求约为 4H8G，希望兼顾免备案和国内访问速度。其测试中，洛杉矶服务器延迟约 100–200ms，海外服务器加 Cloudflare 为 200–500ms，Cloudflare Pages 加 Workers 为 500ms–1s；测试条件未说明，不能直接推广到其他线路。
 
 ### 关键要点
-- 作者称手中有验证器、辅助邮箱、手机号、Passkey 和付款账单，但仍无法完成登录或进入正常申诉入口。联系 Google One 人工客服后，被告知账号恢复依赖自动化系统。
-- 为防止继续扣款，作者已取消 PayPal 自动付款授权、提交退款争议，并向 Google 发工单要求停止续费；**退款和停续结果尚未公布**。
-- 作者另称，其 Google AI Pro 账号的地区时常变成中国，导致 Antigravity 无法使用。
+
+- 作者收集的腾讯云首尔、UCloud 香港方案均为 2H4G，分别标价 199 元/年、140 元/年起，低于其计算配置需求；CloudCone 洛杉矶 8H8G 方案标价 87 美元/年。价格和供应情况需自行核实。
+- 香港或海外服务器是评论中提到的免备案部署选择；作者暂未采用香港入口转发至国内服务器的方案，原因是听说可能被拦截，未提供验证。
+- 一位评论者建议轻量网站使用 Workers 加 IP 优选，另一位则认为香港直连比经 Cloudflare 更快；均未提供可复现测试。
 
 ### 评论补充
-两位评论者称遇到验证问题后通过自拍验证恢复；作者表示自己的账号没有该选项。另有评论者推测陌生手机号可能与原号主有关，作者认为也可能是批量注册账号，原因均未得到证实。买号及付费后无法登录的风险值得留意。
+
+有用户称 2024—2025 年腾讯云首尔对国内三网及日本客户访问较流畅，但没有最新数据。另有评论建议面向国内开展业务时考虑备案与合规风险；腾讯云 EdgeOne 可供比较，但评论称未备案域名只能使用大陆以外地区加速。相关效果和条件需在选购前核实。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265152" target="_blank" rel="noopener noreferrer">花了 199 刀开通 Google AI Ultra，五天后账号登不上了，连取消续费都成了问题</a></span><span class="topic-stats">回复 67 · 收藏 4</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265468" target="_blank" rel="noopener noreferrer">关于免备案部署网站方式咨询</a></span><span class="topic-stats">回复 33 · 收藏 10</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1265137" data-tags="工具与项目|AI编程|macOS|开源" markdown="1">
+<details class="topic-card" data-topic-id="1265519" data-tags="生活与消费|家庭摄像头|隐私|本地存储" markdown="1">
 <summary>
 <span class="topic-rank">12</span>
-<span class="topic-title">Capy：通过本地 MCP 为多个 AI 共享窗口上下文</span>
+<span class="topic-title">家庭摄像头如何禁用云服务并本地存档</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -377,29 +373,31 @@ SmartDNS Pro Max 是基于 SmartDNS 的开源增强分支，面向需要维护 G
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-Capy 是作者开发的开源 macOS 工具，可在后台记录用户允许采集的前台窗口文字，再通过本地 MCP 供 Claude Code、Codex、Cursor 等客户端按需查询，减少切换工具时重复交代背景的工作。
+
+家庭摄像头要实现数据私有化，讨论中提出的方向是：选择支持局域网接入的摄像头，将录像保存到本地设备，并通过网络规则禁止摄像头访问外网。具体兼容性需按型号验证。
 
 ### 关键要点
-- 仅支持 Apple Silicon 和 macOS 14 及以上，需授予屏幕录制和辅助功能权限。安装命令为 `brew install tajpure/tap/capy`，随后运行 `capy setup`。
-- 可使用 Balanced 模式只保存文字、不保留截图，并通过白名单限制采集范围；菜单栏支持暂停 AI 查询、查看审计记录和清除最近记录。
-- 作者称数据全本地保存、无遥测，使用 SQLCipher 和钥匙串加密；但 AI 客户端读取文字后仍会将其发送给对应模型商，MCP 默认不传截图。
-- 自带时间线窗口 Shuttle，可用 `⌥⌘S` 呼出，回看画面和 OCR 文字。作者称后台约占 50 MiB 内存、7% CPU，静止和锁屏时暂停采集。
+
+- 有评论建议选用支持 **ONVIF** 的摄像头，搭配 NVR；也有人提到小米摄像头可连接局域网 NAS 或使用 SD 卡保存。
+- 一位用户自述使用 TP 摄像头搭配 Frigate，通过独立 VLAN 和防火墙规则禁外网，另装了 Google Coral M.2 Edge TPU；其表示 Frigate 免费功能够用，TPU 也非必需。
+- 本地存储不等于已禁止厂商联网；禁外网后仍需确认局域网访问和录像功能是否正常。
 
 ### 评论补充
-作者确认，一位用户询问的 Homebrew 安装路径下 `Capy.app` 是需要授权的应用；该路径包含版本号，可能随安装版本变化。上述性能和隐私描述尚无评论独立验证。
+
+另一位用户称，自己 2021 年购买的萤石 C4W 可封禁外网，并通过 VPN 和海康 `ivms-4500` 跨网段访问；其对较新产品的兼容性描述部分来自传闻，不能推广到所有型号。评论还提到存储卡易损坏、硬盘需要另备，均应结合实际设备考虑。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265137" target="_blank" rel="noopener noreferrer">AI 越牛逼，我越像传话筒——开源个 macOS 工具，让不同 AI 共享你刚看过的内容</a></span><span class="topic-stats">回复 2 · 收藏 0</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265519" target="_blank" rel="noopener noreferrer">家庭摄像头，怎么私有化数据呢？</a></span><span class="topic-stats">回复 12 · 收藏 3</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1265064" data-tags="经验与教程|Cursor|AI编程|网络代理" markdown="1">
+<details class="topic-card" data-topic-id="1265330" data-tags="AI与开发|ESP32|语音唤醒|语音数据集" markdown="1">
 <summary>
 <span class="topic-rank">13</span>
-<span class="topic-title">Cursor 第三方模型不可用的排查与恢复</span>
+<span class="topic-title">ESP32-S3 自定义唤醒词的真人语料获取</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -407,31 +405,28 @@ Capy 是作者开发的开源 macOS 工具，可在后台记录用户允许采�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-
-作者反馈，Cursor 更新后，通过 Proxifier 使用 GPT、Sonnet 等第三方模型失效，仅 Grok 模型可用。随后作者卸载 Cursor、删除本地用户数据并重新安装，自述问题已恢复；这是一例有效处理，并不能确定所有同类故障的原因。
+作者希望为 ESP32-S3 的特定唤醒词获取真人语料：目前已用 TTS 生成约 8 小时正负样本并混入环境音，但只收集到 10 个真人样本。作者自述冻结官方网络的前几层特征提取参数、训练后续层后，TTS 测试效果可以，真人测试结果为 66%；该数字的指标定义和测试条件未说明。
 
 ### 关键要点
-
-- 有评论建议先停用 Proxifier，改用系统代理测试：若第三方模型恢复，可能是分流规则问题；若仍不可用，可尝试更换节点。
-- 评论推测，新版进程名可能绕过原有代理规则，地区也可能影响 Sonnet 的可用性；这些原因在本例中均未获验证。
-- 重装并删除用户数据是作者实际验证过的办法，但操作前应注意本地数据删除的影响。
+- 特定唤醒词需要对应的真人正样本；可考虑通过兼职群组织多人录制，覆盖不同口音和录音条件。
+- 有评论建议查看[乐鑫唤醒词定制及语料要求文档](https://docs.espressif.com/projects/esp-sr/zh_CN/latest/wake_word_engine/ESP_Wake_Words_Customization.html#corpus-requirement)，并咨询付费语料。
+- AISHELL、Common Voice 等数据集可作为普通真人语音来源，但作者指出，其未必包含所需的特定唤醒词。
 
 ### 评论补充
-
-另有用户表示自己的第三方模型仍可使用；一位用户称 GPT 和 Claude 需要代理。评论还提到参数注入工具作为尝试方向，但没有提供有效性验证。
+一条 AI 生成的回复建议保留少量真人样本做验证，并关注手机与目标设备的录音差异；其报价、效果和采集规模均未获独立验证。另一位评论者根据个人经验提醒，TTS 与真人语音特征可能存在差异。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265064" target="_blank" rel="noopener noreferrer">Cursor（Grok Build）无法用使用 GPT、Sonnet 等第三方模型了，大家怎么处理的？</a></span><span class="topic-stats">回复 10 · 收藏 0</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265330" target="_blank" rel="noopener noreferrer">想在 ESP32S3 上训练语音唤醒词，哪里可获得真人语料呢</a></span><span class="topic-stats">回复 20 · 收藏 7</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1265071" data-tags="AI与开发|大模型|模型评测|问与答" markdown="1">
+<details class="topic-card" data-topic-id="1265361" data-tags="工具与项目|macOS|截图|开源" markdown="1">
 <summary>
 <span class="topic-rank">14</span>
-<span class="topic-title">低成本检测大模型能力变化的方法</span>
+<span class="topic-title">开源 macOS 截图录屏工具 myShot v1.0</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -439,31 +434,29 @@ Capy 是作者开发的开源 macOS 工具，可在后台记录用户允许采�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-
-判断模型是否“降智”，可以从个人业务场景出发建立小型基准集，而不依赖单道通用测试题。帖子讨论了日常对比、评测工具和模型指纹识别，但没有给出实测结果。
+myShot 是作者用 Swift 开发的开源 macOS 截图、录屏工具，支持 macOS 13+，推荐 14+。作者称截图、OCR 和自动打码等操作在本机完成，检查更新默认关闭；这些隐私及功能声明尚无评论独立验证。
 
 ### 关键要点
-
-- 选取三五道自己业务中的题目，保存基准答案；怀疑能力变化时，用相同题目重跑并对比。
-- Claude 与 Antigravity 分开测试，避免混测后难以判断问题来源。单次答错不足以下结论，建议至少跑两轮。
-- 有评论建议使用 Langfuse 建立类似 Agent 回归测试的评测体系，但未提供具体配置或成本。
+- 可从 [Releases](https://github.com/xmllein/myShot/releases) 下载 DMG，或执行 `brew tap xmllein/myshot https://github.com/xmllein/myShot` 后运行 `brew install --cask myshot`。
+- 截图支持多显示器、窗口吸附、标注二次编辑和滚动拼接；按 `I` 可尝试自动模糊邮箱、手机号及部分令牌等信息，结果支持撤销和微调。
+- 录屏支持 MP4、MOV、GIF，以及系统声音和麦克风混音；另有本地 OCR、二维码识别、贴图和截图历史。
+- 项目采用 MIT / Apache-2.0 双协议。作者称安装包已签名并公证，体积约 1–3 MB。
 
 ### 评论补充
-
-模型指纹工具 [ModelTrace](https://xqy2006.github.io/ModelTrace) 被用于尝试识别模型降级；推荐者称其只能测试模型库内的模型。若模型路由未变而能力下降，仍需依靠基准测试。另有读者推荐 [dubias](https://github.com/Ikaleio/dubias)，但未说明用法或效果。以上工具及方法均缺少本帖内的独立验证。
+一位读者建议调整菜单栏图标色彩，作者回复称已在 v1.0.5 中改进；现有回复未提供实际使用效果验证。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265071" target="_blank" rel="noopener noreferrer">怎么才能低成本知道模型降没降智啊</a></span><span class="topic-stats">回复 22 · 收藏 7</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265361" target="_blank" rel="noopener noreferrer">[开源] myShot v1.0：100% 原生 Swift 构建的 macOS 截图录屏全家桶（默认不联网，支持 Homebrew）</a></span><span class="topic-stats">回复 3 · 收藏 3</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1265270" data-tags="工具与项目|浏览器扩展|网络请求|开源" markdown="1">
+<details class="topic-card" data-topic-id="1265469" data-tags="工具与项目|远程桌面|macOS|开源" markdown="1">
 <summary>
 <span class="topic-rank">15</span>
-<span class="topic-title">NetSnap：批量筛选、脱敏导出网络请求</span>
+<span class="topic-title">CorgiDesk：连接 macOS 屏幕共享的 Windows 客户端</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -471,28 +464,27 @@ Capy 是作者开发的开源 macOS 工具，可在后台记录用户允许采�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-
-NetSnap 是作者开源的 Chrome/Edge DevTools 扩展，用于整理接口联调、缺陷复现或向 AI 提供排查上下文时的网络请求。它支持筛选后批量导出，避免逐条复制或分享包含大量无关请求的完整 HAR。
+[CorgiDesk](https://github.com/chenhm26/CorgiDesk) 是作者为从 Windows 远程控制 Mac 开发的开源客户端，直接连接 macOS 自带的屏幕共享，无需在 Mac 安装软件或注册新账号。首次公开预览版为 `v0.10.0-beta.6`，Windows x64 免安装包约 2 MB。
 
 ### 关键要点
-
-- 从 [GitHub 仓库](https://github.com/kuaoaoaoao/network-request-exporter) 下载 Release 中的 `network-request-exporter-1.0.3-store.zip`，解压后在扩展页开启开发者模式，选择「加载已解压的扩展程序」；若 F12 已打开，需关闭后重开。
-- 在 F12 的 NetSnap 面板中执行页面操作，可记录后续请求；支持按 URL、方法和状态码筛选，并按勾选、当前筛选或全部记录导出为 TXT、JSON、HAR，也可复制可读文本。
-- 可选脱敏覆盖常见认证头、Cookie 和 JSON 敏感字段，仅影响预览及导出副本，不修改原始记录；分享前仍应检查导出内容。
-- 作者称扩展仅声明 `clipboardWrite` 权限，无后端和遥测，数据保存在 DevTools 页面内存中；这些隐私与功能描述尚无评论验证。
+- Mac 端在「系统设置 → 通用 → 共享」开启屏幕共享并允许账号访问；Windows 端运行程序，填写 Mac 地址、短用户名和密码，选择「均衡」模式连接。
+- 左 Ctrl 默认对应 Mac 的 Command。连接后可在顶栏开启原生剪贴板共享，支持文字、图片和文件夹双向传输；该功能默认关闭，断开后自动关闭。
+- 程序不保存密码；地址和用户名默认不记，仅在用户勾选后加密保存在本机。
+- EXE 暂无 Windows 数字签名，客户端无法核验 Mac 身份；作者建议仅在可信内网或已验证对端的 VPN 中使用，登录前核对地址。
+- 作者目前只在一台 Mac 上测试过标准模式，包括桌面显示、键鼠、剪贴板开关及双向文字复制；其他机型兼容性和文件传输效果仍待更多验证。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265270" target="_blank" rel="noopener noreferrer">开源一个 Chrome/Edge DevTools 扩展 NetSnap（网抓快照）：批量筛选导出网络请求与脱敏上下文</a></span><span class="topic-stats">回复 0 · 收藏 2</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265469" target="_blank" rel="noopener noreferrer">为了从 Windows 远程控制新买的 M6 Mac mini，我用 AI 搓了个开源客户端</a></span><span class="topic-stats">回复 1 · 收藏 3</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1265037" data-tags="工具与项目|Android|ADB|开源" markdown="1">
+<details class="topic-card" data-topic-id="1265513" data-tags="工具与项目|NAS|视频播放器|开源" markdown="1">
 <summary>
 <span class="topic-rank">16</span>
-<span class="topic-title">Windows 安卓调试工具箱：集成 ADB、scrcpy 和串口</span>
+<span class="topic-title">AIxPlayer：支持 NAS 的开源短视频滑动播放器</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -500,31 +492,29 @@ NetSnap 是作者开源的 Chrome/Edge DevTools 扩展，用于整理接口联�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-
-作者为安卓工控主板调试开发了一个 Windows 图形化工具，将 ADB、scrcpy、文件管理和串口等操作集中到一个窗口。项目使用 Python 与 tkinter 开发，以 GPL-3.0 协议开源。
+AIxPlayer 是基于 Flutter 和 libmpv 的开源、离线优先播放器，面向手机本地及局域网 NAS 视频，采用竖屏滑动播放方式。项目使用 GPL-3.0 许可证；作者发布了 v0.1.2 Android arm64-v8a APK，并提供 SHA-256 校验。项目地址：[GitHub](https://github.com/youppos/AIxPlayer)。
 
 ### 关键要点
+- 支持 SMB v2/v3、WebDAV 和 M3U/JSON 订阅源。作者通过绑定本地随机端口、使用 Token 校验的 HTTP Range 代理改善 SMB 拖动体验。
+- 播放器最多维护前、中、后三个实例，窗口外释放解码器，并预缓冲下一条视频首帧。
+- 作者称应用无广告和遥测，凭据使用系统 Keystore/Keychain；支持后台模糊遮罩、指纹或 PIN 解锁，Android 开启防截屏。
+- 另有视频嗅探、断点续传、重复文件清理及可选 AI 标记；AI 支持 Ollama、LM Studio 和 Google AI Studio。
 
-- 支持 USB、网络 ADB 连接，以及通过配对码进行无线调试；首次启用网络 ADB 可通过 USB 操作。
-- 可用内置 scrcpy 投屏并调整码率、分辨率等参数；应用管理支持安装、卸载和查看安装目录。
-- 文件管理支持电脑与设备间双向推送、拉取文件及文件夹；另有交互式 Shell、实时 logcat、截图和重启至 Recovery 等功能。
-- 工具还提供串口节点查询与收发、网络/DNS 检查、U 盘挂载和相机拍摄等调试入口。
-- 作者称单文件 EXE 内置 adb 和 scrcpy，目标电脑无需安装 Python 或配置环境变量；Release 约 55MB。实际兼容性和功能尚无评论验证。
-
-源码与下载见[项目仓库](https://github.com/umqbb-Liu/adb-screen-assistant)及 [Release 页面](https://github.com/umqbb-Liu/adb-screen-assistant/releases)。作者提示仅用于自己拥有或已获授权的设备。
+### 评论补充
+一位用户反馈 WebDAV 似乎只能扫描三层目录，第五层文件未被发现；目前仅有单条反馈，尚无确认或解决方案。功能和性能描述主要来自作者自述。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265037" target="_blank" rel="noopener noreferrer">做了个 Windows 安卓主板调试工具箱：ADB+scrcpy 免安装，应用管理/文件传输/无线配对/串口都集成了</a></span><span class="topic-stats">回复 3 · 收藏 4</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265513" target="_blank" rel="noopener noreferrer">开源了一个本地与局域网 NAS 短视频滑动播放器 AIxPlayer（Flutter + libmpv），无广防社死</a></span><span class="topic-stats">回复 3 · 收藏 1</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1265227" data-tags="工具与项目|AI编程|Git|开发工具" markdown="1">
+<details class="topic-card" data-topic-id="1265475" data-tags="工具与项目|AI 编程|MCP|开源" markdown="1">
 <summary>
 <span class="topic-rank">17</span>
-<span class="topic-title">repobento：跨仓库工作区与 Git worktree 管理</span>
+<span class="topic-title">dsh-quest：多 Agent 分工与自动门控工作流</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -533,31 +523,31 @@ NetSnap 是作者开源的 Chrome/Edge DevTools 扩展，用于整理接口联�
 
 ### 核心内容
 
-作者开源了 Go 命令行工具 [repobento](https://github.com/goodspb/repobento)，用于组织跨仓库 AI 开发工作区，并为不同需求批量创建 Git worktree。工具不复制原仓库；作者称工作区记录 Git remote，队友可通过同步匹配各自机器上的仓库路径。
+dsh-quest 是作者开源的 MCP 任务工作流工具，面向长任务中的后台执行、分工审核、失败定位和人工决策。作者称其支持 Claude Code、Codex、Cursor 等 MCP 客户端，本体不依赖模型；项目处于早期，效果尚缺独立验证。
 
 ### 关键要点
 
-- 先运行 `rbo setup`、`rbo scan`，再用 `rbo init -p api -p web` 组合仓库；队友运行 `rbo sync` 同步本地配置。
-- 用 `rbo worktree add feat-refund` 为需求创建跨项目 worktree；可通过 `-p web` 指定需修改的项目。完成后可用 `rbo worktree remove` 清理，分支保留。
-- 工作区可作为 Git 仓库共享团队规则、skills 和命令；作者称本地工具配置会自动加入 `.gitignore`，工具本身离线运行。
-- 支持 macOS、Linux；Windows 使用 WSL 以及 Codex、Gemini CLI 配置的兼容性仍待验证。上述功能和性能主要来自作者自述。
+- 用 `quest_run` 执行单条命令并设置成功判据；用 `quest_plan` 编排 DAG，通过 `after` 指定依赖、`when` 设置条件分支。
+- 节点可设 `manual: true` 等待人工放行；`auto_fix` 可在预算内尝试最小修复，无法修复则停止。`watch_rules` 可监控 NaN、OOM 等情况。
+- 协调者负责派单，独立 Reviewer 只读审核，Worker 执行任务；方向、预算和对外发布等决策交由用户确认。
+- 作者称工具提供机器判定、操作门禁、回执与追加式账本，并记录解释器版本和 Git HEAD。可通过 `npx dsh-quest-service install` 安装，代码见 [GitHub](https://github.com/AmanoTooko/dsh-quest)。
 
 ### 评论补充
 
-评论指出部分 AI 工具已支持添加多个目录，OpenChamber 也可按指定目录工作。作者回应，其工具主要面向重复使用不同仓库组合、团队共享配置，以及多需求并行隔离；与 OpenChamber 的配合尚未经作者验证。
+一位评论者分享，将编写与只读审核分到不同上下文后，个人使用中误报和漏改减少；同时提醒应限制人工门控和自动修复的预算，避免长时间运行导致 token 成本失控。这些效果尚无具体测量数据。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265227" target="_blank" rel="noopener noreferrer">做个调查（顺便骗一下星星）：你们有没有好几个仓库要放在一起让 AI 改的场景？</a></span><span class="topic-stats">回复 4 · 收藏 0</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265475" target="_blank" rel="noopener noreferrer">多 agent 分工的自动门控工作流</a></span><span class="topic-stats">回复 2 · 收藏 0</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1265070" data-tags="生活与消费|家具|网购|生活" markdown="1">
+<details class="topic-card" data-topic-id="1265503" data-tags="AI与开发|AI编程|ChatGPT|软件工程" markdown="1">
 <summary>
 <span class="topic-rank">18</span>
-<span class="topic-title">农村自建房选购沙发和茶几的渠道与注意事项</span>
+<span class="topic-title">ChatGPT 生成 Spring Boot 项目的规范与代码质量问题</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -565,146 +555,19 @@ NetSnap 是作者开源的 Chrome/Edge DevTools 扩展，用于整理接口联�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-农村老家购买沙发和茶几，可先比较线上价格与本地家具城，再结合实际居住频率、尺寸和配送条件决定。关于线上线下的售后和农村物流，评论体验不一致，不能一概而论。
+作者订阅 ChatGPT 20 美元套餐后，自述使用 GPT-6.3 Astra 的高推理强度从零生成 Spring Boot 项目。初版将业务逻辑和数据库操作集中在 controller；在 `AGENTS.md` 中补充 MVC 要求后，分层有所改善，但字段注释、getter/setter 及创建和更新时间等仍有遗漏。单独指出注释问题后，模型只修改了这一项。
 
 ### 关键要点
-- **线下选购**：可向村里人打听乡镇或县城家具城，多逛几家、货比三家；也可留意附近经营多年的家具工厂。
-- **检查用料**：一位评论者拆开旧沙发后发现内部使用废建筑木方和模板，外观难以看出问题，选购时宜关注内部用料。
-- **预算参考**：有人认为线上特定品牌可在五六千元内买到，也有人称一款 2.8 米实木加真皮沙发实付 7000 元；均为个人经验，不能证明沙发加茶几一定能在预算内买齐。
-- **配送与售后**：下单前应确认具体地址能否送达及安装。评论中既有农村沙发送到家门口的案例，也有偏远地区无法送货到家的反馈。
+- 可以提供一两个符合团队风格的业务类，明确实体校验、service 分层、mapper 写法及注释粒度，让模型参考。
+- 也可提供现有项目或 Java 规范，让模型整理行为规范，再由人确认和微调；随着开发积累业务知识、踩坑和决策记录。
+- 先审查并调整计划，再分功能实现；配合人工 review 和 linter 检查代码。
 
 ### 评论补充
-有用户认为线上售后更好，也有人觉得大件网购出问题后处理麻烦。长期居住还是仅过年短住，也会影响对沙发品质和预算的选择。
+有评论认为持续审查和返工可能抵消效率收益，也有人表示没有遇到类似结构问题。上述方法是评论建议，帖子未提供对照测试或复现结果；模型名称及具体效果亦仅有作者自述。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265070" target="_blank" rel="noopener noreferrer">农村自建房买沙发到哪买</a></span><span class="topic-stats">回复 50 · 收藏 5</span></p>
-
-</div>
-
-</details>
-
-<details class="topic-card" data-topic-id="1265294" data-tags="工具与项目|医疗AI|AI编程|开源" markdown="1">
-<summary>
-<span class="topic-rank">19</span>
-<span class="topic-title">Hodos：防止 Agent 反复拟合临床验证集的开源框架</span>
-</summary>
-
-<div class="topic-content" markdown="1">
-
-<div class="topic-article" markdown="1">
-
-### 核心内容
-
-Hodos 是作者开源的临床预测建模框架，旨在降低 AI Agent 在小样本队列上反复调参导致验证集过拟合的风险。作者描述的典型问题是：本地交叉验证 AUC 随多轮调参上升，但外部中心测试效果明显下降。
-
-### 关键要点
-
-- 先用 CPU 建立基线，再按需开放 PyTorch 加速或多文件工作区；核心依赖为 numpy、scipy、sklearn 和 pyyaml。
-- 调试阶段使用合成数据 `check-local`；正式探索返回分档评分和模块消融结果，减少反复暴露精确分数。
-- 通过反作弊自检和单写者账本限制 Agent 修改评分；`hodos confirm` 在读取锁箱标签前记录消费回执，阻止二次解封。
-- CeilingMonitor 结合最小可检测效应、跨模型族 OOF 收敛和 kNN 误差下界，辅助判断是否继续调参。
-- 项目为 Apache-2.0 许可，作者称 v1.0.1 已通过 29 项单测及 CI；可查看 [项目](https://github.com/iridyne/hodos) 和 [Colab 演示](https://colab.research.google.com/github/iridyne/hodos/blob/main/examples/hodos_60s_demo.ipynb)。
-
-上述功能和测试结果均为作者自述，材料中没有独立验证或外部临床效果数据，不能据此认定框架能彻底防止过拟合。
-
-</div>
-
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265294" target="_blank" rel="noopener noreferrer">开源了一个防 AI Agent 把小样本临床预测验证集“刷烂”的建模框架 Hodos（附 60 秒 Colab 实演）</a></span><span class="topic-stats">回复 0 · 收藏 2</span></p>
-
-</div>
-
-</details>
-
-<details class="topic-card" data-topic-id="1265305" data-tags="工具与项目|订阅经济|商业模型|开源" markdown="1">
-<summary>
-<span class="topic-rank">20</span>
-<span class="topic-title">IAP Break-Even：测算订阅业务回本与后续服务成本</span>
-</summary>
-
-<div class="topic-content" markdown="1">
-
-<div class="topic-article" markdown="1">
-
-### 核心内容
-
-作者开源了 [IAP Break-Even](https://github.com/Dot1226/iap-break-even)，用于按月跟踪新增用户的付费、续订、退款及 Token 消耗，分别观察订单、收入确认和现金流，估算订阅业务的回本时间。核心提醒是：**账单利润转正不等于已覆盖未来服务成本，也不等于现金流安全**。
-
-### 关键要点
-
-- 虚构的 AI 订阅 App 案例中，全年广告预算不变、CPI 为 1.50 美元时，第 6 个月单月账单净利转正，第 12 个月累计账单净利约 28 万美元，但已售订单的后续服务成本约 108 万美元，扣除后仍差约 80 万美元。
-- 同一组假设下，CPI 改为 1.10 美元，扣除后续服务成本还剩约 48 万美元，项目在第 12 个月回本。这些数字仅适用于案例假设。
-- 另一个模拟中，回款时间从 7 天改为 60 天，利润不变，资金缺口峰值却增加约 62 万美元。
-- 可在[案例页面](https://dot1226.github.io/iap-break-even/?case=cpi&v=1.5)调整 CPI、续订率和用量；工具采用 MIT 许可，无需注册，可下载单个 HTML 文件离线运行并导出 Excel。以上结果为作者模拟，未见独立验证。
-
-</div>
-
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265305" target="_blank" rel="noopener noreferrer">第 6 个月开始盈利，一年后为什么还没回本？我开源了一个 IAP 商业模型</a></span><span class="topic-stats">回复 0 · 收藏 1</span></p>
-
-</div>
-
-</details>
-
-<details class="topic-card" data-topic-id="1265320" data-tags="工具与项目|macOS|开源|磁盘清理" markdown="1">
-<summary>
-<span class="topic-rank">21</span>
-<span class="topic-title">开源 Mac 清理工具 Whisk：约 3 MB，支持开发缓存清理</span>
-</summary>
-
-<div class="topic-content" markdown="1">
-
-<div class="topic-article" markdown="1">
-
-### 核心内容
-
-作者开源了 Mac 清理工具 Whisk（轻扫清理），安装包约 3 MB，使用 Swift 和 SwiftUI 开发。作者称在自己的机器上扫描一次不到 2 秒；该速度及清理效果尚无评论验证。
-
-### 关键要点
-
-- 可清理应用缓存、日志、旧安装包及 DerivedData、npm、pip、Homebrew 等开发缓存；不确定的项目标为“需确认”，默认不勾选。
-- 支持查找卸载残留、逐层查看空间占用、大文件，以及长期未使用的 `node_modules`、`.build` 和 `target`。默认移至废纸篓，清空前可撤销；另有命令行和定时清理功能。
-- AI 解读为可选功能，可接 DeepSeek 或本机模型。作者称只发送路径、大小等信息，不发送文件内容；不配置则不启用。
-- 需要 macOS 26 及以上和 Apple 芯片。源码采用 GPL-3.0，安装包据作者称已通过苹果公证；可用 `brew install --cask woodti/tap/whisk` 安装。
-
-### 评论补充
-
-有读者表示尚未升级或希望支持 macOS 15，目前收到的回复没有提供实际使用效果验证。
-
-</div>
-
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265320" target="_blank" rel="noopener noreferrer">做了个 3 MB 的 Mac 清理工具，免费开源</a></span><span class="topic-stats">回复 4 · 收藏 3</span></p>
-
-</div>
-
-</details>
-
-<details class="topic-card" data-topic-id="1265122" data-tags="经验与教程|iPhone|苹果智能|ChatGPT" markdown="1">
-<summary>
-<span class="topic-rank">22</span>
-<span class="topic-title">港版 iPhone 17 更新后恢复 GPT 的设置经验</span>
-</summary>
-
-<div class="topic-content" markdown="1">
-
-<div class="topic-article" markdown="1">
-
-### 核心内容
-
-作者称，港版 iPhone 17 更新到其所述的 27.3 后，苹果智能从 GPT 变成了千问。作者原本已使用美区账户和英文系统，后来将商店账户也设为美区，并开启全局代理，称 GPT 已恢复。
-
-### 关键要点
-
-- 遇到类似情况时，可检查系统语言、账户地区、商店账户地区及网络代理设置；上述组合是作者的个人解决经验。
-- 作者开启了全局代理，但另一位港版用户称 iCloud 和商店均为美区，使用 Stash 且 Apple 分组直连时仍可使用 GPT，因此全局代理是否必需并无一致结论。
-- 另一位日版 iPhone 16 Pro 用户称，自己的 GPT 需要开启代理才能显示登录和使用。
-
-### 评论补充
-
-有评论建议使用繁体中文，但未给出验证过程；也有人提及降级，未提供具体步骤。上述经验主要涉及非国行设备，不能据此判断国行是否适用。版本号及不同设置的实际效果均未经独立核验。
-
-</div>
-
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265122" target="_blank" rel="noopener noreferrer">港版的 iphone17 之前苹果智能 gpt 用的好好的 27.3 更新之后为什么也变成千问了😭</a></span><span class="topic-stats">回复 16 · 收藏 1</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1265503" target="_blank" rel="noopener noreferrer">ChatGPT 怎么感觉没有我想象中的那么好？还是我使用方式不对？</a></span><span class="topic-stats">回复 21 · 收藏 4</span></p>
 
 </div>
 
