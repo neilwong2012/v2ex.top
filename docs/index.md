@@ -1,27 +1,27 @@
 ---
 layout: report-home
 title: "V2EX 每日热点回顾"
-date: 2026-12-21 08:30:00 +0800
+date: 2026-12-22 08:30:00 +0800
 categories: [v2ex, daily-report]
 status: success
-target_date: 2026-12-21
-generated_at: "2026-12-22 11:19:43"
-summary: "昨日主题 342 个，过滤 242 个，OpenAI 分析 100 个，保留高价值内容 28 个。"
-count_all: 342
-count_excluded: 242
+target_date: 2026-12-22
+generated_at: "2026-12-23 10:33:38"
+summary: "昨日主题 330 个，过滤 230 个，OpenAI 分析 100 个，保留高价值内容 20 个。"
+count_all: 330
+count_excluded: 230
 count_included: 100
 count_high_signal: 0
-count_valuable: 28
-report_url: "/2026/12/21/"
-data_url: "/data/2026-12-21.json"
+count_valuable: 20
+report_url: "/2026/12/22/"
+data_url: "/data/2026-12-22.json"
 ---
 
-# V2EX 2026-12-21 昨日新帖报告
+# V2EX 2026-12-22 昨日新帖报告
 
-<details class="topic-card" data-topic-id="1266141" data-tags="工具与项目|Markdown|开源|Mermaid" markdown="1">
+<details class="topic-card" data-topic-id="1266635" data-tags="经验与教程|WORLD|游戏攻略" markdown="1">
 <summary>
 <span class="topic-rank">1</span>
-<span class="topic-title">开源 Markdown 编辑器 Blue Editor v1.9.0 支持 Mermaid</span>
+<span class="topic-title">WORLD 新手指引：采矿、种咖啡与造船</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -29,29 +29,29 @@ data_url: "/data/2026-12-21.json"
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-Blue Editor 是一款免费、MIT 开源的本地 Markdown 编辑器，主要维护 Windows 和 macOS。作者称其免登录、无广告和遥测，不计划提供云同步、双链知识库或插件市场。[官网](https://betterblueblue.github.io/blue-editor/)可在线试写，[源码和下载](https://github.com/betterblueblue/blue-editor)位于 GitHub。
+WORLD 目前有七座岛，游戏内 24 小时约为现实 4 小时，与论坛共用铜币；没有任务链和自动寻路。新手可从森林岛采集、制作工具，再前往太阳岛种咖啡，积累造船材料。
 
 ### 关键要点
-- v1.9.0 的 Windows 安装包为 3.33 MB、绿色版为 6.77 MB；macOS Apple Silicon 和 Intel 版本分别为 5.52 MB、5.76 MB。
-- Mermaid 代码块支持九类常用图表，点击图表可编辑源码；输入 `/` 可插入示例。导出 HTML、PDF、Word 或复制到公众号时可携带图表。
-- 支持所见即所得、源码分屏、KaTeX、自动保存和本地历史回退。作者称外部修改过的文件及非 UTF-8 老文件不会被直接覆盖。
-- 前端使用 TypeScript 和系统 WebView，底层使用 Rust 与 Tauri 2；包体小不代表运行内存同样低。
+- 卡顿时按 `O` 降低画质；首次加载新场景会编译着色器，可能暂时卡顿。`L` 显示可购买地块，`V` 仅在建筑、轮渡、矿洞等封闭空间内语音。
+- 森林岛徒手按 `E` 砍树，初始背包最多装 5 根原木；每根可锯成 2 块木板，但成品可能被别人捡走。木材可烧炭，再配合矿石炼锭、制作工具。
+- 太阳岛没有锯木厂，计划在那里做工具应提前带木板。咖啡豆种植、收获并烘焙后可出售或自用；饮用后 1 小时移速增加 25%。船和飞艇需等班次，飞艇遇大雾可能延误。
+- 造船需到森林岛造船坞付定金，并准备木板、铁锭、木炭、麻绳和船帆。船速受风向影响，完全顶风无法前进；关闭浏览器后船仍会按原方向航行。
 
 ### 评论补充
-一位试用者反馈 Mermaid 编辑区光标不可见，作者称已复现并计划修复；另一位用户反映软换行显示和引用区块辨识度不符合其使用习惯。作者称日常长开内存通常在一两百 MB 以内，但未提供测量条件；有用户报告打开 90 KB Markdown 时 WebView 占用约 90 MB。
+主帖称铁矿不能徒手挖，但评论者实测可以，只是效率较低，锄头约三四下即可挖取。作者也确认，正文中相关价格的“金币”应为铜币；具体价格可能波动。上述玩法及已知问题主要来自玩家自述，可能随游戏更新变化。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266141" target="_blank" rel="noopener noreferrer">做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了</a></span><span class="topic-stats">回复 105 · 收藏 49</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266635" target="_blank" rel="noopener noreferrer">WORLD 游玩笔记 &amp; 新手指引</a></span><span class="topic-stats">回复 11 · 收藏 3</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266196" data-tags="生活与消费|烹饪|鸡胸肉|美酒与美食" markdown="1">
+<details class="topic-card" data-topic-id="1266536" data-tags="生活与消费|噪音|空调|邻里沟通" markdown="1">
 <summary>
 <span class="topic-rank">2</span>
-<span class="topic-title">鸡胸肉低糖调味与煎烤做法</span>
+<span class="topic-title">邻居空调嗡嗡声的定位与减振经验</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -59,31 +59,29 @@ Blue Editor 是一款免费、MIT 开源的本地 Markdown 编辑器，主要维
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-
-针对冷冻鸡胸肉搭配玉米、希望少糖的需求，评论提供了水煮蘸料、腌制后煎烤等做法。调料可从黑胡椒、生抽、盐和蒜粉入手，具体口味因人而异。
+关窗后听到持续嗡嗡声，但开窗或向外查看时难以定位，未必能直接确定是哪家的空调。评论者提到，室外机振动可能跨楼层传播；主帖尚未确认声源。
 
 ### 关键要点
-
-- **空气炸锅**：用黑胡椒、生抽、盐和油腌制约 10 分钟后烤制；评论未给出温度和时间。
-- **平底锅**：一位长期食用者将鸡胸切成两片，小苏打腌 20～30 分钟并洗净表面，再用盐和香料腌一晚，中小火煎至最厚处熟透。其配比为 2600 克鸡胸肉加 18 克盐、1 克味精，以及适量黑胡椒和蒜粉。
-- **省事做法**：水煮后蘸醋或生抽；另一种是加料酒蒸熟，搭配玉米和辣酱。
+- **先排查声源**：可请物业到家中听取并协助逐户排查；一位评论者在物业排查后发现当晚噪音消失，但不确定原因是否已找到。
+- **配合开关测试**：一位外机使用者称，墙内能听到持续嗡声，再与邻居配合开关空调，对照声音变化后确定了声源。墙体嗡声本身不足以单独证明原因。
+- **确认后维修**：该案例请专业师傅给外机支架加减振橡胶垫片，花费 300 元，含高空作业费，事后问题得到解决。另一人称曾通过物业协调加装橡胶垫，但未提供具体花费。
+- **临时缓解**：有评论建议换房间内的睡觉位置，也有人使用耳塞或耳机；效果因人和环境而异。
 
 ### 评论补充
-
-有人提醒水煮时间过长肉容易变老；西兰花蒸太久可能软烂，也可另行焯水。上述做法主要来自个人经验，煎烤时间需结合肉的厚度调整，确保熟透。
+邻居未必愿意配合，即使提出承担维修费也可能遭拒。评论中的费用与效果均为个人经历，不能保证适用于所有住户。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266196" target="_blank" rel="noopener noreferrer">鸡胸肉有什么推荐的调料</a></span><span class="topic-stats">回复 81 · 收藏 29</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266536" target="_blank" rel="noopener noreferrer">冬天邻居开空调发出的嗡嗡声怎么解决</a></span><span class="topic-stats">回复 25 · 收藏 6</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266421" data-tags="工具与项目|V2EX|虚拟世界|游戏" markdown="1">
+<details class="topic-card" data-topic-id="1266624" data-tags="经验与教程|AI视频|Google Flow|视频制作" markdown="1">
 <summary>
 <span class="topic-rank">3</span>
-<span class="topic-title">V2EX WORLD 虚拟世界玩法与设备要求</span>
+<span class="topic-title">使用 Google Flow 额度制作 AI 短片的流程与限制</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -91,29 +89,33 @@ Blue Editor 是一款免费、MIT 开源的本地 Markdown 编辑器，主要维
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-V2EX 推出浏览器虚拟世界 [WORLD](https://edge.v2ex.com/world/)，目前有七座岛，使用 V2EX 铜币系统。游戏内 24 小时相当于现实中的 4 小时，潮汐和月相采用真实世界数据。
+
+作者利用订阅中的 Google Flow 点数制作短片《最后一次编译》：先确定剧本和分镜，再用 Gemini 生成图片、制作静态帧试映，确认配乐后逐镜头生成视频。主要时间花在剧本和细节微调上。
 
 ### 关键要点
-- 玩家可砍树、采矿、种植和加工材料；用木料、铁锭、木炭、麻绳和船帆订造小船，探索其他岛屿。
-- 船速受风向影响，完全逆风无法前进；关闭浏览器标签页后，船仍可沿原方向航行。也可乘轮渡或飞空艇跨岛。
-- 回车进入附近聊天，同一封闭空间内按 `V` 开启语音；按 `J` 保存截图。主岛公告板可花铜币发布会随时间消失的消息。
-- 作者称 M1 之后的机器或游戏独显应能流畅运行；支持四档画质和帧率设置。手机端目前仅测试过近两年的 iPhone。
+
+- 每段镜头按 4～8 秒制作，通过分镜串成长片；旁白使用 Qwen3-TTS，剪辑和字幕用 Python、FFmpeg 脚本处理。
+- 视频模型生成文字效果不理想，片中的终端和代码由作者自行绘制后贴入画面。
+- 作者称 Pro 每月有 1000 点、每天刷新 50 点；Omni 1.2 Flash 每秒 3 点，Veo 3.1 Lite 每 8 秒 10 点，但后者实测效果较差。额度和价格均为作者使用时的描述。
+- 1080p 重塑可能导致人物变形，远景小人尤其明显；部分镜头还有纹理跳变，作者通过混用 720p 和部分 1080p 画面处理。
+- 配乐使用 Google Flow Music，作者对其效果评价较高，并用 Gemini 辅助选择配乐。
 
 ### 评论补充
-作者表示制作斧头可以加快砍树，并计划在当周更新手柄支持，但未给出完成验证。有用户报告世界停止响应；作者也曾发现语音问题并表示正在修复，随后称语音应该可以使用。
+
+作者澄清，短片由 Pro 账号制作并使用了 1080p 重塑；其备用免费账号不能使用该功能。上述效果和账户限制主要来自作者自述，实际情况需以使用时为准。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266421" target="_blank" rel="noopener noreferrer">20261221 WORLD</a></span><span class="topic-stats">回复 136 · 收藏 44</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266624" target="_blank" rel="noopener noreferrer">拿闲置的 Google Flow 额度做了部短片《最后一次编译》，致所有还在思考的程序员</a></span><span class="topic-stats">回复 8 · 收藏 11</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266242" data-tags="工具与项目|GUI Agent|本地模型|开源" markdown="1">
+<details class="topic-card" data-topic-id="1266522" data-tags="工具与项目|代理客户端|开源|sing-box" markdown="1">
 <summary>
 <span class="topic-rank">4</span>
-<span class="topic-title">Linger-Skydive：本地 macOS GUI Agent 与基准对比</span>
+<span class="topic-title">Linker：基于 sing-box 的开源智能代理客户端</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -121,29 +123,29 @@ V2EX 推出浏览器虚拟世界 [WORLD](https://edge.v2ex.com/world/)，目前�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-Linger-Skydive 是作者团队开源的 macOS GUI Agent，可独立运行或嵌入其他 Agent。作者称其可配合本地语音和视觉模型运行，避免持续上传桌面画面及云端 API 费用；复杂任务也可切换云端模型。
+Linker 是基于 sing-box、采用 GPL-3.0 协议的开源代理客户端。作者介绍，其重点是可视化排查连接和按应用分流；项目仍处早期，Windows 和安卓版本可能存在问题。节点与订阅需用户自行合法获取。
 
 ### 关键要点
-- 作者在 M5 Pro、64 GB 内存及相同模型端点下测试：4-bit 本地模型在 ScreenSpot-Pro 的 90 条 4K 样本中取得 48.9%（44/90），Freefall 为 2.2%（2/90）；MacArena 的 10 项任务中分别为 5 项和 3 项。结果为作者自测，未见独立验证。
-- 方案结合无障碍树、屏幕分块和局部放大定位小目标；提供共享操作、只读引导、后台操作和演练模式。作者称高风险操作需确认，双击 Esc 可急停。
-- 需要 macOS 14 以上、Node 22 以上、pnpm 和 Swift；本地语音双工需自备兼容服务。Canvas、动态界面及长链路任务仍可能出错。
-- [Skydive 项目](https://github.com/simplexai-labs/linger-skydive)采用 MIT 协议；宿主 Linger 附加商业限制，两者不可混同。
+- 请求页面展示应用、命中规则和线路；也可用 `linker route explain --host api.openai.com --process Cursor` 查询路由。
+- 支持通过界面设置应用分流、策略组和规则，导入订阅及 Clash/mihomo 配置。自动选路据称参考实际下载速度，而非只看延迟。
+- 同一网络设备可使用局域网共享；增强模式可作为网关，作者建议只在可信网络开启。
+- 作者称 AI 助手修改规则前需用户确认，命令行支持 `--dry-run` 预览；项目提供 macOS、Windows 桌面版及 Linux 命令行和服务器版。
 
 ### 评论补充
-作者表示 Windows 版正在准备，并介绍了视觉预缓存和交错推理等模拟流式交互的方法。有评论质疑主帖中的 ASR 模型名称及局部放大的必要性，尚无验证结论。
+一位用户反馈从 Clash 导入订阅后，许多线路无法连接，且未找到删除入口；作者表示会查看。另有用户询问 iOS 版，作者称已有 TestFlight 版本，但开放方式尚未确定。上述功能和兼容性尚缺少独立验证。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266242" target="_blank" rel="noopener noreferrer">我们开源了全本地 Skydive（MIT）：4-bit Qwen4 在 4K 屏上做到 48.9% vs 2.2%，比 Freefall 快 3 倍</a></span><span class="topic-stats">回复 10 · 收藏 14</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266522" target="_blank" rel="noopener noreferrer">告别 surge/clash 等，做了个 AI 时代的更好看好用的智能代理软件</a></span><span class="topic-stats">回复 177 · 收藏 138</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266280" data-tags="生活与消费|ChatGPT|Google Play|订阅支付" markdown="1">
+<details class="topic-card" data-topic-id="1266481" data-tags="工具与项目|Android|AI编程|本地模型" markdown="1">
 <summary>
 <span class="topic-rank">5</span>
-<span class="topic-title">招商 Visa 订阅 ChatGPT Plus：Google Pay 与 Play 的区别</span>
+<span class="topic-title">本地 Qwen 开发的 V2EX 安卓原生客户端</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -151,31 +153,29 @@ Linger-Skydive 是作者团队开源的 macOS GUI Agent，可独立运行或嵌�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-
-作者用日本区 Google 账户和日本账单信息，通过 Google Pay 使用招商 Visa 订阅 ChatGPT Plus 时遭遇“付款未获审批”。该账户此前已成功订阅 Gemini，ChatGPT 则曾通过美区 Apple 礼品卡订阅；失败的具体原因未获确认。
+作者分享了一款 V2EX 安卓原生客户端，称从建项目到测试、提交和发布均由本地模型 `qwen4-35b-a3b-cyber-gsq-rco-iq3xxs` 搭配 DSH 完成，历时两天、消耗约 10 亿 token。项目提供[源码](https://github.com/lzfgit-byte/v2ex)及 [v0.1.33 APK](https://github.com/lzfgit-byte/v2ex/releases/download/v0.1.33/v2ex-native-v0.1.33-release.apk)。
 
 ### 关键要点
-
-- 多位评论者建议区分 **Google Pay 直接付款**与 **Google Play 应用内订阅**，改走后者。有人解释两者的商户结算方式不同，但卡信息传递和拒付原因的说法未经独立验证。
-- 一位用户自述近期在安卓设备上用招商 Visa 和日区 Google Play 成功订阅；另一位评论者称日区价格为 2860 日元，实际价格及税费可能不同。
-- 没有安卓设备时，可参考 Android Studio 模拟器：一位用户称已用它开通 Plus，但升级 Pro 时触发了 Google 风控。
+- 客户端通过拉取 HTML 解析内容，提供请求审计，可查看请求地址及是否走代理。
+- 支持按 v2next 格式解析记事本标签、保存草稿、强制同步记事本，以及记录图片上传后的 Imgur 地址。
+- 作者称开发时将 DSH 配置到本地 Qwen API，硬件为 32GB 内存、16GB 显存的 5070 Ti，使用 512k 上下文，平均速度 170 token/s；这些性能数据未经独立验证。
+- 作者称 Agent 曾擅自发帖导致账号被封，自动化操作存在误发风险。
 
 ### 评论补充
-
-关于订阅税费，评论者提出了不同经验和猜测，不能据此确定具体税额或计税依据。上述成功案例也不保证其他账户和卡片均能付款。
+一名用户表示已使用且界面简洁；作者承认顶部时间被隐藏、尚无自动检查更新功能。Phantom 登录是否支持未得到确认。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266280" target="_blank" rel="noopener noreferrer">招商 visa 怎么通过 google pay 订阅 chatgpt plus？</a></span><span class="topic-stats">回复 22 · 收藏 6</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266481" target="_blank" rel="noopener noreferrer">V2EX 安卓原生客户端(全程 qwen4-35b-a3b)</a></span><span class="topic-stats">回复 27 · 收藏 9</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266218" data-tags="生活与消费|手机套餐|消费维权|生活" markdown="1">
+<details class="topic-card" data-topic-id="1266615" data-tags="生活与消费|消费经验|软件工具|电子产品" markdown="1">
 <summary>
 <span class="topic-rank">6</span>
-<span class="topic-title">办理移动低价保号套餐：营业厅与客服说法不一</span>
+<span class="topic-title">年度好物分享：电子产品、软件与订阅体验</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -183,28 +183,30 @@ Linger-Skydive 是作者团队开源的 macOS GUI Agent，可独立运行或嵌�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-作者称，事先向 10086 咨询新开低价手机号，被建议先办无合约套餐、次月转保号套餐；营业厅却只推荐较贵方案。现场向 12345 投诉后，店长协助办理，首月 30 多元，次月起 8 元。
+作者分享了一组年度购买体验，涵盖耳机、鼠标、软件和订阅。部分产品有明确使用场景，但评价主要来自个人体验，价格、舒适度和故障情况未获独立验证。
 
 ### 关键要点
-- 办理前可向客服确认套餐资费、合约及转套餐条件；门店说法不一致时，可记录工号并向客服反映。
-- 作者称客服答复新号不能直接开保号套餐；但有评论者称曾在直营厅直接办成，办理条件可能因情况而异，应以当地核实结果为准。
-- 有评论者建议先联系 10086、10080，仍未解决再向工信部投诉；其中一人称在前两步解决了问题。
+- **AirPods Pro 3**：作者认为与苹果生态配合好，但自己长时间佩戴会耳痛；是否普遍存在这一问题尚未证实。
+- **京造 JZM5 鼠标**：支持 USB-C 接收器和 1000 Hz 回报率。作者称初期偶有断触，更新几次固件后基本满意；人体工学表现据评测不如 MX Master 3S。
+- **Mole**：作者用它清理 Mac 文件、卸载软件、分析磁盘占用和管理更新。**SenPlayer** 使用体验尚可；**EasyTier** 的 iOS 版花 1 美元购买后尚未使用，不能据此判断效果。
+- **订阅与服务**：作者称 Codex 20x 的费用基本由公司覆盖；年费 100 美元的 CN2 GIA VPS 用于部署网络工具，但搭建 RustDesk 远程连接回家时延迟较高。
+- **酷态科 10 mini**：作者使用大半年后选择保留；文中提到 10 Ultra 的相关争议及退货信息，但未提供可独立核验的细节。
 
 ### 评论补充
-部分评论者称可通过电话或 App 办理已有号码的保号套餐；也有人反映保号时需留意流量使用。上述均为个人经验，套餐内容和办理方式不一定适用于所有地区或新开号码。
+有评论称 88VIP 需选择购物券权益，才能获得每天一张、当天有效的券；具体权益以实际页面为准。另一位用户称 FreeClip 2 适合长时间开会佩戴，可在 Windows 和 iPhone 间切换。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266218" target="_blank" rel="noopener noreferrer">小心诈骗！特别是那些天天喊着反诈的！</a></span><span class="topic-stats">回复 23 · 收藏 3</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266615" target="_blank" rel="noopener noreferrer">2026 年快结束了，大家今年买到最值的东西是什么？</a></span><span class="topic-stats">回复 72 · 收藏 29</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266354" data-tags="经验与教程|AI编程|微信小游戏|游戏开发" markdown="1">
+<details class="topic-card" data-topic-id="1266534" data-tags="生活与消费|骑行|眼镜防雾|生活" markdown="1">
 <summary>
 <span class="topic-rank">7</span>
-<span class="topic-title">AI 开发微信小游戏：上线、运营与获客经验</span>
+<span class="topic-title">冬季骑电动车戴眼镜起雾的解决方法</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -212,29 +214,28 @@ Linger-Skydive 是作者团队开源的 macOS GUI Agent，可独立运行或嵌�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-作者作为没有游戏开发经验的后端程序员，使用 AI 开发并上线微信小游戏。其主要体会是：做出可玩的演示较快，但补齐音效、美术一致性、分享机制和运营素材仍需大量人工介入。以下为个人经验，平台规则和商业效果尚需独立核实。
+冬天戴口罩骑电动车时，呼出的热气可能使眼镜起雾，尤其在夜间影响视线。评论提供了防雾用品和调整呼气路径两类思路，但效果主要来自个人体验，尚无独立测试。
 
 ### 关键要点
-- **提前安排审核**：作者称小游戏审核和工信部备案约需 10 个工作日，代码及运营素材也需审核，可前置准备。
-- **统一管理资源**：建议让 AI 开发工作台，集中管理文案、声音和美术资源，方便定位和修改。
-- **尽早设计运营环节**：分享点、广告时机、分享卡片、Logo 和简介不宜等游戏完成后才考虑。
-- **成本与获客**：作者称不含 AI 订阅费用，认证和微信云等共花费大几十元；种子计划带来 700 多名用户。流量主版本刚上线时尚无收入数据。
+- **防雾用品**：有评论推荐喷剂；另一位试过湿巾、喷剂、笔和液体的用户称，多数效果不佳，迪卡侬防雾笔有一点效果，但容量少、价格较高且会留下痕迹。
+- **防雾面罩**：一位用户称，鼻部有支撑结构和压条、能将呼气向脖子及头盔外引导的面罩对自己有效；其提到的款式标价 59 元，优惠后约 30 元。
+- **适用限制**：同一用户认为防雾涂层在不太冷时尚可，零下效果差；面罩鼻部可能凝水。以上均为个人经验，不能保证普遍有效。
 
 ### 评论补充
-有读者指出，不借助种子计划可能难以满足流量主开通条件；作者称自己通过游戏圈开通，但未给出具体步骤。作者还称音乐由 Gemini 生成，并提到 eCPM 为 176，未说明对应的收入或统计条件。云存档是否影响游戏审核分类，作者也表示不确定。
+楼主称自己用过有呼吸孔、呼气朝下的面罩，但起雾更严重；已下单防雾湿巾，尚未反馈效果。有人建议不戴眼镜，但楼主表示自己有散光，不戴也不安全。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266354" target="_blank" rel="noopener noreferrer">上线 10 天，千人游玩，关于 ai 小游戏的一点经验和思考</a></span><span class="topic-stats">回复 19 · 收藏 13</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266534" target="_blank" rel="noopener noreferrer">请问各位：冬天骑车怎么解决戴眼镜起雾的问题</a></span><span class="topic-stats">回复 56 · 收藏 13</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266274" data-tags="工具与项目|DeepSeek|AI编程|模型订阅" markdown="1">
+<details class="topic-card" data-topic-id="1266552" data-tags="经验与教程|联通云盘|网易爆米花|iOS" markdown="1">
 <summary>
 <span class="topic-rank">8</span>
-<span class="topic-title">DeepSeek 订阅渠道对比：价格、额度与速度</span>
+<span class="topic-title">网易爆米花挂载联通云盘：定向流量与后台播放体验</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -242,32 +243,29 @@ Linger-Skydive 是作者团队开源的 macOS GUI Agent，可独立运行或嵌�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-
-楼主询问 OpenCode Go 是否是订阅 DeepSeek 最具性价比的渠道。现有回复没有统一结论：选择时除了套餐价格，还应比较额度、实际生成速度和首 token 延迟（TTFT）。评论数据主要来自个人使用，缺少统一条件下的测试。
+作者使用联通云 Plus 套餐赠送的联通云盘会员和每月 500G 定向流量，在服务端通过 muse 下载、上传视频，在 iOS 上用网易爆米花观看。作者实测该组合未挤掉服务端上传任务，播放时使用定向流量，并可播放原画、记忆进度和选集。
 
 ### 关键要点
-
-- **OpenCode Go**：有用户认为价格有竞争力，但多条回复称速度和 TTFT 波动较大；也有用户通过 cc-switch 记录到近期约 200–300 token/s，体验存在差异。
-- **Command Code**：一位用户认为其速度和 TTFT 比 OpenCode Go 更稳定，并称 fast、ultrafast 版本更快，但价格和速度比较未经独立验证。
-- **Ollama**：有用户认为速度较均衡，但另一位同时订阅多个渠道的用户表示其月额度最少。
-- **Vercel Token Pass**：一位用户按个人 token 混合用量核算，称 $5 可获得 $50 标价额度，额度内约合每十亿 token 13 元；实际成本取决于输入、缓存和输出比例。
+- 作者称官方客户端存在同类型设备互踢、后台播放不便，以及偶发的转码截断问题；原文件下载后播放正常。
+- 网易爆米花可直接登录联通云盘，无需另行部署；作者使用时未遇到开屏广告和弹窗。
+- iOS 后台播放：回到桌面后，从左上角下拉通知中心，或在锁屏媒体卡片中点击播放；作者称唤醒后控制中心的播放按钮也恢复正常。
+- 定向流量是否生效、设备是否互踢，以及后台播放体验均为作者自述；实际使用需结合套餐规则和流量账单确认。
 
 ### 评论补充
-
-阿里 Token Plan、MartLLM 等也被提及，但价格、额度及适用条件各异。上述速度、折扣和套餐信息均为用户自述，购买前应核对当前条款，并按自己的网络和用量测试。
+对于将定向流量转作通用流量的提问，作者认为不值得折腾，并提示可能产生通用流量费用或触发风控；这些判断未获独立验证。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266274" target="_blank" rel="noopener noreferrer">订阅 DeepSeek 渠道</a></span><span class="topic-stats">回复 30 · 收藏 13</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266552" target="_blank" rel="noopener noreferrer">折腾联通云盘-成功白嫖每月 500G 定向流量 + 2T 空间，顺便彻底逃离垃圾官方 App</a></span><span class="topic-stats">回复 3 · 收藏 2</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266298" data-tags="工具与项目|AI Agent|Skills|配置管理" markdown="1">
+<details class="topic-card" data-topic-id="1266617" data-tags="工具与项目|Markdown|开源|编辑器" markdown="1">
 <summary>
 <span class="topic-rank">9</span>
-<span class="topic-title">agents-env：统一分发多 Agent 规则与 Skills</span>
+<span class="topic-title">TypeDown：跨平台开源原生 Markdown 编辑器</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -275,32 +273,28 @@ Linger-Skydive 是作者团队开源的 macOS GUI Agent，可独立运行或嵌�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-
-[agents-env](https://github.com/agent-nota/agents-env) 是一套 Shell 脚本，作者称可将一份规则和 Skills 分发给多个 AI Agent，减少重复配置和更新遗漏。规则通过各工具的入口文件指向统一的 `AGENTS.md`；Skills 则按单个目录建立相对路径软链，以保留工具自带的 Skills。
+TypeDown 是一款开源 Markdown 编辑器，支持 Windows、macOS 和 Linux。作者称其不使用 WebView，没有账号、遥测和云同步，底层保留 `.md` 文件，未修改的字节会原样写回。项目地址：[GitHub](https://github.com/DejavuMoe/TypeDown)。
 
 ### 关键要点
-
-- 支持用户级与项目级配置：全局源位于 `~/.agents/`，项目源位于项目根目录及 `.agents/skills/`。
-- 环境要求为 macOS 或 Linux、Bash 或 Zsh 和 `jq`；从仓库拉取 Skills 还需 Git。安装后可用 `setup-instructions interactive` 和 `setup-skills interactive` 操作。
-- 默认只扫描一层子目录；可用 `--path` 指定分类目录、用 `--skill` 筛选。`--force` 更新同名 Skill 时，作者称旧版本会被备份。
-- 清理失效软链可先运行 `setup-skills prune --scope user --dry-run` 预览；更新脚本或配置清单也支持预览。
+- 支持所见即所得编辑、离线 TeX 公式、Mermaid 图表、24 种代码着色，以及按需展开行内标记。
+- 提供三套纸感主题，可按四套模板导出 PDF、2× 长图和 A4 HTML。
+- 作者称 Windows 主程序为 19.9 MB，便携包为 9.8 MB；十万词文稿打字延迟 P50 为 0.174 ms、P95 为 0.421 ms。性能数据未见独立验证。
 
 ### 评论补充
-
-评论建议支持通用规则与 Agent 局部规则合并；作者认为增删更新会增加复杂度，建议不同项目分别维护尽量精简的 `AGENTS.md`。功能和兼容性主要依据作者介绍，现有回复未提供独立运行验证。
+有试用者认为操作流畅。作者表示多标签效果不理想，目前可通过左侧边栏切换编辑多个文件；图片上传接口只是后续可能增加的功能。另有评论指出 Windows 商店存在同名 Typedown 项目，查找时需注意区分。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266298" target="_blank" rel="noopener noreferrer">AI Agent 越装越多，规则和 Skills 总要来回复制？试试 agents-env</a></span><span class="topic-stats">回复 2 · 收藏 1</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266617" target="_blank" rel="noopener noreferrer">做了一款跨平台开源 Markdown 编辑器</a></span><span class="topic-stats">回复 18 · 收藏 5</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266287" data-tags="生活与消费|AirPods|二手交易|消费维权" markdown="1">
+<details class="topic-card" data-topic-id="1266785" data-tags="经验与教程|Obsidian|卡片写作|知识管理" markdown="1">
 <summary>
 <span class="topic-rank">10</span>
-<span class="topic-title">闲鱼购买 AirPods Pro 3 遇假及退货经历</span>
+<span class="topic-title">用 Obsidian 搭建卡片拆分与文章拼装工作流</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -308,29 +302,28 @@ Linger-Skydive 是作者团队开源的 macOS GUI Agent，可独立运行或嵌�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-作者以 1115 元在闲鱼购买全新未拆封的 AirPods Pro 3，官网查询序列号和保修日期均显示正常，但收到后认为是假货。**官网序列号查询结果正常，不能单独作为实物为真的充分依据**；作者猜测序列号可能复制自真机，未获独立验证。
+作者在 Obsidian 中借鉴 Ulysses 的卡片写作方式：将长文拆成独立笔记，再通过嵌入卡片和添加过渡句组合成文。作者称本文本身即用该方式拼装。
 
 ### 关键要点
-- 作者发现封口撕裂不顺、内盒起毛、说明书切角粗糙，充电盒和耳机的质感、灯光透视表现也与其参考的正品辨别视频不同。
-- 连接 iPhone 后界面显示正常，但作者称降噪没有效果。上述特征是此次个人判断依据，不构成经验证的通用鉴定标准。
-- 作者整理图片，以收到假货为由申请退货退款；虽无拆箱视频，卖家仍同意退货，平台在寄出后退款，未进入平台介入程序。
-- 作者随后又在闲鱼购买了价格更高的未拆封商品，发帖时尚未收到，真假未知。
+- **拆分与嵌入**：使用内置 Note Composer 将选中段落移动到新笔记，再把原位置的双链改为 `![[卡片名]]`，使卡片正文显示在文章中。
+- **调整外观**：将自定义 CSS 放入设置中打开的 snippets 文件夹，刷新并启用；在文章属性中设置 `cssclasses: [clean-embeds]`，用于隐藏嵌入块的边框、标题和滚动条。
+- **模板与编辑**：作者使用 Templater 填入当前目录、创建时间和卡片占位链接；使用 Embed Editor 就地编辑嵌入卡片。
+- **附件与扩展**：Custom Attachment Location 配合 Advanced Rename and Delete Handler 管理附件；Note Refactor 和 Transclusion Extractor 可分别用于批量拆分旧文、展开成稿。
 
-### 评论补充
-有评论者分享其他平台疑似假货获快速退款的经历；也有人建议比较补贴后的正规渠道价格，并给出个人购买价格案例。具体价格、补贴和售后条件可能不同，不能保证随时适用。
+CSS 和模板源码未贴在正文中，需参考作者的[原文](https://y4code.xin/notes/obsidian-card-writing/)。插件效果及完整流程为作者自述，未提供独立验证。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266287" target="_blank" rel="noopener noreferrer">闲鱼买 AirPods Pro 3 遇假，感叹现在的造假水平之高。</a></span><span class="topic-stats">回复 65 · 收藏 6</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266785" target="_blank" rel="noopener noreferrer">正在沉迷卡片写作法：在 Obsidian 里搭一套类 Ulysses 的拼装工作流</a></span><span class="topic-stats">回复 0 · 收藏 2</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266209" data-tags="工具与项目|macOS|效率工具|窗口管理" markdown="1">
+<details class="topic-card" data-topic-id="1266623" data-tags="工具与项目|AI Agent|开源|开发工具" markdown="1">
 <summary>
 <span class="topic-rank">11</span>
-<span class="topic-title">PeekPin：将窗口局部固定为实时小窗并支持跨 Mac 查看</span>
+<span class="topic-title">开源 AI 元数据注册表：Agent 配置与模型服务接入</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -338,29 +331,30 @@ Linger-Skydive 是作者团队开源的 macOS GUI Agent，可独立运行或嵌�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-PeekPin 是作者开发的 macOS 窗口局部监看工具，可将终端输出、聊天条目或网页数据块固定为实时小窗，也支持同一局域网内的 Mac 互通。作者称其采用 Swift 原生开发，支持 macOS 14 及以上，安装包约 19MB。
+
+作者开源了两份机器可读的元数据注册表：`@agent-nota/providers` 整理模型服务商的协议、接入地址与模型列表信息；`@agent-nota/agents` 整理 AI Agent 的跨平台配置路径和覆盖优先级。两者均可通过在线目录、npm 包或静态 HTTP 数据使用。
 
 ### 关键要点
-- 可吸附窗口元素或自由框选；作者称列表重排后仍能跟踪原条目，源窗口隐藏或最小化时也可刷新。
-- 小窗可贴边收起，内容变化时提醒；网页卡片配合 [Chrome 插件](https://github.com/PeekPin/peekpin-extension)可点击和滚动，插件源码开放。
-- 跨 Mac 功能据称在局域网自动发现、加密直连，默认只读；双击可拉起系统屏幕共享。
-- 免费版不限时但只能同时打开一个小窗，前 7 天可试用全部功能；Pro 为 68 元买断，供两台 Mac 使用，支持 14 天退款。
 
-### 评论补充
-有用户报告首次安装时出现显示器登记清理提示，操作需管理员密码。作者承认提示中将登记过多归因于旧版 PeekPin 的说法不准确；其称可选择“以后再说”，不执行清理。相关性能影响及清理效果尚无独立验证。少量用户反馈工具好用，也有用户建议支持选取过程中用 Cmd+Tab 切换窗口。
+- Providers 区分服务类型、能力和接入协议；对 Azure 等动态地址提供变量说明，也记录模型列表地址和响应格式。
+- Agents 按指令、MCP、Skills 和通用设置四类记录路径，并标注作用域、平台差异、官方文档及核对日期；不记录配置文件内部字段或权限语义。
+- 可在 [Providers 目录](https://agent-nota.github.io/providers/)和 [Agents 目录](https://agent-nota.github.io/agents/)筛选查阅，或通过 `pnpm add` 安装对应包。Agents 包为纯 ESM，要求 Node.js 24 及以上。
+- 静态镜像提供全量及单条 JSON，适合非 Node.js 项目按需读取；作者称数据通过 JSON Schema 和 CI 校验。
+
+接入地址与配置路径可能随产品更新，使用时应结合记录的核对日期和官方文档确认。上述功能及维护情况来自作者介绍，当前没有评论提供独立验证。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266209" target="_blank" rel="noopener noreferrer">做了个 Mac 小工具 PeekPin：把窗口里的某一行、某一块钉成实时小窗，也支持跨 Mac 钉 [送码]</a></span><span class="topic-stats">回复 38 · 收藏 1</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266623" target="_blank" rel="noopener noreferrer">开源两份 AI 元数据注册表：@agent-nota/agents 与 @agent-nota/providers</a></span><span class="topic-stats">回复 0 · 收藏 3</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266459" data-tags="经验与教程|独立开发|产品发布|冷启动" markdown="1">
+<details class="topic-card" data-topic-id="1266585" data-tags="生活与消费|商业医疗保险|好医保|消费决策" markdown="1">
 <summary>
 <span class="topic-rank">12</span>
-<span class="topic-title">独立开发者发布站实测：免费条件、排队时间与素材要求</span>
+<span class="topic-title">好医保中老年长期医疗续保涨价与换保注意事项</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -369,28 +363,30 @@ PeekPin 是作者开发的 macOS 窗口局部监看工具，可将终端输出�
 
 ### 核心内容
 
-作者记录了 2026 年 12 月 19 日提交产品时看到的发布站规则：免费渠道往往需要排队、审核或添加徽章。价格和排期是当时的个人实测，后续可能变化；流量及转化效果尚待补充。
+作者称，2025 年 3 月为父母购买支付宝“好医保-中老年长期医疗”，月费分别为 103 元、126 元；2026 年 3 月自动续保后涨至 150 元、178 元。同名 2025 版重新投保报价为 125 元、144 元。客服称合同不同，但具体差异及涨价原因尚未核实。
 
 ### 关键要点
 
-- **Uneed** 免费排至 2027 年 10 月 4 日，付费跳队为 19.99 或 39.99 美元；**TinyLaunch** 免费排至 2027 年 1 月 18 日，提交后待审核。两站免费队列均限制同时排一个产品。
-- **BetaList** 提交末步仅见 Lite 39 美元和 Standard 99 美元付费档；**Fazier** 免费档要求在首页或页脚放徽章，30 天内审核。
-- **macapp.directory** 免费人工审核，仅收 Mac 应用；徽章可选，挂徽章后外链才是 dofollow。**Indie Hackers** 产品页可当场看到，作者认为其更像产品档案。
-- dev.to、Hashnode、Medium 用于发文章而非上架产品；作者转载教程时将 canonical 指回原文，Hashnode 需先创建免费 publication。canonical 的实际搜索引擎处理效果未在帖中验证。
-- 可预备 1024 图标、200 KB 以内的小图标、截图，以及 30／60／90 字符短介绍和长短描述。作者称目前唯一成交来自 V2EX 发帖后的次日，发布站效果尚无完整数据。
+- 对比续保与新投保价格时，还需核对合同保障内容、保证续保条款及未来费率，不能只看当年月费。
+- 换保前应注意健康告知和等待期；评论称续保通常无需重新等待，新投保可能有等待期，具体以合同为准。
+- 作者补充，可在支付宝的“保单服务—延续保障”查看下一年保费。
+
+### 评论补充
+
+多位评论者认为年龄会影响保费，但不能据此确认本例涨价的全部原因。有评论者称父母曾获理赔，担心之后难以通过新保单的健康告知。新农合是否足够、是否需要商业保险，讨论中没有可直接适用于所有人的结论。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266459" target="_blank" rel="noopener noreferrer">独立开发者产品发布站实测：一晚上提交了 10 个，哪些真免费、要排多久（2026 年 12 月）</a></span><span class="topic-stats">回复 0 · 收藏 6</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266585" target="_blank" rel="noopener noreferrer">支付宝 好医保有点坑啊</a></span><span class="topic-stats">回复 30 · 收藏 3</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266124" data-tags="工具与项目|开源|Cloudflare|博客" markdown="1">
+<details class="topic-card" data-topic-id="1266650" data-tags="生活与消费|交通事故|保险理赔|生活" markdown="1">
 <summary>
 <span class="topic-rank">13</span>
-<span class="topic-title">开源博客 Rin v1 重写：插件化与静态页缓存</span>
+<span class="topic-title">汽车与电瓶车相撞：垫付修车费后的索赔经过</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -398,28 +394,28 @@ PeekPin 是作者开发的 macOS 窗口局部监看工具，可将终端输出�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-Rin 是基于 Cloudflare 的开源博客项目。作者称 v1 针对旧版维护困难、前后端分离部署及纯前端渲染不利于 SEO 等问题进行了重写，采用插件化架构，并提供在线写作后台。项目采用 MIT 协议。
+作者直行闯黄灯，与左转闯红灯的电瓶车相撞，经认定汽车方负次责、电瓶车方负主责，双方无异议。电瓶车已投保，作者为避免影响提车，与对方保险专员协商后先垫付修车费，凭发票索赔。维修费共 1000 元，最终收到对方承担的 700 元。
 
 ### 关键要点
-- **部署与成本**：基础运行使用 Workers、D1 和 Queues；可选 R2 静态页缓存，将公开页面交给 R2 和 CDN，动态路径映射回 Worker，以减少浏览产生的 Worker 请求。作者提示免费套餐每天有 10 万次 Worker 请求额度；具体费用及效果尚无独立验证。
-- **迁移与登录**：支持用户名密码登录，可选 OIDC 或 GitHub OAuth；支持 WordPress、批量 Markdown、整站归档导入导出，以及从 v0.3.x 迁移。
-- **扩展能力**：博客功能拆为核心模块和内置模块，支持主题、插件、全文检索及 AI 摘要和翻译；也提供 MCP 接口和细粒度令牌。
-- **开始使用**：按[快速开始文档](https://docs.openrin.org/guide/quick-start)创建模板仓库，在 GitHub Actions Secrets 中配置 Cloudflare 凭证并部署，再访问 `/admin/setup` 初始化。也支持 Bun、SQLite 或 Docker 自托管。
+- 事故发生于 9 月 5 日，9 月 14 日提交维修发票；9 月 28 日首次询问时，理赔尚未开始。
+- 11 月及 12 月追问时，保险专员称电瓶车驾驶员资料不全，流程受阻。作者联系车主未接通，随后向专员提及保险法和联系客服。
+- 12 月 21 日，专员联系上车主；其表示配合提供资料，次日作者收到赔偿。按所列日期，从事故到到账约三个半月。
 
-以上功能与成本描述主要来自作者自述，所提供的回复没有实际部署或性能验证。
+### 评论补充
+有读者提出可考虑代位追偿；作者称当初因对方有保险，双方专员和自己都预计理赔顺利，因此未考虑。该案例未验证代位追偿的适用条件。对于资料迟迟未提交的原因，评论与作者存在不同猜测，无法据此确认。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266124" target="_blank" rel="noopener noreferrer">两年前发过的 Cloudflare 免费博客项目 Rin，最近彻底重写发布了 v1</a></span><span class="topic-stats">回复 2 · 收藏 5</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266650" target="_blank" rel="noopener noreferrer">记录一次交通事故索赔，汽车与电瓶车相撞</a></span><span class="topic-stats">回复 26 · 收藏 3</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266159" data-tags="工具与项目|AI编程|开源|远程开发" markdown="1">
+<details class="topic-card" data-topic-id="1266606" data-tags="经验与教程|WORLD|游戏攻略" markdown="1">
 <summary>
 <span class="topic-rank">14</span>
-<span class="topic-title">Cove v0.46.1：远程开发机、中转与本地 Bots</span>
+<span class="topic-title">WORLD 0.90.4：岛屿、交通与生产玩法指南</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -427,29 +423,30 @@ Rin 是基于 Cloudflare 的开源博客项目。作者称 v1 针对旧版维护
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-Cove 是 MIT 开源的多 Agent 工作台。作者称桌面端已更新至 v0.46.1、移动端至 v0.8.0，支持使用本机已有 CLI 的订阅或密钥；新增本地 Bots、远程宿主机连接和自建中转。功能主要来自作者自述，尚缺独立验证。
+WORLD 0.90.4 的七岛海域提供土地认领、跨岛交通、造船与生产玩法。以下数据来自作者整理，适合玩家规划路线和资源，具体表现仍需在游戏中验证。
 
 ### 关键要点
-- 自建 `cove-serve relay` 使用反向隧道，手机无需开启 VPN；也可填写 frp、SSH 反向隧道或 Cloudflare Tunnel 地址。
-- 常驻核心可在桌面应用退出后继续处理任务；独立 `cove-serve` 支持无 GUI 部署。
-- 作者称已支持 19 款 CLI，Windows 可探测默认 WSL 中的 CLI；普通文件夹也可打开。
-- Bots 支持定时任务、高危操作审批及手机端放行，并可连接飞书、Telegram 和 Webhook。
+- 海域面积为 16,384 × 16,384 米，现实 4 小时对应游戏内一昼夜；共有 682 块可认领地，单块为 28 × 28 米，标价从 50 银到 5 金。
+- 主岛 Aldanórë 有六条渡船航线，每 16 分钟一班，票价 11–19 铜。往返 Anarnórë 的飞艇票价 30 铜，仅两个座位，遇多种恶劣天气停飞。
+- 私人帆船需自备材料，分五步支付工钱，总额依船型为 1 银 50 铜至 4 银。船只无法在顶风约 30° 内航行；搁浅时可按住 `S` 撑离。
+- 麻只能在主岛种植，咖啡只能在 Anarnórë「鸽井」绿地种植。炼铁、炼金和烘豆需使用木炭；烘焙咖啡豆食用后移速增加 25%，持续 1 小时，上限 3 小时。
+- 两处告示板发帖 20 铜、回复 10 铜；内容上限 140 字，存续 24 小时，回复可续期，每人最多同时挂 3 条。
 
 ### 评论补充
-作者建议将确定性阈值和状态检测放入固定 Shell precheck：退出码非零时跳过任务，只有通过时才交给 Agent 分析。模型生成的命令在默认审批模式下需人工放行；泛化提示词仍可能产生噪音。作者也指出，现有权限分级较粗，尚未针对生产 SSH 实现读写分级和二次确认。
+一位玩家称当地咖啡馆老板只以 12 铜收购烘焙咖啡豆；另一位建议运回主岛卖给 Edda，但评论没有提供主岛收购价或利润数据。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266159" target="_blank" rel="noopener noreferrer">10 天 228 次提交，把 V 友评论区许的愿全实现了：纯 Go 零 WebView 原生 Agent 工作台「Cove」升级到 v0.46.1（远程开发机 / 免 VPN 中转 / 19 款 CLI / 本地 Bots）</a></span><span class="topic-stats">回复 4 · 收藏 3</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266606" target="_blank" rel="noopener noreferrer">WORLD 0.90.4｜目前可公开的情报</a></span><span class="topic-stats">回复 4 · 收藏 1</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266275" data-tags="工具与项目|浏览器|音视频处理|本地AI" markdown="1">
+<details class="topic-card" data-topic-id="1266532" data-tags="经验与教程|Session|Web开发|Spring Boot" markdown="1">
 <summary>
 <span class="topic-rank">15</span>
-<span class="topic-title">CorgiKit：浏览器本地音视频与 AI 工具</span>
+<span class="topic-title">网页关闭后服务端 Session 的过期与资源回收</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -457,28 +454,28 @@ Cove 是 MIT 开源的多 Agent 工作台。作者称桌面端已更新至 v0.46
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-作者分享免费免登录的 [CorgiKit](https://corgikit.com/)，称其在浏览器本地完成音视频、图片和 AI 处理。首次使用 AI 功能需下载并缓存模型；无 WebGPU 时回退到 WASM，长文件处理会明显变慢。性能和隐私表现目前主要依据作者自述，未见独立验证。
+Spring Boot + Vue SPA 场景下，作者希望用户关闭网页后注销服务端业务 Session 并释放资源，但 WebSocket 在页面刷新时也会断开，不能直接把断连等同于退出。评论建议优先结合业务确定可接受的回收延迟，再选择过期或心跳机制；讨论中没有经过验证的完整实现。
 
 ### 关键要点
-- Whisper 转写支持词级时间戳、SRT/VTT 导出和波形字幕编辑；另有 10 MB 语音降噪模型、原图分辨率抠图及支持中英日等 9 种语言的离线 TTS。
-- 转封装和快剪优先流拷贝；视频、图片可按目标体积压缩，支持多种相机 RAW、HEIC、AVIF 和 JXL 转换。
-- 工具间可通过 IndexedDB 传递结果。站点为英文界面，依赖较新浏览器，不支持 AVI、WMV、FLV 等老封装。
+- **过期回收**：为 Session 设置有效期，结合惰性删除或定时任务清理；主动退出时可直接删除。是否需要数秒内回收，应由业务资源需求决定。
+- **心跳续期**：客户端定期请求以延长服务端缓存键的有效期，超时后回收；评论举例使用 10 秒期限，也提出轮询而非长连接。
+- **断连缓冲**：WebSocket 断开后等待一段时间再注销，是区分刷新与关闭的候选思路，但具体时限需结合业务判断。
 
 ### 评论补充
-作者称使用 Mediabunny 处理封装和时间戳；快剪起点吸附前一个关键帧，转 MP4 时仅直接拷贝 H.264，HEVC 会重编。视频降噪合并时补偿模型 40 毫秒前瞻延迟；任务结束需释放资源，不支持 fp16 的设备降级至 fp32。评论询问 Whisper 模型下载大小，但所给回复中尚无答案。
+多标签页是重要边界：关闭一个页面就注销，可能影响其他仍在使用的页面。另有评论提到浏览器 Cookie 或 `sessionStorage` 过期，但客户端凭据消失不等于服务端业务资源已被回收，仍需考虑服务端清理。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266275" target="_blank" rel="noopener noreferrer">做了一套纯浏览器本地跑的媒体工具：除了 WebCodecs 音视频处理，把 Whisper 字幕、10MB 语音降噪、全分辨率抠图和离线 TTS 也塞进前端了</a></span><span class="topic-stats">回复 3 · 收藏 1</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266532" target="_blank" rel="noopener noreferrer">Web 应用如何在用户关闭网页后，自动注销服务端 Session？</a></span><span class="topic-stats">回复 31 · 收藏 3</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266216" data-tags="安全与风险|Claude|网络访问控制|爬虫" markdown="1">
+<details class="topic-card" data-topic-id="1266539" data-tags="工具与项目|Markdown|开源|Git" markdown="1">
 <summary>
 <span class="topic-rank">16</span>
-<span class="topic-title">网站和项目限制 Claude 访问的资源汇总</span>
+<span class="topic-title">砚台：面向 Git 与 AI 协作的开源桌面 Markdown 知识库</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -487,31 +484,32 @@ Cove 是 MIT 开源的多 Agent 工作台。作者称桌面端已更新至 v0.46
 
 ### 核心内容
 
-主帖汇总了针对 Claude 的访问限制资源，覆盖网站爬虫、网络防火墙和项目许可声明。资源由作者列出，实际效果、维护状态及许可证效力未获帖内独立验证。
+砚台（Inkstone）是一款 MIT 开源的跨平台桌面 Markdown 知识库，支持 macOS、Windows 和 Linux。作者希望用它直接管理本地文档目录，减少编辑造成的 Git Diff，并为外部 AI 修改文件提供历史与冲突保护。[项目地址](https://github.com/hstarorg/Inkstone)提供源码和下载入口。
 
 ### 关键要点
 
-- 官方资料包括 [API IP 地址](https://platform.claude.com/docs/en/api/ip-addresses)、[爬虫 IP](https://claude.com/crawling/bots.json) 和 [robots.txt 说明](https://privacy.claude.com/en/articles/8896518)。
-- 第三方 [anthropic-firewall](https://github.com/Learnmore-smart/anthropic-firewall) 提供 IP、CIDR、ASN 黑名单及 Cloudflare WAF、Nginx 配置；另有应用中间件、MCP 和 DNS 屏蔽项目。
-- 项目侧还列出禁止 Claude 使用的许可证和仓库声明工具；声明与网络拦截属于不同措施。
-- 主帖列出的 UA 包括 `ClaudeBot`、`Claude-SearchBot` 和 `Claude-User` 等，但名单完整性未验证。
+- 作者称配置、历史和备份存于系统应用数据目录，而非在打开的目录中创建配置文件；粘贴图片时则会将图片写入 `assets/`。
+- 保存时以 LCS 比对顶层块，未改动部分保留原始字节和行尾；作者称 CI 使用 26 篇以上复杂样本检查往返一致性。
+- 提供编辑、源码和只读三种模式，以及代码块粘贴、全文检索和表格粘贴等功能。
+- 作者称工具监听外部文件变更，保存历史并热重载；存在未保存草稿时显示冲突提示，还支持回滚和 ZIP 备份。
+- 不提供账号、云绑定或插件市场。上述功能与可靠性主要依据作者自述，所给评论未提供独立测试结果。
 
 ### 评论补充
 
-一位用户称此前因服务器 CPU 占用高而屏蔽网站 UA，但未提供测量数据。作者认为封锁 IP 和 UA 只能提高爬取成本；另有评论提醒，屏蔽可能使产品失去被 Claude 对话推荐的机会，实际影响未验证。
+有读者认同不生成隐藏配置目录和减少 Git Diff 的设计；另一位工具作者介绍了用于将网页及图片保存为 Markdown 的 DownMark，认为可与砚台配合，但未报告实际联用结果。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266216" target="_blank" rel="noopener noreferrer">呼吁大家在自己的网站、项目上屏蔽 claude 访问</a></span><span class="topic-stats">回复 56 · 收藏 105</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266539" target="_blank" rel="noopener noreferrer">开源了一款零侵入、原生面向 Git 与 AI 协同的极简桌面 Markdown 知识库：砚台（Inkstone）</a></span><span class="topic-stats">回复 3 · 收藏 3</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266306" data-tags="安全与风险|Apple ID|账号安全|侧载" markdown="1">
+<details class="topic-card" data-topic-id="1266632" data-tags="安全与风险|iOS|输入法|隐私" markdown="1">
 <summary>
 <span class="topic-rank">17</span>
-<span class="topic-title">美区 Apple ID 锁定且无法重置，联系客服恢复</span>
+<span class="topic-title">iOS 输入法完全访问权限与主 App 联网的区别</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -519,28 +517,30 @@ Cove 是 MIT 开源的多 Agent 工作台。作者称桌面端已更新至 v0.46
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-作者使用 Gemini 协助配置 Alt Store 时提供了主 Apple ID 的用户名和密码，两次登录失败后，设备反复要求验证并提示未知错误；网页显示账号被锁，但重置密码也报错。作者随后表示，通过拨打 400 客服电话，经客服协助重置密码恢复了账号。这是单个案例，锁定原因和恢复渠道的适用范围未获独立验证。
+
+紫毫输入法开发者解释：iOS 的「允许完全访问」针对键盘扩展，关闭后键盘扩展不能联网，但从桌面打开的主 App 仍可联网。因此，未开启该权限不代表输入法的整个 App 都不会发起网络请求。
 
 ### 关键要点
-- 常规重置失败时，可尝试联系 Apple 客服说明设备验证和网页重置的报错情况。
-- 主账号用于 iCloud 等重要服务时，可考虑将商店和侧载用途分别交给其他账号，降低单一账号受影响的范围。
-- 作者称账号已绑定手机号，但仍发生锁定；账号安全配置不能保证不遇到恢复障碍。
 
-### 评论补充
-另一位用户称国区账号自签时也曾被锁，通过网页版重置密码恢复；也有人建议停止反复尝试，过几天再用原邮箱走忘记密码流程，效果未经本帖验证。作者转述客服对特定运营商网络可能影响外区账号重置的说法，但缺少独立证据，不能据此认定具体原因。
+- 据作者介绍，首次打开紫毫主 App 时，它可能自动下载约 3.6 MB 的「紫毫口语」语法模型；请求不包含输入文字，但下载端可看到 IP 等连接信息。
+- 作者称，键盘未获完全访问权限时仍可只读共享容器；紫毫目前使用自带词库，要使用导入的 Rime 方案和主 App 设置则需开启权限，这是产品当前的实现限制。
+- 开启完全访问后，日常打字和纠错仍在本机进行，但键盘具备联网能力；配置第三方在线听写时，音频会发给所选服务商。
+- 可在「设置 → 隐私与安全性 → App 隐私报告」开启记录，分别测试首次打开主 App 和在备忘录打字。报告显示联系过的域名，不能仅凭域名判断传输了什么。
+
+作者提出了尚未实现的模式：不开完全访问也能读取导入词库，但新学词无法写回并同步到电脑。以上产品行为和权限细节主要来自开发者自述，未见独立验证。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266306" target="_blank" rel="noopener noreferrer">apple id 被锁，三台设备都退不了</a></span><span class="topic-stats">回复 17 · 收藏 3</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266632" target="_blank" rel="noopener noreferrer">输入法没开「允许完全访问」，怎么还会有网络请求？</a></span><span class="topic-stats">回复 0 · 收藏 2</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266463" data-tags="工具与项目|云手机|私有部署|开源" markdown="1">
+<details class="topic-card" data-topic-id="1266758" data-tags="工具与项目|Clash|开源|网络代理" markdown="1">
 <summary>
 <span class="topic-rank">18</span>
-<span class="topic-title">KILORAY：支持私有部署与群控的开源云手机系统</span>
+<span class="topic-title">Caral：基于 mihomo 的原生 Clash 客户端</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -548,28 +548,29 @@ Cove 是 MIT 开源的多 Agent 工作台。作者称桌面端已更新至 v0.46
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-KILORAY 是作者开发并公开源码的云手机系统，可部署在 Linux 服务器上，支持 x86 和 ARM 架构，客户端支持 macOS 和 Windows。项目提供多开、投屏、群控及可视化拖拽自动化等功能，适合评估闲置电脑或 ARM 小主机的利用方案。源码见 [GitHub 项目](https://github.com/KILORAY/kiloray)。
+
+Caral 是作者个人开发的 Clash 客户端，使用 mihomo 内核，支持 macOS、Windows 和 Android。项目采用 MIT 许可证，作者称其不提供节点，也无意获利或频繁更新；文中功能均为作者自述，尚无使用反馈验证。
 
 ### 关键要点
-- 支持自定义系统镜像、插件和镜像市场，以及多台服务器集中管理；作者称服务端支持一键安装。
-- 投屏基于 scrcpy 二次开发，通过 WebSocket 传输 H.264，客户端使用 WebCodecs 解码，并支持宿主机 GPU 硬编码。
-- 群控通过同步分发触控和按键指令实现，并按设备分辨率换算坐标；投屏支持分辨率、码率调节和低帧率预览。
 
-### 评论补充
-作者称曾用 i5-6300HQ、8GB 内存和 HD 530 核显的旧电脑测试六台云机多开，但稳定性仍在优化；实际容量取决于配置和使用场景。弱网丢包及限速尚无系统测试，WebSocket 在高丢包环境下有局限；上述性能表现尚无独立验证。
+- 支持 Clash 订阅、节点分享链接及从 Clash Verge 一键导入；多个订阅的节点可合并使用。
+- 可按应用选择线路，也可搜索添加应用、按类别添加 AI 服务或自行填写域名。
+- 自动换节点默认关闭，可在「线路 → 智能选路」开启。作者称切换前会下载少量数据比较，并可限定国家、按网络分别记忆节点及查看切换记录。
+- 作者称设备可在局域网配对，同步订阅和自定义规则，并使用端到端加密；Mac 版还支持管理 hosts 和从 SwitchHosts 导入。
+- 不提供 iOS 版；作者正在考虑移除 GitHub 上已发布的版本，之后可能需要自行编译。[项目地址](https://github.com/csswork/Caral)。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266463" target="_blank" rel="noopener noreferrer">自己写了一套可以私有部署的云手机系统，支持多开、群控、可视化自动化，源码已公开</a></span><span class="topic-stats">回复 5 · 收藏 10</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266758" target="_blank" rel="noopener noreferrer">看到 Linker 火了，我也来蹭个热度。原生界面的 Clash 客户端 Caral</a></span><span class="topic-stats">回复 0 · 收藏 4</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266130" data-tags="AI与开发|语音识别|本地部署|模型评测" markdown="1">
+<details class="topic-card" data-topic-id="1266523" data-tags="工具与项目|macOS|画中画|分享创造" markdown="1">
 <summary>
 <span class="topic-rank">19</span>
-<span class="topic-title">Cohere 与 Qwen3-ASR 本地识别效果对比</span>
+<span class="topic-title">macOS 画中画应用 iFloat 自 1.0.4 起免费</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -577,28 +578,29 @@ KILORAY 是作者开发并公开源码的云手机系统，可部署在 Linux �
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-作者使用调优后的 [quickasr](http://github.com/nexustar/quickasr) 运行时比较了 Cohere Nano、Cohere 2B 与 Qwen3-ASR 0.6B、1.7B。作者称 Cohere 在多数测试场景更准确，速度为 Qwen 的 3～4 倍；但流式场景尚未优化，资源占用基本持平。这是作者自述测试，不能据此认定所有场景都可替换。
+macOS 应用 iFloat 可将 Mac 上的画面变为画中画。作者宣布，从 **1.0.4 版本**起全功能免费，并称将为已付费用户全额原路退款；目前仅保留打赏链接。
 
 ### 关键要点
-- 中文 AISHELL-1 的 CER：Qwen 1.7B 为 1.2%，Cohere 2B 为 2.7%；中文 FLEURS 则分别为 9.1% 和 8.0%。
-- 日语 FLEURS 的 CER 分别为 6.0% 和 3.3%；韩语分别为 3.7% 和 2.2%。表中 Cohere 两款模型不支持粤语。
-- 作者称较大的两款模型可在 M1 Pro 上用 CPU 实时运行；本地方案可调整 VAD，但专有名词转录仍受模型大小限制。
+- 作者称免费开放的原因是核心技术泄漏，并在回复中确认应用被逆向。
+- 作者表示应用支持离屏渲染，使用的是不同于虚拟屏或砸壳的新方案；具体实现和资源开销尚无独立验证。
+- 作者称应用无遥测、不存储、无需授权；新交互模式将在修复部分问题后推出。这些均为作者自述。
+- 有需要的用户可通过 [iFloat 官网](https://ifloat.app/)了解产品，并注意确认所用版本。
 
 ### 评论补充
-一位用户认为 SenseVoice 已能满足普通话需求，并称 Qwen 在方言和音乐识别上有优势；另一位用户反馈 Cohere 2 在语音输入中体验不佳。作者表示 Cohere 是非流式模型，实时转录需要额外工程优化。测试缺少完整环境和复现细节，实际选择仍需按语言与场景验证。
+一位用户表示试用后感觉好用；另一位提到 fuwa 也能实现类似的画中画效果。作者认为工具类产品的核心技术容易被复刻，但这属于其个人经验判断。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266130" target="_blank" rel="noopener noreferrer">cohere 是新的 sota ASR 模型</a></span><span class="topic-stats">回复 7 · 收藏 4</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266523" target="_blank" rel="noopener noreferrer">iFloat 免费啦，对，就是那个 macOS 画中画应用</a></span><span class="topic-stats">回复 16 · 收藏 12</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266346" data-tags="生活与消费|115网盘|网盘|消费决策" markdown="1">
+<details class="topic-card" data-topic-id="1266682" data-tags="生活与消费|Apple|礼品卡|消费经验" markdown="1">
 <summary>
 <span class="topic-rank">20</span>
-<span class="topic-title">115网盘长期会员活动入口及账号报价差异</span>
+<span class="topic-title">美国 Apple 官网礼品卡邮件延迟与垃圾邮件排查</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -606,258 +608,16 @@ KILORAY 是作者开发并公开源码的云手机系统，可部署在 Linux �
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-
-115 网盘会员活动的展示和报价存在差异：发帖人此前看到 900 元购买 18 年会员，后来找不到活动入口，客服称活动已下架；但有评论通过活动链接仍看到了长期会员报价。活动是否可参与及实际价格，应以账号页面为准。
-
-### 关键要点
-
-- 评论提供了[活动页面入口](https://115.com/storage/endorse/anniversary#gift-package)，有用户从该入口看到 900 元长期会员。
-- 不同用户报告的长期会员价格包括 900、1800 和 2000 元；也有用户称非会员小号无法开通，具体差异原因未获证实。
-- 发帖人已领取 45TB 空间，正在考虑花 150 元兑换一年会员，以替代原本考虑的长期方案。
+作者以访客身份在美国 Apple 官网购买礼品卡，信用卡已扣款并收到订单邮件，但五小时后仍未找到兑换码。最终发现兑换码邮件在下单约十分钟后就已进入垃圾邮件箱。遇到类似情况，可先检查垃圾邮件，而不必仅凭未在收件箱看到邮件就认定尚未发卡。
 
 ### 评论补充
-
-有用户自述领取 90TB 后被封禁 45 天且申诉无效，但具体原因无法从讨论中核实。另有评论提及被执行人记录并猜测经营风险，缺少可核查来源，不能据此断言平台会停止运营。购买前宜核对账号报价、会员期限和空间使用条件。
-
-</div>
-
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266346" target="_blank" rel="noopener noreferrer">115 网盘 900 的活动下架了？</a></span><span class="topic-stats">回复 27 · 收藏 5</span></p>
+- 一位用户称订单一直显示处理中，约六小时后收到；另有人表示两次购买均在半小时内收到，也有人称两分钟收到，个人经历差异较大。
+- 有评论称使用中国大陆 IP、国内 Visa 卡及国内联系方式成功购买；这些是个人案例，不能保证所有订单都适用。
+- 一位用户称用 Apple Pay 付款时曾等待超过六小时，但所给信息不足以判断支付方式与到账速度之间是否存在稳定关系。
 
 </div>
 
-</details>
-
-<details class="topic-card" data-topic-id="1266202" data-tags="AI与开发|Gemini|AI编程|MCP" markdown="1">
-<summary>
-<span class="topic-rank">21</span>
-<span class="topic-title">利用 Gemini 网页版与 MCP 辅助项目开发</span>
-</summary>
-
-<div class="topic-content" markdown="1">
-
-<div class="topic-article" markdown="1">
-
-### 核心内容
-作者介绍了利用 Gemini 网页版和 MCP 参与项目开发的两条路径，以缓解 Antigravity 额度不足。作者感受是网页版额度约为 Antigravity 的 2～3 倍，但未提供测量数据；额度及平台规则也可能变化。
-
-### 关键要点
-- **本地项目**：作者使用 [gemlatch](https://github.com/DicSeek/gemlatch) Mode 1 配合 ngrok，严格限制可访问目录和命令，仅让模型执行代码检索等操作，关键命令由人工执行。
-- **云端项目**：可结合 Cloudflare Worker 创建自定义 GitHub MCP，让 Gemini 读写仓库、处理 issue 和 PR，并由 GitHub CI 运行测试。作者称默认 GitHub MCP 存在功能限制和 bug，属于个人体验。
-- **授权限制**：作者遇到单轮工具调用过多时反复弹出授权窗，任务有时中止。其尝试通过全局 skill 将每轮调用限制在 12 次以内，宽松时约 20 次；触发原因及缓解效果未获独立验证。
-- **安全边界**：公网隧道应限制路径和命令，并配置鉴权、保护敏感信息。作者认为浏览器自动化、自动确认授权及网页转 API 等方式风险较高；文中的合规判断不等于平台官方认定。
-
-</div>
-
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266202" target="_blank" rel="noopener noreferrer">利用 Gemini 网页版额度进行项目开发</a></span><span class="topic-stats">回复 0 · 收藏 2</span></p>
-
-</div>
-
-</details>
-
-<details class="topic-card" data-topic-id="1266285" data-tags="工具与项目|AI 编程|凭据管理|开源" markdown="1">
-<summary>
-<span class="topic-rank">22</span>
-<span class="topic-title">Veilway v0.1.0：为 AI Agent 隔离访问凭据</span>
-</summary>
-
-<div class="topic-content" markdown="1">
-
-<div class="topic-article" markdown="1">
-
-### 核心内容
-Veilway 是作者发布的开源访问网关，目标是让 AI Agent 使用原生客户端访问服务，同时将数据库密码和 SSH 私钥留在网关侧。作者称其支持 PostgreSQL、MySQL、Redis、HTTP 和 SSH；这些安全特性及性能目前主要依据作者自述，未见独立测试。
-
-### 关键要点
-- Agent 通过 MCP 发现获准访问的应用，经本机回环隧道使用原生 CLI 或语言驱动；SSH 默认关闭 SFTP 和端口转发。
-- 作者称可对接 Vault 或 OpenBao 签发 5 分钟 SSH 证书，撤销共享或设备后可在 1 秒内切断活跃隧道。
-- `veilway tty` 在本机打开人类可见终端输入 sudo 密码；作者称终端回放只录制脱敏后的下行输出，不记录上行击键。
-- 项目提供带嵌入式 SQLite 的单容器体验方式，创建本地管理员账号后，可在 `/agents` 配置并批准 Agent 配对。源码：[Veilway](https://github.com/TheBlindM/Veilway)。
-
-### 评论补充
-凭据隔离不等于写操作控制。作者明确表示网关不解析并阻断流内 SQL 或 Shell，建议查库绑定上游只读账号，逐条确认留给 Agent 端。作者称 SSH exec 及 SQL、Redis、HTTP 会记录具体命令或语句，而交互式 shell 和 sudo 终端使用下行画面回放。
-
-</div>
-
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266285" target="_blank" rel="noopener noreferrer">别手敲命令了，查库和连服务器全交给 AI 就行——前提是别把密码和 SSH 私钥喂给它（开源了 Veilway）</a></span><span class="topic-stats">回复 7 · 收藏 1</span></p>
-
-</div>
-
-</details>
-
-<details class="topic-card" data-topic-id="1266144" data-tags="工具与项目|文档编辑|开源|ProseMirror" markdown="1">
-<summary>
-<span class="topic-rank">23</span>
-<span class="topic-title">QuireKit 0.4.0：从 DOCX 互转到文档编辑器生态</span>
-</summary>
-
-<div class="topic-content" markdown="1">
-
-<div class="topic-article" markdown="1">
-
-### 核心内容
-QuireKit 作者介绍了从 DOCX 与富文本互转问题出发，构建文档解析、分页和编辑器生态的过程。其设计思路是避免通过 HTML 中转造成格式丢失，改用 OOXML 与自定义 AST 转换，并使用排版引擎处理分页。
-
-### 关键要点
-- `@quirekit/layout` 负责分页与断行；作者称其将嵌套、表格和多栏统一抽象为递归分页。
-- 渲染体系支持 Canvas、SVG 及 PDF、OFD 导出；底层多个包为 MIT，PDF 绘制包和 OFD 绘制包暂未开源，但可通过 npm 安装。
-- 0.4.0 新增 PDF 编辑器、React 18/19 组件库，以及协同和存储组件。协同由服务端排序校验，冲突时可能舍弃改动，并保存恢复分支。
-- 作者还报告了大表格性能数据，但未提供测试环境或独立验证；实际选型需自行测试格式兼容性和性能。
-
-### 评论补充
-有读者认为价格较高；作者回应所述价格针对企业集成，面向个人的客户端尚未推出，并称个人使用将免费。
-
-</div>
-
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266144" target="_blank" rel="noopener noreferrer">QuireKit 的起源跟吐槽：从 docx 互转难题到一整套编辑器生态</a></span><span class="topic-stats">回复 4 · 收藏 3</span></p>
-
-</div>
-
-</details>
-
-<details class="topic-card" data-topic-id="1266405" data-tags="工具与项目|AI 编程|开源|软件测试" markdown="1">
-<summary>
-<span class="topic-rank">24</span>
-<span class="topic-title">TDLE：治理 Agent 假绿测试与规则膨胀的开源框架</span>
-</summary>
-
-<div class="topic-content" markdown="1">
-
-<div class="topic-article" markdown="1">
-
-### 核心内容
-
-作者针对 Claude Code、Codex 等 Agent 开发中的跨会话上下文丢失、文档漂移、测试“假绿”和规则膨胀，开源了 MIT 协议框架 TDLE。其做法是将部分自然语言约束转为可检查的契约和静态规则，并定期清理重复或过时的指令。
-
-### 关键要点
-
-- 作者称存量仓库可从零新增文档开始，或先为高风险模块编写黑盒契约，再逐步扩展。
-- `ssot-lint` 通过契约中的 Reject 条目和测试的 `@covers(...)` 认领关系，检查漏认领、空壳测试及缺少真实生成器的伪属性测试。
-- `ssotctl peer` 据称可识别本机模型家族、排除同族自审，并用 Git worktree 隔离交叉评审；`retro` 用于删除、合并规则或将规则升级为静态检查。
-- 作者提供技能包和预编译二进制两种接入方式，并称移除框架后原有代码、测试和 CI 仍可独立运行。
-
-### 评论补充
-
-有评论者表示遇到过 Agent 放宽断言、写死测试或 mock 关键路径；一位评论者建议合并前保留真实运行的原始输出和端到端校验日志。框架的拦截效果、兼容性和零锁定承诺目前主要来自作者自述，所给评论尚无独立试用验证。
-
-</div>
-
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266405" target="_blank" rel="noopener noreferrer">重度用 Claude Code / Codex 后，被 Agent 写“假绿测试”和 AGENTS.md 膨胀折磨，做了套零锁定治理框架 TDLE（MIT 开源）</a></span><span class="topic-stats">回复 3 · 收藏 3</span></p>
-
-</div>
-
-</details>
-
-<details class="topic-card" data-topic-id="1266168" data-tags="生活与消费|Devin|订阅支付|Stripe" markdown="1">
-<summary>
-<span class="topic-rank">25</span>
-<span class="topic-title">Devin 国内银行卡订阅失败与地区限制反馈</span>
-</summary>
-
-<div class="topic-content" markdown="1">
-
-<div class="topic-article" markdown="1">
-
-### 核心内容
-Devin 用户反馈，国内发行的外币卡通过 Stripe 订阅或续费失败。发帖人确认已开通境外支付权限、额度正常，换卡后仍被拒；多位评论者也遇到类似问题。目前没有足够证据确认稳定可行的国内卡支付方式。
-
-### 关键要点
-- 一位评论者称使用银联卡输入卡号和安全码订阅成功，但未说明成功时间，不能据此判断当前仍可行。
-- 另有评论称更换 Visa、万事达及 U 卡后仍被拒；一位用户表示改用国外卡成功，但套餐及账户条件未获确认。
-- 一位续费失败者收到 Stripe 提示，要求联系商家安排替代付款方式或开具新发票。
-
-### 评论补充
-该用户转述的客服邮件称，产品目前无法在其所在地区购买，因此无法创建账户或生成账单。这是个案中的客服回复，具体适用地区及其他账户是否受影响仍需向官方确认。评论中关于限制原因的猜测没有得到独立验证。
-
-</div>
-
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266168" target="_blank" rel="noopener noreferrer">devin 国内发行 VISA 订阅支付失败，有成功的大佬吗？</a></span><span class="topic-stats">回复 11 · 收藏 1</span></p>
-
-</div>
-
-</details>
-
-<details class="topic-card" data-topic-id="1266343" data-tags="工具与项目|Windows|开源|效率工具" markdown="1">
-<summary>
-<span class="topic-rank">26</span>
-<span class="topic-title">MioClip：兼容 PopClip 扩展的 Windows 划词工具</span>
-</summary>
-
-<div class="topic-content" markdown="1">
-
-<div class="topic-article" markdown="1">
-
-### 核心内容
-MioClip 是作者开源的 Windows 原生划词工具，采用 GPL-3.0 协议，使用 Rust 和 Direct2D 构建，可作为 PopClip 的替代选择。作者称 v0.3.1 安装包和便携包均约 7 MB，托盘常驻约 1.6–4 MB；这些性能及兼容性指标尚无独立验证。
-
-### 关键要点
-- 支持 `.popclipextz` 和 `.mioclipextz` 扩展，内置 QuickJS；作者称扩展中心提供 153 个现成扩展。
-- 取词依次尝试 UIA、悬停树、OLE 和剪贴板回退，并提供软件适配规则及浏览器域名过滤。
-- 内置即时翻译、进制转换和动态常用片段；部分翻译接口无需配置 Key。
-- 支持本地备份及 WebDAV、S3 云同步，作者称凭据使用 DPAPI 加密。
-- 可通过[项目仓库](https://github.com/mioclip/mioclip)查看源码和下载入口；实际软件适配效果与资源占用需自行验证。
-
-</div>
-
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266343" target="_blank" rel="noopener noreferrer">开源一个 Windows 原生划词工具条 MioClip：纯 Rust + Direct2D，兼容 PopClip 扩展，7MB / 托盘常驻 2-4MB</a></span><span class="topic-stats">回复 0 · 收藏 1</span></p>
-
-</div>
-
-</details>
-
-<details class="topic-card" data-topic-id="1266378" data-tags="工具与项目|配置中心|Go|Apollo" markdown="1">
-<summary>
-<span class="topic-rank">27</span>
-<span class="topic-title">Go 配置中心 Dbollo：单二进制部署与 Apollo 迁移</span>
-</summary>
-
-<div class="topic-content" markdown="1">
-
-<div class="topic-article" markdown="1">
-
-### 核心内容
-
-[Dbollo](https://github.com/Chenfyuan/dbollo) 是作者业余开发的 Go 配置中心，采用单二进制部署，支持从 Apollo 导入。作者表示项目尚未经过真实生产流量验证，多节点和云负载均衡也仅在本地模拟测试，目前更适合试用和反馈。
-
-### 关键要点
-
-- Docker 镜像为 38 MB，支持 SQLite、MySQL、PostgreSQL，并提供 K8s 三副本清单。
-- 配置模型与 Apollo 类似，支持公共命名空间、灰度发布、审批和回滚；迁移工具可读取 ConfigDB 或调用 Open API，并支持 dry-run 预览变更。
-- 提供 Java、Go、Python、Node.js SDK，使用 SSE 推送，并以长轮询兜底；支持 OIDC、CAS、LDAP 登录及按环境授权。
-- 支持敏感配置加密和主密钥在线轮换，密钥可放在 Vault 或 AWS KMS；内置只读 MCP 服务，可查询配置和发布记录。
-- 作者称公开压测中，2 核环境下向 1 万个长连接推送一次发布的 P99 约为 100 毫秒；加入版本缓存后拉取吞吐约为每秒 6 万至 7 万次。这些数据尚无独立验证。
-
-</div>
-
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266378" target="_blank" rel="noopener noreferrer">用 Go 写了一个配置中心「大菠萝 Dbollo」，单二进制，能从 Apollo 一键迁移</a></span><span class="topic-stats">回复 0 · 收藏 1</span></p>
-
-</div>
-
-</details>
-
-<details class="topic-card" data-topic-id="1266301" data-tags="工具与项目|AI 编程|Agent 编排|开发工具" markdown="1">
-<summary>
-<span class="topic-rank">28</span>
-<span class="topic-title">轻量级 Agent 编排工具：A.ME、Paseo 等</span>
-</summary>
-
-<div class="topic-content" markdown="1">
-
-<div class="topic-article" markdown="1">
-
-### 核心内容
-作者认为 Orca 的 Bot 管理和交互较繁重，手机端也存在问题，因此自制了 [A.ME](https://github.com/amesh-dev/A.ME)，并征集更轻量的 Agent 编排工具。其使用场景包括 6 个账号、两台机器和项目 7×24 小时运行。
-
-### 关键要点
-- 作者称 A.ME 支持局域网自动发现、跨引擎协调与通信，并可使用免费的 Cloudflare 做手机中继；核心代码当时尚未开源，计划本周开源。
-- 评论者推荐 Paseo，称其可自定义角色、根据现有 Agent 定义工作流，且调用原生 Agent。
-- 另一位开发者介绍了 [Cove](https://github.com/murongg/cove)，称其采用全端原生开发，只支持多 Agent 和 Bot。
-
-### 评论补充
-有评论认为直接使用原生 harness 已足够；在了解作者的多账号、跨机器需求后，又推荐设计较轻的 Mira，但未给出具体对比。上述产品能力和体验主要来自作者及评论者自述，缺少独立测评和使用成本比较。
-
-</div>
-
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266301" target="_blank" rel="noopener noreferrer">orca 设计的太重了，有没有比较轻量一点的 ADE 做 agent 编排的</a></span><span class="topic-stats">回复 12 · 收藏 4</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266682" target="_blank" rel="noopener noreferrer">最近有大佬在美国 Apple 官网买过礼品卡么，有点慌。</a></span><span class="topic-stats">回复 16 · 收藏 1</span></p>
 
 </div>
 
