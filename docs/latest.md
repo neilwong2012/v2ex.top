@@ -3,24 +3,24 @@ layout: report-home
 title: "V2EX 每日热点回顾"
 permalink: /latest/
 status: success
-target_date: 2026-12-23
-generated_at: "2026-12-24 10:27:28"
-summary: "昨日主题 314 个，过滤 214 个，OpenAI 分析 99 个，保留高价值内容 14 个。"
-count_all: 314
-count_excluded: 214
+target_date: 2026-12-24
+generated_at: "2026-12-25 10:27:09"
+summary: "昨日主题 296 个，过滤 196 个，OpenAI 分析 100 个，保留高价值内容 23 个。"
+count_all: 296
+count_excluded: 196
 count_included: 100
 count_high_signal: 0
-count_valuable: 14
-report_url: "/2026/12/23/"
-data_url: "/data/2026-12-23.json"
+count_valuable: 23
+report_url: "/2026/12/24/"
+data_url: "/data/2026-12-24.json"
 ---
 
-# V2EX 2026-12-23 昨日新帖报告
+# V2EX 2026-12-24 昨日新帖报告
 
-<details class="topic-card" data-topic-id="1266870" data-tags="工具与项目|AI编程|开源|远程连接" markdown="1">
+<details class="topic-card" data-topic-id="1267111" data-tags="经验与教程|国际专线|网络接入|企业网络" markdown="1">
 <summary>
 <span class="topic-rank">1</span>
-<span class="topic-title">Condr：支持 P2P 直连的开源多 Agent 工具</span>
+<span class="topic-title">国际上网专线试点：审批流程、费用与测试体验</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -28,29 +28,29 @@ data_url: "/data/2026-12-23.json"
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-Condr 是作者开发的开源多 Agent 管理工具，采用 Apache-2.0 协议，提供原生桌面端和早期预览版手机端。它直接运行 Claude Code、Codex 等官方 CLI，并支持跨设备连接；Chat UI 仍在规划中。[项目地址](https://github.com/condrdev/condr)。
+作者记录了一次运营商国际上网专线试点：从 3 月开始申请，10 月完成审批，随后进行线路和审计设备调试。最终验收及 Portal 账号仍未完成，现有体验基于运营商调试账号，正式使用最快需等到 2027 年。
 
 ### 关键要点
-- 作者称远程连接优先通过 P2P 打洞，失败后自动走加密中继，也支持 SSH 和固定地址直连，无需注册账号。
-- 提供跨设备 Agent 看板、Git Graph、文件修改、Worktree 生命周期管理和远程端口转发。
-- 作者称桌面端使用 Rust、GPUI 和 libghostty，日常内存占用约 100MB；这一数字及与竞品的性能比较尚无独立测量。
-- Agent 在后台服务中运行，关闭窗口后仍会继续工作；使用者应留意后台进程。
+- 运营商提供白名单、黑名单和开放三种模式：白名单模式据称 15 天交付；黑名单不公开、交付周期不确定；开放模式有注册资金和社保人数等资质要求。作者选择黑名单模式。
+- 100Mbps 接入需配套审计设备，审计日志外发不能使用国际专线自身，作者因此另装普通宽带；国际线路需 Portal 身份和短信认证。
+- 申请材料包括企业资料、使用人及设备信息、网络拓扑、隔离和认证方案、NAT 日志方案，以及审计日志保存不少于 180 天的证明。部分无线设备还需型号认证证明。
+- 作者称测试中 GitHub Clone 可跑满 100Mbps，多个海外网站可访问；AI 服务中仅 Grok 可用。这些结果不代表所有服务或地区均相同。
 
 ### 评论补充
-作者表示 P2P 使用 iroh，并自行部署 DNS 和中继；评论提到部分国内运营商的 UDP 支持可能影响打洞，作者称失败时会回退中继。一位试用者反馈关闭桌面窗口后 Claude 仍在后台运行，希望增加停止服务的便捷选项。另有用户提出手机端管理 Workspace 的需求，作者表示将处理。
+作者提供了至 X 和 Google 的路由跟踪，并称普通线路报价为 40 元/M、CMIN2 优化线路为 160 元/M；试点期间相关业务按 0 元办理。总费用还包括特定 POP 传输费和增值业务费，未提供完整报价。上述流程、资质和价格均为单次试点经验，实际以运营商要求为准。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266870" target="_blank" rel="noopener noreferrer">herdr 和 orca 都很好用但是还不够, 我写了个原生的开源多 Agent 工具 Condr：无 Electron，P2P 直连</a></span><span class="topic-stats">回复 15 · 收藏 8</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267111" target="_blank" rel="noopener noreferrer">国际上网专线安装及体验记录</a></span><span class="topic-stats">回复 33 · 收藏 20</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1267040" data-tags="工具与项目|V2EX|开源|Android" markdown="1">
+<details class="topic-card" data-topic-id="1267309" data-tags="工具与项目|Mihomo|终端工具|Linux" markdown="1">
 <summary>
 <span class="topic-rank">2</span>
-<span class="topic-title">V2Pal 开源客户端开启 Google Play 封闭测试</span>
+<span class="topic-title">lazyclash：Linux 终端 Mihomo 客户端</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -58,28 +58,28 @@ Condr 是作者开发的开源多 Agent 管理工具，采用 Apache-2.0 协议�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-V2Pal 是一款作者称开源免费的 V2EX 客户端，现已开启 Google Play 封闭测试，也提供 iOS 版本和 Android APK。参与 Android 测试需先加入指定 Google 群组，再选择设备端或网页端测试入口。
+[lazyclash](https://github.com/lazyclash/lazyclash) 是面向终端的 Mihomo 客户端，适合在没有桌面环境的 Linux 服务器上管理代理。它支持通过鼠标或键盘测速、切换节点和查看连接，也提供[在线体验](https://lazyclash.pages.dev/#demo)及[安装指南](https://lazyclash.pages.dev/guide/start/)。
 
 ### 关键要点
-- 先加入[测试群组](https://groups.google.com/g/v2pal)，再通过 [Google Play 设备端](https://play.google.com/store/apps/details?id=com.lusitong.v2pal)或[网页端](https://play.google.com/apps/testing/com.lusitong.v2pal)参与测试。
-- [源码与问题反馈](https://github.com/lusfern/v2pal)公开；Android 用户也可从 [Releases](https://github.com/lusfern/v2pal/releases)获取 APK。
-- iOS 用户可在 App Store 搜索 V2Pal，或使用作者提供的国服 TestFlight。
+- 目前支持 Linux 的 amd64、arm64 架构；作者称可在 Docker 中使用，Windows 和 macOS 尚待适配。
+- 支持 Clash 格式 YAML 订阅及其 Base64 编码形式，添加订阅时可自定义请求头 UA；纯节点链接的 Base64 订阅暂不支持，可手动批量导入节点分享链接。
+- 支持规则覆写及前置、后置追加，订阅更新后保留；也可可视化修改节点和规则并持久化保存。
 
 ### 评论补充
-作者称已通过热更新加入已读标题变灰和消息跳转功能；一位用户确认能跳转到具体位置。另一位用户在旧补丁上仍无法查看对应回复，作者建议在设置中检查更新，称当时最新补丁为 `v1.11.0 (01a2a2ca)`。评论还指出 Bitwarden 自动填充可能不可用，是否为个例尚不确定；评论按热度排序则计划在下个版本加入。
+一位用户遇到配置校验超时，最终确认是安装时 GEO 数据下载不完整。作者建议进入「设置 → 内核配置 → 运行与资源 → 补齐默认 GEO 数据」；该用户确认了问题原因，但现有回复未明确说明补齐后的验证结果。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267040" target="_blank" rel="noopener noreferrer">V2Pal 上架 Google Play 了 - 封闭测试中，求测试人员</a></span><span class="topic-stats">回复 15 · 收藏 5</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267309" target="_blank" rel="noopener noreferrer">lazyclash，终端里的 Mihomo 客户端</a></span><span class="topic-stats">回复 19 · 收藏 9</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266977" data-tags="工具与项目|Git|开源|Rust" markdown="1">
+<details class="topic-card" data-topic-id="1267376" data-tags="工具与项目|IPTV|播放器|组播" markdown="1">
 <summary>
 <span class="topic-rank">3</span>
-<span class="topic-title">GitHalo：Rust 多仓 Git 客户端与性能实测</span>
+<span class="topic-title">IPTV 播放器支持 FCC 和反交错，tvOS 尚未上线</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -87,29 +87,29 @@ V2Pal 是一款作者称开源免费的 V2EX 客户端，现已开启 Google Pla
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-GitHalo 是基于 Rust 和 GPUI 的免费开源 Git 客户端，采用 Apache-2.0 协议。v0.10.15 提供 macOS、Windows 和 Linux 安装包；它调用本机 Git CLI，作者称现有 SSH、GPG、hooks 和 `includeIf` 配置无需重配。
+开发者推出 IPTV 播放器 tivinbplus，针对运营商组播场景提供 FCC 换台、1080i 反交错等功能。播放器不提供频道或订阅，需自备播放列表；功能和换台效果目前主要来自作者介绍，尚缺独立实测。
 
 ### 关键要点
-- 拖入父目录可发现嵌套仓库，支持查看领先或落后状态、批量 fetch、跨仓搜索提交，以及查看和同步预览 worktree。
-- 支持图片拉帘对比和大 diff 视口虚拟化，适合需要同时管理多个仓库的场景。
-- 作者在 Apple Silicon Mac、Git 2.50.1 下测试：100 个仓库标签页切回已访问仓库，绘制历史用时 7.1 ms；17,500 余行 diff 后台完整语法高亮约 52 ms。测试条件与复现命令见项目 README，性能数据尚无评论独立验证。
-- 项目地址：https://github.com/chobitsX/githalo
+- Android TV v0.2.2 支持 Android 8.0 以上，可侧载；macOS 版要求 14 以上及 Apple Silicon。tvOS 版仍在筹备，暂不能下载。
+- 组播 UDP/RTP 源需先通过 `rtp2httpd` 或 `udpxy` 转为 HTTP 单播，再导入播放器；支持 M3U/M3U8、Xtream Codes 和 XMLTV 节目单。
+- 作者称播放列表中的 FCC 参数会被保留，并通过邻台预热和多源故障切换加速换台；tvOS/macOS 使用 FFmpeg `bwdif` 处理隔行流。
+- macOS 的未公证 GitHub 构建首次打开可能需要在“隐私与安全性”中手动允许。下载和侧载说明见[项目页面](https://wangyooujin.github.io/tivinbplus-site/)。
 
 ### 评论补充
-试用者认为 diff 窗口偏小、部分低风险操作的二次确认较繁琐。作者表示分栏可拖动并会保存布局，也计划优化确认流程；这些反馈不代表全部用户体验。
+作者建议将光猫 IPTV 口映射到 OpenWRT，配置 VLAN、抓取组播地址并建立 `rtp2httpd` 服务。一位湖南电信用户分享了光猫关联 IPTV VLAN、OpenWRT 配置 VLAN 设备和路由的案例，但也表示配置耗时；地区和运营商差异较大，不能直接照搬。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266977" target="_blank" rel="noopener noreferrer">用 Rust + GPUI 写了个开源多仓 Git 客户端 GitHalo：贴一份百仓切换和大 Diff 实测</a></span><span class="topic-stats">回复 5 · 收藏 1</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267376" target="_blank" rel="noopener noreferrer">我为家里运营商 IPTV 组播写了个播放器：FCC 快速换台 + 1080i 反交错，Android TV / macOS 已可下载，tvOS 筹备上架</a></span><span class="topic-stats">回复 7 · 收藏 8</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266800" data-tags="工具与项目|VPN|开源|EasyConnect" markdown="1">
+<details class="topic-card" data-topic-id="1267116" data-tags="工具与项目|Go|国际化|开源" markdown="1">
 <summary>
 <span class="topic-rank">4</span>
-<span class="topic-title">开源 EasyConnect 客户端：三平台支持与兼容性反馈</span>
+<span class="topic-title">Go 国际化库 go-intl 的功能与体积优化</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -118,30 +118,28 @@ GitHalo 是基于 Rust 和 GPUI 的免费开源 Git 客户端，采用 Apache-2.
 
 ### 核心内容
 
-[UnEasyConnect](https://nemoalex.github.io/UnEasyConnect/) 是一个开源的 EasyConnect 客户端，作者称提供桌面版和命令行版，支持三个平台。已有评论反馈 EasyConnect 的 tun 模式可用，但 aTrust 的部分验证方式仍有兼容问题。
+[go-intl](https://github.com/Waterkyuu/go-intl) 是作者开发的 Go 国际化库，支持 ICU MessageFormat 和基于 Unicode CLDR 48.2 的本地化。v0.3.0 重写格式化引擎，并通过预生成数据和按需链接减少二进制体积。
 
 ### 关键要点
 
-- 一名用户报告开启 TOTP 后连接失败，日志显示缺少 token authentication type；作者表示计划稍晚支持。
-- 另一名用户的 aTrust 连接在点选验证码环节失败，日志显示不支持该验证码挑战；作者表示计划完善 aTrust 支持。上述计划是否完成，现有文本未证实。
-- 一名 macOS 用户称，该桌面版整体占用 100 多 MB；其此前使用的 Docker 方案需启动 Docker 引擎，最低占用约 700～800 MB。这是个人使用反馈，非统一测试结果。
-
-### 评论补充
-
-有用户分享了另一种组网经验：在公司使用 Tailscale，通过 subnet router 共享网段，并称运行稳定。这是替代组网方案，不代表能直接替代所有企业 VPN 的认证功能。
+- 可通过 `catalog.Translations("en", "Inbox")` 获取翻译函数，传入键和参数；支持复数、序数、嵌套模板及语言回退，也可从 JSON、YAML、TOML、CSV 加载翻译。
+- 体积优化将语言继承、规则去重和格式模式解析移到代码生成阶段，运行时查静态表；稀疏位图与 `bits.OnesCount32` 用于压缩时区名称索引。
+- 默认显示 GMT 偏移量；需要本地化时区名称时可传入 `intl.WithTimeZoneNames()`，不用时让链接器裁掉相关数据。
+- 作者在 macOS arm64 测得简单翻译程序从 v0.2.0 的 8.34 MiB 降至 v0.3.0 的 2.53 MiB；Linux amd64 分别为 7.91 和 2.58 MiB。测试使用 `-trimpath -ldflags='-s -w'`。
+- 作者的 v0.2.0 基准显示，所列翻译场景比 go-i18n 快 3.46 至 10.33 倍；这是特定环境和场景下的自测，不能直接推广到所有应用。作者还列出了基于 CLDR 数据的格式化测试，但未提供独立验证。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266800" target="_blank" rel="noopener noreferrer">开源的 EasyConnect 客户端</a></span><span class="topic-stats">回复 35 · 收藏 28</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267116" target="_blank" rel="noopener noreferrer">我顺手打造了最好的 golang 国际化库</a></span><span class="topic-stats">回复 0 · 收藏 3</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266896" data-tags="工具与项目|iOS|照片管理|AI" markdown="1">
+<details class="topic-card" data-topic-id="1267207" data-tags="经验与教程|iPhone|Siri|eSIM" markdown="1">
 <summary>
 <span class="topic-rank">5</span>
-<span class="topic-title">CuePhoto：AI 照片打标与系统相册搜索</span>
+<span class="topic-title">国行 iPhone 通过 GestaltX 开启外版功能</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -149,29 +147,28 @@ GitHalo 是基于 Rust 和 GPUI 的免费开源 Git 客户端，采用 Apache-2.
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-CuePhoto 是一款 iOS 照片管理应用。开发者称，它可用 AI 为照片生成说明和关键词，写入系统相册元数据，供相册搜索并随照片导出；默认在设备本地识别，也可自填 API Key 使用云端模型。
+主帖介绍通过第三方侧载工具 BariStore 安装 GestaltX，调整国行 iPhone 地区和设备限制，以尝试开启 Siri AI、部分 FaceTime 功能及添加境外 eSIM。效果和兼容性主要来自作者与评论者自述，使用前需自行核对设备及系统支持情况。
 
 ### 关键要点
-- 本地模型为 Qwen3-VL-2B，下载约 1.8 GB；支持批量或自动打标，也可编辑关键词和说明。
-- 智能清理标记疑似无用截图、模糊照片和大视频，用户确认后才移入“最近删除”。
-- 前 50 张免费写入，此后年付 3.99 美元或买断 9.99 美元。开发者称 1 月 1 日前可用 `CUEPHOTO3M` 兑换 3 个月 Pro，限未订阅过的 Apple ID；付费页显示自动续期的问题待修复。
-- 作者标注需 iOS 27 或更高版本，暂未上架中国大陆区，系统要求及促销状态需自行核验。
+- 在 GestaltX 的“智能”中将地区代码改为非中国大陆，并在“设备”中启用“解除 CH/A 的限制”。
+- 作者以繁体中文为例：系统语言设为繁体中文、地区设为台湾地区、Siri 语言设为台湾普通话，并使用外区 iCloud 和 App Store ID；主帖称暂不支持简体中文。
+- 作者补充，如果不需要 Siri AI，iCloud 可保留国区，其他功能仍可使用。外区 iCloud 的要求可能影响已有资料的使用。
 
 ### 评论补充
-一名用户称 3 万多张照片预计需约 50 小时；另一名用户反馈通过 PC 上的 LM Studio 使用 Qwen3-VL-4B 效果不错，并发现系统相册删除文件后，智能清理列表仍可能保留记录。开发者表示将研究该问题，云端后台打标正在开发，多线程尚未确定。
+有用户称已添加的 eSIM 在删除工具后仍保留；作者称超过两张时多出的号码不会显示，升级后的具体表现尚未充分验证。一名用户称 Siri 出现新界面后仍跳转百度搜索。评论对系统版本支持存在分歧，后续有人称更新已支持至 iOS 27.4 Beta，版本说法有待核验。另有用户称遇到操作卡住时，需先开启 iCloud Drive 并在“文件”中打开一次。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266896" target="_blank" rel="noopener noreferrer">[iOS] 有迹 CuePhoto：AI 给照片打关键词，写进系统相册离线可搜，1 月 1 日前兑换码送 3 个月 Pro</a></span><span class="topic-stats">回复 9 · 收藏 1</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267207" target="_blank" rel="noopener noreferrer">国行 iPhone 开启 Siri AI 等相关外版功能</a></span><span class="topic-stats">回复 22 · 收藏 11</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266877" data-tags="工具与项目|独立开发|生成式AI|应用推广" markdown="1">
+<details class="topic-card" data-topic-id="1267316" data-tags="AI与开发|AI编程|知识管理|团队协作" markdown="1">
 <summary>
 <span class="topic-rank">6</span>
-<span class="topic-title">换发型应用上架曝光为零：开发成本与市场疑问</span>
+<span class="topic-title">Obsidian、Codex CLI 与多模型协作工作流</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -179,28 +176,29 @@ CuePhoto 是一款 iOS 照片管理应用。开发者称，它可用 AI 为照�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-作者开发的换发型、换五官应用「水分月相机」上架后曝光量为零，目前主要在小米应用商店上线。作者自述研究相关方案近三年，最终借助 Gemini 用两周迭代出新方案；具体算法和效果未披露，市场需求也尚未验证。
+作者分享了一套个人 AI 开发与团队联调工作流：用本地知识库保存经验，分别交由不同模型规划、编码和审查，再用团队工单承载联调上下文。效率改善主要来自作者自述，缺少独立测量。
 
 ### 关键要点
-- 作者列出的支出包括：生成式算法备案中介费数千元、商标 450 元、软著代办 1000 元、公司注册每年 2000 元、收款账户 1000 元，以及服务器每月约 2000—3000 元。
-- 作者提醒关注开源代码、模型和数据的商业许可，以及调用海外图像 API 的隐私合规问题；相关要求和成本需按具体方案核实，不能视为所有项目的统一门槛。
-- 作者认为产品的下一步难点是推广，并担心 AI 发展缩短其优势期。
+- **知识积累**：用 Obsidian 保存排障记录、部署配置和代码规则，GitHub 私有仓库用于备份同步；配置 `.gitignore`，不要明文记录密码和 Token。
+- **分工与复核**：Antigravity（Gemini）梳理改动范围和验收条件，Codex CLI 在本地修改并编译；随后检查 `git status`、`git diff`，由人复核并决定提交。
+- **联调留痕**：作者用 Multica 工单记录接口、参数、日志和责任边界，将公共文档与个人笔记分开；Agent 读取工单上下文，整理排查和验证结果。
+- **避免掩盖问题**：不要只靠默认值或异常捕获消除报错，应先查明根因；工具按实际痛点逐步引入。
 
 ### 评论补充
-有读者认为抖音滤镜或现有模型网页已能满足类似需求；作者则称自己的应用比预设滤镜更自由，但没有提供对比测试。读者还建议尝试小程序、iOS，并指出软著可以自行申请；作者计划先观察使用情况，再考虑扩展平台。
+一位使用者称，Multica 配置三个 Agent 后，即使流程简单也很快耗尽 Token；作者回应该工具更适合团队。另有评论认为直接让 IDE Agent 读代码、修改并运行脚本即可，也有人指出团队成员使用 AI 的程度不同，统一流程可能有难度。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266877" target="_blank" rel="noopener noreferrer">做了个换发型换五官的 app 上架后曝光量为 0</a></span><span class="topic-stats">回复 103 · 收藏 18</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267316" target="_blank" rel="noopener noreferrer">写代码第十年，我把自己的 AI 工作流折腾成了这样</a></span><span class="topic-stats">回复 32 · 收藏 27</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266842" data-tags="生活与消费|健身|时间管理|生活" markdown="1">
+<details class="topic-card" data-topic-id="1267144" data-tags="AI与开发|AI编程|代码审查|Gemini" markdown="1">
 <summary>
 <span class="topic-rank">7</span>
-<span class="topic-title">上班族坚持健身：距离、训练时间与休息安排</span>
+<span class="topic-title">Gemini4 Neon 与 GPT6.3 Astra 编程体验及协作方法</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -209,31 +207,30 @@ CuePhoto 是一款 iOS 照片管理应用。开发者称，它可用 AI 为照�
 
 ### 核心内容
 
-作者分享坚持健身的经验：选择近的健身房，固定一个不易被打断的时段，同时不必执着于每周五练或连续打卡。其推荐的午间训练依赖较长午休，并非所有上班族都适用。
+帖主使用 Codex 后转向 Antigravity 中的 Gemini4 Neon，自述后者处理需求的体验较好，希望了解它与 GPT6.3 Astra 的编程能力差异。现有回复主要是个人体验，没有统一任务或量化测试，无法确定哪款模型总体更强；文中产品和模型名称也有待核验。
 
 ### 关键要点
 
-- 作者建议健身房在 15 分钟内可达，以减少天气和通勤对训练的影响。
-- 午间训练精神较充足，若临时有事，晚上仍可补练；但需安排吃饭、往返和洗澡。
-- 将锻炼视为长期习惯，偶尔中断不必放弃。作者也提出用身材不满意感激励自己，但这可能带来焦虑。
-- 作者关于饮食顺序、碳水和午后困倦的建议主要来自个人观点，文中没有提供验证依据。
+- 有评论认为 Astra 在 Rust 编码中较少出现语法和导入错误；另一条评论则认为 Neon 在大型复杂工程中更强，两者适用任务不同，不能直接比较。
+- 一位用户认为 Astra 较严谨，但有时增加了不需要的校验；Neon 更贴合其需求表达，却可能遗漏场景或过于乐观。这些均为个人观察。
+- 可尝试让一个模型实现、另一个模型审查：一位用户用 Neon 编写 Go 程序、Astra 检查并提出修改意见，再由 Neon 修改，自述最终运行时暂未发现问题。
 
 ### 评论补充
 
-有评论者分享公司附近或楼下健身房方便坚持，也有人适合下班后或早晨训练。午休仅一小时的读者质疑午练时间不够；另有评论认为每周三至四练更易平衡生活与休息。选择能长期坚持的时间和频率，比照搬五练更贴合个人条件。
+模型协作不一定需要专用编排工具：有用户在两个软件中分别新建项目并指向同一目录，让另一个模型检查目录里的改动。也有用户提到 Orca、T3 Code 或自行编写 handoff 规则，并提醒协作可能增加 token 和额度消耗。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266842" target="_blank" rel="noopener noreferrer">普通上班族如何坚持一周五练？</a></span><span class="topic-stats">回复 86 · 收藏 12</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267144" target="_blank" rel="noopener noreferrer">Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？</a></span><span class="topic-stats">回复 85 · 收藏 28</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266873" data-tags="工具与项目|网络代理|抓包|Surge" markdown="1">
+<details class="topic-card" data-topic-id="1267240" data-tags="工具与项目|网页游戏|three.js|AI编程" markdown="1">
 <summary>
 <span class="topic-rank">8</span>
-<span class="topic-title">Surge 与 Proxyman 同时分流和抓包的方案</span>
+<span class="topic-title">「火花」网页游戏平台：three.js 开发与部署经验</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -241,31 +238,30 @@ CuePhoto 是一款 iOS 照片管理应用。开发者称，它可用 AI 为照�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-
-同时需要规则分流和抓包调试时，不一定要寻找一体化工具：评论提供了通过代理链组合 Surge 与 Proxyman 的思路。主帖作者遇到的问题是，两者同时开启可能争抢系统代理，而 Surge 的抓包功能与 Proxyman 的分流能力均未满足其需求。
+作者用 TypeScript、three.js 和 Vite 制作了[火花网页游戏平台](https://game.charbos.com/)，现有三款免登录游戏，适配触屏和键鼠。作者称从动手到上线耗时一天半，代码主要由 Opus 5.6 编写；这些成本和性能数据均为作者自述。
 
 ### 关键要点
-
-- 一位 macOS 用户称，可通过 Surge 将自己 App 的流量分流到 Proxyman，并设置开关，在直连和送往 Proxyman 之间切换；主帖作者认可了这一思路。
-- 另一种建议是为 Proxyman 设置上游代理，让流量先进入 Proxyman，再经代理转发。评论未提供具体配置步骤或复现结果。
-- 也有评论提出虚拟网卡模式配合 Proxyman，或使用 Clash 加 Proxyman 的外部代理，但缺少实施细节。
+- 两款游戏使用 WebGL2；滑雪游戏优先使用 WebGPU，不支持时退回 WebGL2。两套着色器不通用，中途切换需要重写。
+- 腾讯 EdgeOne Pages 免费版可上传 ZIP 部署；作者使用云函数和 Blob 存储处理许愿。单文件上限 25 MB，免费额度和域名节点限制需留意。
+- 静态文件长期缓存需自行配置响应头；three.js WebGPU 加后期后，同帧多次预热可能被跳过，作者称这导致手机切场景卡顿。
+- 作者称 iPhone 静音时网页游戏需设置 `navigator.audioSession`；其项目的震动功能仅在安卓可用。
+- 难度通过不同水平的自动玩家成绩评估，手感仍靠人工试玩；作者在小米 14 上实测基本 60 帧。
 
 ### 评论补充
-
-有开发者推荐自家的 Ghost Proxifier 与 Snagbox 组合，声称能解决问题；另一位开发者介绍了基于 Docker 的 Browser Workbench，并称容器流量可走 Surge。这些产品能力均未见独立验证，也不能据此确认完全覆盖主帖所需功能。市场规模小、维护复杂等解释只是评论者的判断。
+作者回复称已整理好《坠星》代码，链接放在帖子附言中；提供的文本未包含该链接。另一位评论者反馈游戏好玩，但未提供具体测试细节。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266873" target="_blank" rel="noopener noreferrer">是我没找到，还是真的没有一款 Surge + Proxyman 的合体工具？</a></span><span class="topic-stats">回复 27 · 收藏 10</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267240" target="_blank" rel="noopener noreferrer">赶在圣诞前，为了烧 token 做了个网页小游戏平台「火花」，欢迎体验</a></span><span class="topic-stats">回复 6 · 收藏 1</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1267034" data-tags="工具与项目|代理工具|开源|Windows" markdown="1">
+<details class="topic-card" data-topic-id="1267186" data-tags="工具与项目|历史资料|OCR|开源" markdown="1">
 <summary>
 <span class="topic-rank">9</span>
-<span class="topic-title">Dart 客户端与 Fletch 内核：资源占用和基准测试</span>
+<span class="topic-title">民国旧报 OCR 数据集开放下载，约 1303 万字</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -274,30 +270,27 @@ CuePhoto 是一款 iOS 照片管理应用。开发者称，它可用 AI 为照�
 
 ### 核心内容
 
-作者开源了 Windows 代理客户端 [Dart](https://github.com/blakebill/dart) 和 Rust 内核 [Fletch](https://github.com/blakebill/fletch)，目标是降低后台资源占用。客户端从 Electron 改用 WinUI 3、C# 和 NativeAOT；作者称深度休眠时客户端约占 2 MB，内核在系统代理模式下约占 12–15 MB。
+「百年前的今天」正在整理 1911—1949 年的主流报纸，并开放搜索和下载。作者称，目前已公开约 1.1 万条文章、2,464 个整版 OCR 文本，合计约 1,303 万字，另有 328 条历史地图与影像资料。项目仍在持续整理，尚未完成。
 
 ### 关键要点
 
-- 客户端支持 Windows 10/11 的 x64 和 ARM64；Fletch 内核另支持 Linux。客户端暂不计划支持其他平台。
-- TUN 默认使用 Rust 用户态协议栈 smoltcp；作者称 TUN 模式内存占用约为系统代理模式的两倍。
-- 作者称规则文件通过 mmap 映射以减少内存占用，并实现了支持 QUIC/H3、H2 和 TCP splice 的 Halo 协议。
-- Windows 同机基准中，VLESS + TLS + Vision 的 Fletch 单流约 1002 MB/s、四并发约 2794 MB/s；AnyTLS v2 吞吐则低于对比内核。测试脚本位于 Fletch 仓库。
-- 作者指出 Windows 下部分 QUIC 对比结果受时钟粒度和 UDP 缓冲影响，Linux 表现不同；特殊订阅和边界网络环境仍可能不兼容。
-
-以上性能和兼容性均为作者自述，提供的回复中没有独立测试结果；Smart v2 和配置文件直接编辑功能仍在开发或计划中。
+- 可通过[全文搜索](https://bainian.today/search)查找人名、街道或历史生活资料，再打开原报对照；内容也包括广告、商情、招聘和寻人启事。
+- [报海回溯](https://bainian.today/backfill/)支持查看其他年份旧报；[百年舆图城志](https://bainian.today/city/)首批收录北京、上海、沈阳及辽宁、杭州、南京、广州的地图或影像资料。
+- [Hugging Face 数据集](https://huggingface.co/datasets/mengxyHF/minguo-newspapers-bainian)可供下载，用于研究、文本分析或个人知识库；[项目代码](https://github.com/mengxy/minguo-newspaper-archive)也已公开。
+- 作者使用 Gemini 套餐附带的 Colab 额度批量识别旧报。OCR 存在错误，使用具体内容时应核对原报；作者表示会将使用中精校的文字补回资料库。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267034" target="_blank" rel="noopener noreferrer">本来只想给代理换个壳，结果一路把自己卷成全栈自研？</a></span><span class="topic-stats">回复 5 · 收藏 5</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267186" target="_blank" rel="noopener noreferrer">把 Gemini 送的 Colab 额度拿来读旧报，攒了一千多万字，开放下载</a></span><span class="topic-stats">回复 6 · 收藏 7</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266819" data-tags="生活与消费|Mac|NAS|存储" markdown="1">
+<details class="topic-card" data-topic-id="1267129" data-tags="工具与项目|版本控制|Jujutsu|代码审查" markdown="1">
 <summary>
 <span class="topic-rank">10</span>
-<span class="topic-title">Mac Studio 512GB 扩容：硬盘盒与 NAS 如何选择</span>
+<span class="topic-title">Jujutsu 与 JayJay 的多工作区和代码审查实践</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -305,28 +298,29 @@ CuePhoto 是一款 iOS 照片管理应用。开发者称，它可用 AI 为照�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-作者的 Mac Studio 只有 512GB 存储，主要用于办公文件、照片和少量视频，希望扩容并备份。现有回复中，侧重本地扩容和运行速度的用户多推荐硬盘盒；需要多设备访问和备份管理时，NAS 也有支持者。两者可以组合使用，但都不应省略备份安排。
+作者分享了以 Jujutsu（`jj`）管理版本、用自制客户端 JayJay 审查代码的工作流。开源版 jj 默认以 Git 为底层存储，可对接现有 Git 远程仓库；作者称自己使用 jj 的同时，团队其他成员仍可使用 Git。
 
 ### 关键要点
-- **硬盘盒**：适合长期连接电脑存放项目、模型等本地文件。有人同时拥有万兆 NAS，仍将 Git 项目和模型放在硬盘盒中。
-- **NAS**：有用户通过 SMB 在局域网访问，认为千兆网络日常够用，但首次整理和传输文件较耗时；其每月另用硬盘同步重要照片。
-- **具体搭配**：一位用户使用阿卡西斯带风扇雷电四硬盘盒，分别搭配致钛 7100 4TB 和三星 990 Pro 2TB，称使用体验接近原装硬盘；这只是个人体验，没有给出测速数据。
+- 现有 Git 仓库可运行 `jj git init` 混用；工作区变更自动快照，切换任务可用 `jj new`，部分提交可用 `split`。
+- 用 `jj workspace add` 为不同 Agent 创建独立目录；`jj op log`、`jj undo` 和 `jj evolog` 可用于查看操作或变更历史及回退。
+- 据作者介绍，JayJay 支持按代码块记录评审状态、代码行标注、远程 SSH 和多工作区总览；Agent 可通过 CLI 或 MCP 读取标注。
+- 公开 GitHub PR 可将链接中的 `github.com` 换成 `diff.hewig.dev`，在 JayJay Diff 中查看；作者称网页版功能略弱于客户端。
 
 ### 评论补充
-对 NAS 是否省心存在分歧：有人认为常用功能易于开启，也有人提醒家庭服务和网络配置可能带来额外折腾。作者表示已有富余云盘空间，主要需求是办公，因而更倾向硬盘盒。帖子没有验证具体型号的长期温度、可靠性或 NAS 噪声。
+一位使用者认为 jj 会让 Git 提交记录难以阅读，不适合团队项目；作者则表示混用不影响其团队。另有评论不习惯没有暂存区，作者建议用 `split` 处理部分提交。这些体验存在分歧，帖内未提供独立验证。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266819" target="_blank" rel="noopener noreferrer">Mac Studio 512G 不够用，NAS 还是硬盘盒？越看越迷茫</a></span><span class="topic-stats">回复 33 · 收藏 5</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267129" target="_blank" rel="noopener noreferrer">用 jj 和 JayJay 彻底取代 git 和 GitHub Desktop</a></span><span class="topic-stats">回复 8 · 收藏 3</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266942" data-tags="AI与开发|AI编程|UI设计|用户体验" markdown="1">
+<details class="topic-card" data-topic-id="1267120" data-tags="工具与项目|Windows|蓝牙|开源" markdown="1">
 <summary>
 <span class="topic-rank">11</span>
-<span class="topic-title">如何用参考素材改善 AI 生成的 UI</span>
+<span class="topic-title">Edgewalker：将 Windows 键鼠用于手机和 Mac</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -335,31 +329,31 @@ CuePhoto 是一款 iOS 照片管理应用。开发者称，它可用 AI 为照�
 
 ### 核心内容
 
-针对 AI 生成的管理后台、官网、小程序和 App 界面缺乏美感的问题，讨论中较具体的方法是：收集满意的 UI/UX 素材，让 AI 复刻并积累为 Demo，再在新项目中指定参考风格。主帖认为仅安装 skill 效果有限；评论对其效果有不同体验。
+[Edgewalker](https://github.com/kjstart/edgewalker) 是一款开源 Windows 小工具，可将电脑键鼠虚拟为蓝牙键鼠，用于控制附近设备。作者称已实测配对 Mac 笔记本和 iPhone；其他 Windows 电脑与安卓设备理论上受支持，但未提供实测结果。
 
 ### 关键要点
 
-- 将选定的设计风格固定到项目中，并向 AI 提供对应参考内容，减少笼统要求“好看”带来的发散。
-- 先复刻并收藏多个 Demo，后续让 AI 参考其中一个或多个的风格。
-- 可尝试生成三到四套设计稿后人工挑选，或先生成低保真原型，再逐步修改。
-- 一位评论者建议在提示词中排除紫色、墨绿色主题及副标题、文字说明；这只是个人偏好，不是通用标准。
+- 可让非蓝牙键盘用于手机，也可在两台电脑网络不通时共享键鼠。
+- 作者称鼠标移动到另一块屏幕后，键盘即可输入，以减少其 K380 切换设备时的重连等待。
+- 工具仅提供键鼠控制，鼠标帧率较低，连接稳定性依赖软硬件环境，适合有特定限制的场景。
+- GitHub 提供源代码及工作流构建的版本，可直接下载安装。
 
 ### 评论补充
 
-多位评论者推荐 Claude 或 Claude Design，但评分和效果均为个人体验，未提供对照测量。也有评论提到 Apple UI 规范 skill；具体项目、适用条件和效果尚未验证。主帖进一步询问符合国内审美的素材来源，现有回复未给出充分解答。
+一位用户反馈试用体验良好，但未说明测试环境和细节。作者随后表示已发布新版以提升稳定性，并建议更新；具体改善幅度未给出。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266942" target="_blank" rel="noopener noreferrer">[如何才能让 AI 做出好看的 UI]</a></span><span class="topic-stats">回复 18 · 收藏 5</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267120" target="_blank" rel="noopener noreferrer">Windows 电脑作为手机和 Mac 的蓝牙键盘鼠标</a></span><span class="topic-stats">回复 2 · 收藏 2</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266810" data-tags="工具与项目|游戏字幕|iPadOS|音频识别" markdown="1">
+<details class="topic-card" data-topic-id="1267118" data-tags="生活与消费|人工智能|健身|生活助手" markdown="1">
 <summary>
 <span class="topic-rank">12</span>
-<span class="topic-title">ViceFrequency：通过 iPad 麦克风显示 GTA 6 双语字幕</span>
+<span class="topic-title">AI 在健身、旅行和日常生活中的用法</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -368,31 +362,30 @@ CuePhoto 是一款 iOS 照片管理应用。开发者称，它可用 AI 为照�
 
 ### 核心内容
 
-开发者介绍了 GTA 6 双语字幕应用 ViceFrequency：通过 iPad 麦克风收取游戏外放声音，匹配本地音频指纹和播放进度，显示电台节目、歌曲及警用通讯字幕，无需采集卡或连接主机。目前 iPadOS 版开放 TestFlight 测试。
+主帖分享了将 AI 用于健身管理的个人经验：结合饮食和运动记录复盘，再调整备餐与训练。作者自述体重从 210 斤降至 140 多斤，力量和心肺能力也有所提升，但未提供独立验证，也无法据此判断 AI 的具体贡献。
 
 ### 关键要点
 
-- 首次使用需下载识别资源包并授予麦克风权限；资源下载后，识别过程据作者介绍可本地离线完成，无需上传采集的音频。
-- 离线电台对白样本测试中，首次成功匹配延迟约 750 毫秒；实际表现受音量、收音距离和环境噪声影响。
-- 仅支持游戏声音外放，字幕覆盖范围取决于现有识别资源和翻译内容；支持调整布局和字号。
-- [TestFlight 测试入口](https://testflight.apple.com/join/3f5DC64k)及 [GitHub 项目介绍](https://github.com/CedricChanning/ViceFrequency)由作者提供；识别效果尚无所给评论中的独立验证。
+- **饮食**：关注健康食品折扣，按建议批量备餐；记录每日摄入，让 AI 结合训练状态和减脂目标提出调整建议。
+- **训练**：用训练 App 和 Apple Watch 记录运动数据，定期补充体重、三围，让 AI 复盘动作与组数；也可上传训练视频，询问动作问题。
+- **受伤调整**：作者称手腕受伤后，AI 建议将正手引体换成对握引体。这是个人经历，不代表适用于其他伤情。
 
 ### 评论补充
 
-作者称应用包含所有播客频道，测试后计划在大陆以外地区上架；该应用不计划支持 Android，已有独立的 Android 项目可供参考。
+一位用户称用 Muse 规划巴塞罗那旅行：5 个需购票景点只成功购买了 1 个，其余付款被机器人检测拦截，但助手整理了余票、时间和购买链接；浏览器操作也偏慢。其他回复提到邮件及订阅提醒、账单整理、作业讲解，以及用 AI 辅助 Home Assistant 配置。这些用法多为用户自述，具体效果和适用条件尚未验证。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266810" target="_blank" rel="noopener noreferrer">不用采集卡，靠 iPad 的麦克风给 GTA 6 的电台配上中文字幕</a></span><span class="topic-stats">回复 7 · 收藏 4</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267118" target="_blank" rel="noopener noreferrer">聊聊除了写代码和简单问答，大家平时还会怎么把 AI 融入生活？</a></span><span class="topic-stats">回复 14 · 收藏 7</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1266986" data-tags="安全与风险|电视盒子|PCDN|网络安全" markdown="1">
+<details class="topic-card" data-topic-id="1267230" data-tags="工具与项目|DNS|网络工具|开源" markdown="1">
 <summary>
 <span class="topic-rank">13</span>
-<span class="topic-title">免费电视盒子疑占用家庭宽带，排查流量与限速</span>
+<span class="topic-title">DNSRace：通过 TCP 和 UDP 竞速缓解 DNS 延迟</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -400,31 +393,28 @@ CuePhoto 是一款 iOS 照片管理应用。开发者称，它可用 AI 为照�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-
-作者使用亲友转赠的“终身免费影视”电视盒子约半年后，家中网络出现严重卡顿。移动网络工程师上门检测称入口网络正常，并在得知更换盒子后怀疑盒子占用了带宽、对外转售网络。**但帖子没有提供盒子流量记录、断开后的对比结果或转售证据**，每天获利两三元也是工程师的说法，尚未得到验证。
+作者用 AI 开发了 [DNSRace](https://github.com/ttklym/DNSRace)，用于两台服务器之间的 DNS 请求传输：通过 TCP 和 UDP 同时发送，以先到达的数据为准，减少线路抖动带来的额外延迟。工具解决的是传输延迟问题，而非 DNS 分流。
 
 ### 关键要点
-
-- 遇到来路不明、宣称影视资源终身免费的盒子，应留意其网络使用情况。
-- 评论建议先在路由器中查看盒子的流量，确认是否存在异常上传，而不是仅凭网速慢就认定设备有问题。
-- 评论还提示区分带宽被占满与疑似 PCDN 活动触发运营商限速；这些可能性在本案例中均未得到验证。
+- 客户端接收 TCP DNS 请求后加密转发；服务端丢弃后到的重复请求，解析结果也通过两种协议竞速返回，并支持 UDP 多倍发包应对丢包。
+- 作者在上海、香港两台云服务器上运行一天，称上海端 AdGuard Home 显示上游平均响应时间为 37ms，稳定时两机 ping 约 31.5ms；这是个人环境的短期结果。
+- 作者称明文 DNS 仅在本机回环地址传输，服务器之间传输密文；原方案使用自定义加密，作者正在尝试改为 TLS 和 DTLS，安全性尚无独立验证。
 
 ### 评论补充
-
-有评论称部分设备可能通过 PCDN 利用家庭网络上传流量，也有评论提出家庭宽带代理等其他可能。但帖子未提供对该盒子的具体检测，不能据此确定其用途或责任。
+有评论建议使用乐观缓存与 DNS 分流，或让国内、国外域名分别走本地 DNS 和代理；作者认为多地区、多运营商客户端场景下缓存可能不适用。另有评论提醒，额外服务器会增加故障节点。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1266986" target="_blank" rel="noopener noreferrer">免费盒子装了半年，把我家宽带给卖了</a></span><span class="topic-stats">回复 7 · 收藏 2</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267230" target="_blank" rel="noopener noreferrer">分享一下用 AI 给我搓的 DNS 小工具</a></span><span class="topic-stats">回复 12 · 收藏 3</span></p>
 
 </div>
 
 </details>
 
-<details class="topic-card" data-topic-id="1267108" data-tags="工具与项目|AI编程|开源|远程访问" markdown="1">
+<details class="topic-card" data-topic-id="1267336" data-tags="工具与项目|远程工作|招聘|RSS" markdown="1">
 <summary>
 <span class="topic-rank">14</span>
-<span class="topic-title">Magi Dock：支持多款 CLI Agent 的工作台</span>
+<span class="topic-title">绿魔脚 RemoteJob：程序员远程岗位聚合站</span>
 </summary>
 
 <div class="topic-content" markdown="1">
@@ -432,18 +422,305 @@ CuePhoto 是一款 iOS 照片管理应用。开发者称，它可用 AI 为照�
 <div class="topic-article" markdown="1">
 
 ### 核心内容
-[Magi Dock](https://github.com/SlassGear/magi-dock) 是作者自用后公开的 MIT 许可工作台，面向同时使用 Claude Code、Codex 和 Antigravity 的个人用户，以 workspace 而非单个 Git 仓库组织会话。项目提供源码，但帖内没有安装步骤或独立测试结果。
+
+[绿魔脚 RemoteJob](https://remotejob.work/) 是作者开发的远程岗位聚合站，面向程序员及 AI、大模型、Agent 等方向。作者称，网站只保留近 30 天内的岗位，超时自动下线，目前有 840 多个在招岗位；这一数量和岗位有效性尚无独立验证。
 
 ### 关键要点
-- 保留 CLI 的 `/` 命令、`$skill` 等使用习惯；会话记录仍在原生 CLI 目录，可复制 `--resume` 回终端继续。
-- 支持网页、多媒体和代码预览；作者称主程序日常内存约 50 MB，未提供测量方法。
-- 可选的 Moss、助手和 Wiki 使用本地 Git 仓库管理；机器专属配置放在 `shared/machines/ .md`。
-- 定时任务先运行脚本筛选变化，仅在需要时调用 Agent；外部邮件或网页内容可设置人工预览、批准后再提交。
-- 远程访问默认拒绝其他设备，作者建议使用 Tailscale 或带鉴权的反向代理、隧道，不要直接暴露公网。该工具定位单人本机使用，不是团队托管平台。
+
+- 可按 AI 专区、出海远程、国内远程、兼职合同、中文沟通及有薪资等条件筛选。
+- 作者称跨平台重复岗位会自动去重合并，并保留原始来源和直达链接，便于查看招聘信息。
+- 可根据当前筛选条件生成 RSS 订阅，也有推送精选岗位的 Telegram 频道；网站无需注册登录、无弹窗。
+- 作者表示服务运行在单台 1C 机器上，使用 Python 和 SQLite。
+
+### 评论补充
+
+一位评论者表示，曾在站内看到自己前一天在别处见过的岗位。这只能说明有岗位被收录，不能验证全部岗位的时效性或去重效果。
 
 </div>
 
-<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267108" target="_blank" rel="noopener noreferrer">分享一个自用 Agent 工作台，支持原生的御三家 CLI，极简&amp;极低资源占用，支持远程，说话好听，不教你做事</a></span><span class="topic-stats">回复 0 · 收藏 2</span></p>
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267336" target="_blank" rel="noopener noreferrer">撸了一个极简码农远程工作聚合站—绿魔脚</a></span><span class="topic-stats">回复 1 · 收藏 2</span></p>
+
+</div>
+
+</details>
+
+<details class="topic-card" data-topic-id="1267127" data-tags="工具与项目|网站开发|产品设计|分享创造" markdown="1">
+<summary>
+<span class="topic-rank">15</span>
+<span class="topic-title">个人网站的每日彩蛋：冷知识日历与节日印章</span>
+</summary>
+
+<div class="topic-content" markdown="1">
+
+<div class="topic-article" markdown="1">
+
+### 核心内容
+作者为自己的[网站](https://rebang.today/)加入每日彩蛋：用 AI 筛选了 500 多条奇闻冷知识，每天展示一条。弹窗设计成日历，并为一年中的 18 个常见节日配置专属配色和印章，点击印章有小动效。入口位于桌面端右侧栏下方，手机端在菜单里。
+
+### 关键要点
+- 这个功能展示了一种个人网站的轻量互动设计：固定位置展示每日内容，再用节日视觉和点击反馈增加变化。
+- 作者没有提供冷知识的筛选流程或准确性验证，内容是否可靠需自行判断。
+
+### 评论补充
+作者称桌面端与移动端用户约各占一半，两端通常同步开发。网站还提供正常列表、看板、Excel、VSCode 和飞书文档五种主题；正常列表下可选无图或精简模式。想定制内容的用户，可在“订阅”菜单选择节点，再将默认打开菜单设为“订阅”。
+
+有用户反馈部分微博链接打开后无内容。作者称网站会根据微博登录状态选择页面，而移动页面有时同一网址内容不稳定；可尝试登录微博 PC 站或刷新页面，作者表示会尝试优化。
+
+</div>
+
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267127" target="_blank" rel="noopener noreferrer">拥有自己网站最爽的事：可以在角落里塞一个「今日彩蛋」自嗨</a></span><span class="topic-stats">回复 20 · 收藏 8</span></p>
+
+</div>
+
+</details>
+
+<details class="topic-card" data-topic-id="1267123" data-tags="AI与开发|AI Agent|浏览器自动化|CDP" markdown="1">
+<summary>
+<span class="topic-rank">16</span>
+<span class="topic-title">通过 CDP 让 Agent 操作已登录的浏览器</span>
+</summary>
+
+<div class="topic-content" markdown="1">
+
+<div class="topic-article" markdown="1">
+
+### 核心内容
+
+作者介绍了一种让 Agent 自动操作网页的方法：为 360 极速浏览器或 Chrome 添加远程调试端口，再告诉 Agent 使用该端口完成指定网站操作，例如 V2EX 签到。浏览器保持登录或能够自动填充密码时，无需直接向 Agent 提供账号密码；复杂验证码可能无法通过。
+
+### 关键要点
+
+- 启动参数示例：`--remote-debugging-port=19222`。
+- 向 Agent 指明浏览器、CDP 端口、目标网站和具体操作；实际效果取决于 Agent 能力。
+- 作者称该方式可减少手写自动化代码，但与 Selenium、Playwright 等框架的效果对比只是其个人判断，未提供测试。
+
+### 评论补充
+
+有评论担心自动化触发平台风控或导致账号受限；另一位用户称使用第三方工具只查询、不发帖一个多月未遇问题。这些均为个人判断或经历，不能保证其他平台或操作安全。评论还提供了 [Chrome DevTools MCP 介绍](https://developer.chrome.com/blog/chrome-devtools-mcp-debug-your-browser-session?hl=zh-cn)，可作为相关资料。
+
+</div>
+
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267123" target="_blank" rel="noopener noreferrer">以防你还不知道，现在的 Agent 已经可以轻松完成很多网页功能的自动化了</a></span><span class="topic-stats">回复 23 · 收藏 9</span></p>
+
+</div>
+
+</details>
+
+<details class="topic-card" data-topic-id="1267291" data-tags="生活与消费|摩托车|交强险|问与答" markdown="1">
+<summary>
+<span class="topic-rank">17</span>
+<span class="topic-title">摩托车交强险续保渠道与脱保风险</span>
+</summary>
+
+<div class="topic-content" markdown="1">
+
+<div class="topic-article" markdown="1">
+
+### 核心内容
+
+摩托车交强险需要留意到期时间和保单生效时间。楼主通过交管 12123 发现自己已脱保两天，随后补交；他表示脱保时没有收到提醒。
+
+### 关键要点
+
+- 有评论者称上午补交保险、下午发生事故，但保单次日才生效，之后还缴了罚款。补保时应核对保单的具体生效时间。
+- 续保渠道因地区和保险公司而异：有人称当地只能到指定营业厅办理，也有人分享过线上投保经历。
+- 楼主称山东济南可通过“山东省保险行业协会”公众号跳转至保险公司页面办理，但其认为可能仅支持山东地区，且只能在牌照归属地购买，具体限制仍需核实。
+
+### 评论补充
+
+一位北京评论者称首年线下办理后可线上续保；另一位评论者称曾通过微信搜索利宝保险办理。也有人找他人代办时额外购买了意外险。以上均为个人经历，办理前宜确认渠道、费用和保障内容。有评论提及农村户口免车船税，但未提供依据，不能据此认定适用条件。
+
+</div>
+
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267291" target="_blank" rel="noopener noreferrer">各位摩友，你们的交强险都及时缴了没</a></span><span class="topic-stats">回复 14 · 收藏 0</span></p>
+
+</div>
+
+</details>
+
+<details class="topic-card" data-topic-id="1267402" data-tags="工具与项目|Windows|多显示器|开源" markdown="1">
+<summary>
+<span class="topic-rank">18</span>
+<span class="topic-title">WinD-Plus：让 Win+D 只操作当前显示器</span>
+</summary>
+
+<div class="topic-content" markdown="1">
+
+<div class="topic-article" markdown="1">
+
+### 核心内容
+
+[WinD-Plus](https://github.com/ok365/WinD-Plus) 是一款开源 Windows 小工具，旨在让多显示器用户按 `Win+D` 时只显示目标屏幕的桌面，不影响其他屏幕。作者称再次按快捷键可恢复此前最小化的窗口。
+
+### 关键要点
+
+- 可在焦点窗口所在屏幕、鼠标所在屏幕和 Windows 原始行为三种模式间切换；通过托盘或主界面配置，无需重启软件。
+- 作者称软件支持托盘常驻、开机自启动、暂停接管和本地保存设置，提供 32 位及 64 位版本，单文件小于 300KB。
+- 工具使用全局底层键盘钩子拦截 `Win+D`，再通过窗口枚举和显示器边界筛选目标窗口；不依赖 Electron、.NET 或其他第三方运行时。
+
+以上功能和体积为作者介绍；现有回复没有提供具体使用测试或兼容性验证。
+
+</div>
+
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267402" target="_blank" rel="noopener noreferrer">开源的 WinD-Plus：让多显示器模式的 Win + D 只作用于当前显示器屏幕，不打扰另一个屏幕的心流</a></span><span class="topic-stats">回复 3 · 收藏 2</span></p>
+
+</div>
+
+</details>
+
+<details class="topic-card" data-topic-id="1267306" data-tags="工具与项目|macOS|截图工具|开源" markdown="1">
+<summary>
+<span class="topic-rank">19</span>
+<span class="topic-title">SnipWeave：支持长截图和原地标注的开源 Mac 工具</span>
+</summary>
+
+<div class="topic-content" markdown="1">
+
+<div class="topic-article" markdown="1">
+
+### 核心内容
+
+SnipWeave 是作者开发的免费开源 Mac 截图工具，使用 Swift 原生开发，无需注册。作者称 v0.9.1 的 DMG 安装包约 1.9 MB，截图与文字识别均在本地处理；目前仅支持 Apple Silicon（M1 及以上）和 macOS 14 及以上版本。
+
+### 关键要点
+
+- 框选后可原地添加矩形、箭头、文字、马赛克和放大镜，双击即可复制；还支持 OCR、二维码识别、屏幕取色、贴图和截图历史。
+- 滚动长截图可手动控制速度并实时查看缩略图，回滚时自动裁掉多截部分；作者提醒，部分复杂页面仍可能出现拼接问题。
+- 默认快捷键为 `⌘ + Shift + A` 普通截图、`⌘ + Shift + S` 滚动长截图；支持自定义快捷键、工具栏和多显示器。
+- 预览版尚未经过 Apple 公证，介意的用户可自行编译。源码和演示见 [GitHub 项目](https://github.com/h8848studio/SnipWeave)，安装包见 [v0.9.1 发布页](https://github.com/h8848studio/SnipWeave/releases/tag/v0.9.1)。
+
+以上功能及本地处理情况均为作者介绍，提供的文本中没有独立试用或验证结果。
+
+</div>
+
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267306" target="_blank" rel="noopener noreferrer">自己写了一个不到 2MB 的 Mac 截图工具，支持滚动长截图、原地标注，免费开源</a></span><span class="topic-stats">回复 0 · 收藏 1</span></p>
+
+</div>
+
+</details>
+
+<details class="topic-card" data-topic-id="1267128" data-tags="职场与招聘|求职|AI 编程|自动化测试" markdown="1">
+<summary>
+<span class="topic-rank">20</span>
+<span class="topic-title">成都或远程求职：后端架构与 AI Agent 开发</span>
+</summary>
+
+<div class="topic-content" markdown="1">
+
+<div class="topic-article" markdown="1">
+
+### 核心内容
+
+作者自述有 12 年研发与架构经验，主力语言为 Go，目前在职，寻求成都本地或全职远程的后端架构、AI Agent 平台研发或 Tech Lead 岗位，不考虑外包和驻场。近期工作包括 Go MCP Server、TS 脚本沙箱及团队 Coding Agent 规范；个人项目是插件化 AI Agent 工作台。项目进展和成果均为作者自述。
+
+### 关键要点
+
+- 作者称日常以契约规范、测试门禁和人工架构审查控制 AI 协作开发的质量。
+- 快速内环运行增量静态检查、受影响单测和冒烟 E2E，并隔离测试库、避免重型任务并发争抢。
+- 交付前检查架构边界、类型与密钥，运行单测、E2E 和必要的视觉回归；提示词或工具等变更还需进行 Agent 评测集回归。
+- 合并前安排隔离的只读审查者检查 diff；夜间运行深度模糊测试、突变测试和跨浏览器回归，最后由人工签收体验和交互。
+
+### 评论补充
+
+作者表示回答由 AI 总结，但所述流程来自项目实践；人工侧重架构、关键技术决策及最终体验，而非逐项审查细节。部分评论质疑内容空泛；现有文本未提供独立验证或具体复现结果。
+
+</div>
+
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267128" target="_blank" rel="noopener noreferrer">[求职][成都/远程] 12 年后端架构 / AI Agent 平台开发（主力 Go，AI 协作全栈，MCP &amp; 沙箱实战，带队经验）</a></span><span class="topic-stats">回复 8 · 收藏 3</span></p>
+
+</div>
+
+</details>
+
+<details class="topic-card" data-topic-id="1267375" data-tags="工具与项目|macOS|AI Agent|开源" markdown="1">
+<summary>
+<span class="topic-rank">21</span>
+<span class="topic-title">AgentCurtain：为后台运行的 AI Agent 遮挡屏幕</span>
+</summary>
+
+<div class="topic-content" markdown="1">
+
+<div class="topic-article" markdown="1">
+
+### 核心内容
+
+作者开源了 macOS 工具 [AgentCurtain](https://github.com/Devilsparta/AgentCurtain)，用于人在离开时遮挡屏幕，同时让底层会话保持解锁，供 AI Agent 继续操作。项目采用 MIT 许可证，要求 Apple Silicon 和 macOS 14 以上。
+
+### 关键要点
+
+- 使用 `⌃⌘L` 在所有显示器覆盖不透明窗口，并启用可逆的防息屏、防休眠机制；低电量时自动释放。
+- 作者称 CLI、浏览器 CDP、无障碍操作和单窗口截图仍可工作；依赖全屏截图及全局坐标点击的方案则会遇到幕布。
+- 退出幕布时先触发系统锁屏，再等待解锁后撤除，以避免切换时短暂露出桌面；另设看门狗应对主线程卡死。
+- **幕布不等于系统锁屏**：底层会话仍未锁定，不能防范 BadUSB 等硬件注入或物理拆机。功能与防护效果目前主要来自作者自述。
+- 安装命令为 `brew install --cask devilsparta/tap/agent-curtain`。应用尚未经过苹果公证，介意者可自行查看源码并编译。
+
+### 评论补充
+
+有读者建议使用显示器欺骗器，再关闭物理屏幕作为替代方案；该方案的实际效果在现有回复中未获验证。
+
+</div>
+
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267375" target="_blank" rel="noopener noreferrer">做了一个 macOS 小工具：让 AI 在后台操作电脑时不用真锁屏，但屏幕不会裸奔</a></span><span class="topic-stats">回复 1 · 收藏 2</span></p>
+
+</div>
+
+</details>
+
+<details class="topic-card" data-topic-id="1267215" data-tags="AI与开发|语音合成|聊天机器人|隐私" markdown="1">
+<summary>
+<span class="topic-rank">22</span>
+<span class="topic-title">利用聊天记录和语音构建朋友的聊天机器人</span>
+</summary>
+
+<div class="topic-content" markdown="1">
+
+<div class="topic-article" markdown="1">
+
+### 核心内容
+作者想利用朋友的微信聊天记录和语音，构建模仿其交流方式的机器人，并接入 QQ 等社交工具；目前尚不清楚聊天记录导出、语音克隆和整体接入流程。作者称是朋友间娱乐，但未说明是否已取得对方同意。
+
+### 关键要点
+- 有评论建议将聊天记录整理归档，供智能体参考，以模仿说话风格；电脑端导出工具可在 GitHub 查找，但评论未给出具体项目或验证结果。
+- 一位评论者自述使用阿里云语音模型克隆音色，并提出语音识别、文本模型、语音合成的链路；其实时对话演示尚未公开，也不确定实时模型能否定制音色。
+- 另一条评论建议使用 `NapCat`、QQ Linux 客户端和联网服务器接入 QQ，未提供完整部署步骤或复现结果。
+
+### 评论补充
+有评论提醒伪造聊天内容可能涉及法律问题，具体后果取决于使用情境，不能仅凭帖子断定。使用他人的聊天记录和声音前，应取得明确同意，并避免冒充本人误导第三方。
+
+</div>
+
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267215" target="_blank" rel="noopener noreferrer">V 佬们，有个 idea，我想克隆我一朋友，我有聊天记录和它的语音该怎么操作</a></span><span class="topic-stats">回复 21 · 收藏 6</span></p>
+
+</div>
+
+</details>
+
+<details class="topic-card" data-topic-id="1267285" data-tags="工具与项目|开源|个人主页|分享创造" markdown="1">
+<summary>
+<span class="topic-rank">23</span>
+<span class="topic-title">OpenBento：零数据库的开源个人主页工具</span>
+</summary>
+
+<div class="topic-content" markdown="1">
+
+<div class="topic-article" markdown="1">
+
+### 核心内容
+
+OpenBento 是作者使用 Gemini 开发的开源个人主页项目，参考 Bento.me 的页面风格。项目采用本地 JSON 保存配置，不依赖数据库；作者称可部署到 Vercel，也可使用自带的 Node.js 生产服务自行托管。
+
+### 关键要点
+
+- 本地运行 `npm run dev` 后，可拖拽排版、切换卡片尺寸、翻转编辑内容；粘贴链接时可自动识别元数据。
+- 页面配置保存在 `src/data/page.data.json`，媒体文件存放于本地目录，可通过 Git 管理版本。
+- 作者称内置 30 款卡片，覆盖 GitHub、豆瓣、Bangumi、B 站、小红书等平台，音乐卡片支持本地音频上传。
+- 本地编辑完成后可通过 `git push` 部署到 Vercel；源码和具体使用说明见 [GitHub 项目](https://github.com/KorwinTeo/OpenBento)，另有[在线预览](https://www.3aux.com/)。
+
+上述功能和部署方式均来自作者介绍，本帖未提供独立试用或部署验证。
+
+</div>
+
+<p class="topic-source"><span class="topic-source-link">原链接：<a href="https://www.v2ex.com/t/1267285" target="_blank" rel="noopener noreferrer">OpenBento：一个极简、零数据库的开源个人主页</a></span><span class="topic-stats">回复 0 · 收藏 4</span></p>
 
 </div>
 
